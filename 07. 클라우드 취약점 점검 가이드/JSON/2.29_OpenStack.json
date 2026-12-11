@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.29_OpenStack.md",
   "제목": "2.29 OpenStack",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.29 OpenStack",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=CLD_OPENSTACK id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 29] OpenStack 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -320,9 +310,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -360,9 +347,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -387,35 +371,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "Identity 설정파일의 소유자 소유그룹이 keystone/keystone로 출력되는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-036 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/keystone/keystone.conf\nll /etc/keystone/keystone-paste.ini\nll /etc/keystone/policy.json\nll /etc/keystone/logging.conf\nll /etc/keystone/ssl/certs/signing_cert.pem\nll /etc/keystone/ssl/private/signing_key.pem\nll /etc/keystone/ssl/certs/ca.pem",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-037 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-038 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/keystone/keystone.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=587 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/keystone/keystone.conf\n-rw-r-----. 1 root keystone 119838 Oct  5 00:18 /etc/keystone/keystone.conf",
@@ -430,28 +399,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "Identity 설정파일의 소유자 소유그룹을 keystone/keystone로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-039 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown keystone:keystone /etc/keystone/keystone.conf\nchown keystone:keystone /etc/keystone/keystone-paste.ini\nchown keystone:keystone /etc/keystone/policy.json\nchown keystone:keystone /etc/keystone/logging.conf\nchown keystone:keystone /etc/keystone/ssl/certs/signing_cert.pem\nchown keystone:keystone /etc/keystone/ssl/private/signing_key.pem\nchown keystone:keystone /etc/keystone/ssl/certs/ca.pem",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-040 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-041 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown keystone:keystone /etc/keystone/keystone.conf",
@@ -472,9 +429,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -513,9 +467,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -540,35 +491,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "Identity 설정파일의 퍼미션을 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-042 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/keystone/keystone.conf\nll /etc/keystone/keystone-paste.ini\nll /etc/keystone/policy.json\nll /etc/keystone/logging.conf\nll /etc/keystone/ssl/certs/signing_cert.pem\nll /etc/keystone/ssl/private/signing_key.pem\nll /etc/keystone/ssl/certs/ca.pem",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-043 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-044 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/keystone/keystone.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=588 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/keystone/keystone.conf\n-rw-r-----. 1 keystone keystone 119838 Oct  5 00:18 /etc/keystone/keystone.conf",
@@ -583,28 +519,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "Identity 설정파일의 퍼미션을 최소 640으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-045 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 /etc/keystone/keystone.conf\nchmod 640 /etc/keystone/keystone-paste.ini\nchmod 640 /etc/keystone/policy.json\nchmod 640 /etc/keystone/logging.conf\nchmod 640 /etc/keystone/ssl/certs/signing_cert.pem\nchmod 640 /etc/keystone/ssl/private/signing_key.pem\nchmod 640 /etc/keystone/ssl/certs/ca.pem",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-046 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-047 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 640 /etc/keystone/keystone.conf",
@@ -625,9 +549,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -666,9 +587,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -693,15 +611,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "Dashboard 설정파일의 소유자 소유그룹이 root/horizon으로 출력되는지 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-048 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ll /etc/openstack-dashboard/local_settings.py",
                       "언어": "sh"
@@ -710,14 +622,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-049 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/openstack-dashboard/local_settings",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=589 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/openstack-dashboard/local_settings\n-rw-r-----. 1 root apache 34212 Oct  5 08:34 /etc/openstack-dashboard/local_settings",
@@ -732,24 +638,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "Dashboard 설정파일의 소유자 소유그룹을 root/horizon로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-050 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:horizon /etc/openstack-dashboard/local_settings.py",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-051 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root:horizon /etc/openstack-dashboard/local_settings",
@@ -770,9 +667,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -811,9 +705,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -838,15 +729,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "Dashboard 설정파일 퍼미션을 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-052 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ll /etc/openstack-dashboard/local_settings.py",
                       "언어": "sh"
@@ -855,14 +740,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-053 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/openstack-dashboard/local_settings",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=590 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/openstack-dashboard/local_settings\n-rw-r-----. 1 root apache 34212 Oct  5 08:34 /etc/openstack-dashboard/local_settings",
@@ -877,24 +756,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "설정파일의 퍼미션을 640으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-054 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 /etc/openstack-dashboard/local_settings.py",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-055 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 640 /etc/openstack-dashboard/local_settings",
@@ -915,9 +785,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -956,9 +823,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -983,35 +847,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "Compute 설정파일의 소유자 소유그룹이 root/nova으로 출력되는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-056 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/nova/nova.conf\nll /etc/nova/api-paste.ini\nll /etc/nova/policy.json\nll /etc/nova/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-057 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-058 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/nova/nova.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=591 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/nova/nova.conf\n-rw-r-----. 1 root nova 391964 Oct  5 01:23 /etc/nova/nova.conf",
@@ -1026,28 +875,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "Compute 설정파일의 소유자 소유그룹을 root/nova로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-059 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:nova /etc/nova/nova.conf\nchown root:nova /etc/openstack-dashboard/local_settings\nchown root:nova /etc/nova/policy.json\nchown root:nova /etc/nova/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-060 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-061 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root:nova /etc/nova/nova.conf",
@@ -1068,9 +905,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -1109,9 +943,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1136,35 +967,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "Compute 설정파일의 소유자 소유그룹이 root/nova으로 출력되는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-062 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/nova/nova.conf\nll /etc/nova/api-paste.ini\nll /etc/nova/policy.json\nll /etc/nova/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-063 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-064 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/nova/nova.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=592 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/nova/nova.conf\n-rw-r-----. 1 root nova 391964 Oct  5 01:23 /etc/nova/nova.conf",
@@ -1179,28 +995,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "Compute 설정파일의 퍼미션을 640으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-065 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 /etc/nova/nova.conf\nchmod 640 /etc/openstack-dashboard/local_settings\nchmod 640 /etc/nova/policy.json\nchmod 640 /etc/nova/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-066 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-067 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 640 /etc/nova/nova.conf",
@@ -1221,9 +1025,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1262,9 +1063,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1289,35 +1087,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "블록 스토리지 서비스 설정파일의 소유자 소유그룹이 root/cinder로 출력되는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-068 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/cinder/cinder.conf\nll /etc/cinder/api-paste.ini\nll /etc/cinder/policy.json\nll /etc/cinder/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-069 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-070 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/cinder/cinder.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=593 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/cinder/cinder.conf\n-rw-r-----. 1 root cinder 186162 Oct  5 08:55 /etc/cinder/cinder.conf",
@@ -1332,28 +1115,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "블록 스토리지 서비스 설정파일의 소유자 소유그룹을 root/cinder로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-071 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:cinder /etc/cinder/cinder.conf\nchown root:cinder /etc/cinder/api-paste.ini\nchown root:cinder /etc/cinder/policy.json\nchown root:cinder /etc/cinder/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-072 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-073 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root:cinder /etc/cinder/cinder.conf",
@@ -1374,9 +1145,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1415,9 +1183,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1442,35 +1207,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "블록 스토리지 서비스 설정파일의 퍼미션을 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-074 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/cinder/cinder.conf\nll /etc/cinder/api-paste.ini\nll /etc/cinder/policy.json\nll /etc/cinder/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-075 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-076 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/cinder/cinder.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG8 page=594 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/cinder/cinder.conf\n-rw-r-----. 1 root cinder 186162 Oct  5 08:55 /etc/cinder/cinder.conf",
@@ -1485,28 +1235,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "블록 스토리지 서비스 설정파일의 퍼미션을 640으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-077 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 /etc/cinder/cinder.conf\nchmod 640 /etc/cinder/api-paste.ini\nchmod 640 /etc/cinder/policy.json\nchmod 640 /etc/cinder/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-078 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-079 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 640 /etc/cinder/cinder.conf",
@@ -1527,9 +1265,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1568,9 +1303,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1595,35 +1327,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "이미지 스토리지 설정파일의 소유자 소유그룹이 root/glance로 출력되는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-080 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/glance/glance-api-paste.ini\nll /etc/glance/glance-api.conf\nll /etc/glance/glance-cache.conf\nll /etc/glance/glance-manage.conf\nll /etc/glance/glance-registry-paste.ini\nll /etc/glance/glance-registry.conf\nll /etc/glance/glance-scrubber.conf\nll /etc/glance/glance-swift-store.conf\nll /etc/glance/policy.json\nll /etc/glance/schema-image.json\nll /etc/glance/schema.json",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-081 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-082 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/glance/glance-api.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG9 page=595 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/glance/glance-api.conf\n-rw-r-----. 1 root glance 160579 Oct  5 00:59 /etc/glance/glance-api.conf",
@@ -1638,28 +1355,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "이미지 스토리지 설정파일의 소유자 소유그룹을 root/glance로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-083 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:glance /etc/glance/glance-api-paste.ini\nchown root:glance /etc/glance/glance-api.conf\nchown rootglance /etc/glance/glance-cache.conf\nchown root:glacne /etc/glance/glance-manage.conf\nchown root:glacne /etc/glance/glance-registry-paste.ini\nchown root:glacne /etc/glance/glance-registry.conf\nchown root:glacne /etc/glance/glance-scrubber.conf\nchown root:glacne /etc/glance/glance-swift-store.conf\nchown root:glacne /etc/glance/policy.json\nchown root:glacne /etc/glance/schema-image.json\nchown root:glacne /etc/glance/schema.json",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-084 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-085 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root:glance /etc/glance/glance-api.conf",
@@ -1680,9 +1385,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1721,9 +1423,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1748,35 +1447,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "이미지 스토리지 설정파일의 퍼미션이 640이하로 되어있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-086 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/glance/glance-api-paste.ini\nll /etc/glance/glance-api.conf\nll /etc/glance/glance-cache.conf\nll /etc/glance/glance-manage.conf\nll /etc/glance/glance-registry-paste.ini\nll /etc/glance/glance-registry.conf\nll /etc/glance/glance-scrubber.conf\nll /etc/glance/glance-swift-store.conf\nll /etc/glance/policy.json\nll /etc/glance/schema-image.json\nll /etc/glance/schema.json",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-087 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-088 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/glance/glance-api.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG10 page=596 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/glance/glance-api.conf\n-rw-r-----. 1 root glance 160579 Oct  5 00:59 /etc/glance/glance-api.conf",
@@ -1791,28 +1475,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "이미지 스토리지 설정파일의 퍼미션을 640으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-089 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 /etc/glance/glance-api-paste.ini\nchmod 640 /etc/glance/glance-api.conf\nchmod 640 /etc/glance/glance-cache.conf\nchmod 640 /etc/glance/glance-manage.conf\nchmod 640 /etc/glance/glance-registry-paste.ini\nchmod 640 /etc/glance/glance-registry.conf\nchmod 640 /etc/glance/glance-scrubber.conf\nchmod 640 /etc/glance/glance-swift-store.conf\nchmod 640 /etc/glance/policy.json\nchmod 640 /etc/glance/schema-image.json\nchmod 640 /etc/glance/schema.json",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-090 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-091 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 640 /etc/glance/glance-api.conf",
@@ -1833,9 +1505,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1874,9 +1543,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1901,35 +1567,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "공유파일 시스템 설정파일의 소유자 소유그룹이 root/manila로 출력되는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-092 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/manila/manila.conf\nll /etc/manila/api-paste.ini\nll /etc/manila/policy.json\nll /etc/manila/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-093 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-094 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/manila/manila.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG11 page=597 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/manila/manila.conf\n-rw-r-----. 1 root manila 120145 Oct  6 00:16 /etc/manila/manila.conf",
@@ -1944,28 +1595,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "공유파일 시스템 설정파일의 소유자 소유그룹을 root/manila로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-095 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:manila /etc/manila/manila.conf\nchown root:manila /etc/manila/api-paste.ini\nchown root:manila /etc/manila/policy.json\nchown root:manila /etc/manila/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-096 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-097 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root:manila /etc/manila/manila.conf",
@@ -1986,9 +1625,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -2027,9 +1663,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2054,35 +1687,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "공유파일 시스템 설정파일의 퍼미션이 640이하로 되어있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-098 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/manila/manila.conf\nll /etc/manila/api-paste.ini\nll /etc/manila/policy.json\nll /etc/manila/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-099 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-100 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/manila/manila.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG12 page=598 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/manila/manila.conf\n-rw-r-----. 1 root manila 120145 Oct  6 00:16 /etc/manila/manila.conf",
@@ -2097,28 +1715,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
-                {
                   "단계": 4,
                   "제목": "공유파일 시스템 설정파일의 퍼미션을 640으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-101 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 /etc/manila/manila.conf\nchmod 640 /etc/manila/api-paste.ini\nchmod 640 /etc/manila/policy.json\nchmod 640 /etc/manila/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-102 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-103 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 640 /etc/manila/manila.conf",
@@ -2139,9 +1745,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK13"
-                },
                 {
                   "표": {
                     "열": [
@@ -2180,9 +1783,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR13"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2207,35 +1807,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT13"
-                },
-                {
                   "단계": 4,
                   "제목": "네트워킹 서비스 설정파일의 소유자/소유그룹이 root/neutron로 출력되는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-104 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/neutron/neutron.conf\nll /etc/neutron/api-paste.ini\nll /etc/neutron/policy.json\nll /etc/neutron/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-105 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-106 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/neutron/neutron.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG13 page=599 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/neutron/neutron.conf\n-rw-r-----. 1 root neutron 72034 Oct  5 08:15 /etc/neutron/neutron.conf",
@@ -2250,28 +1835,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM13"
-                },
-                {
                   "단계": 4,
                   "제목": "네트워킹 서비스 설정파일의 소유자/소유그룹을 root/neutron로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-107 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:neutron /etc/neutron/neutron.conf\nchown root:neutron /etc/neutron/api-paste.ini\nchown root:neutron /etc/neutron/policy.json\nchown root:neutron /etc/neutron/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-108 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-109 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root:neutron /etc/neutron/neutron.conf",
@@ -2292,9 +1865,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK14"
-                },
                 {
                   "표": {
                     "열": [
@@ -2333,9 +1903,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR14"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2360,35 +1927,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT14"
-                },
-                {
                   "단계": 4,
                   "제목": "네트워킹 서비스 설정파일의 퍼미션이 640 이하로 되어있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-110 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/neutron/neutron.conf\nll /etc/neutron/api-paste.ini\nll /etc/neutron/policy.json\nll /etc/neutron/rootwrap.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-111 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "ex)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-112 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ll /etc/neutron/neutron.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG14 page=600 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ll /etc/neutron/neutron.conf\n-rw-r-----. 1 root neutron 72034 Oct  5 08:15 /etc/neutron/neutron.conf",
@@ -2403,28 +1955,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM14"
-                },
-                {
                   "단계": 4,
                   "제목": "네트워킹 서비스 설정파일의 퍼미션을 640으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-113 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 /etc/neutron/neutron.conf\nchmod 640 /etc/neutron/api-paste.ini\nchmod 640 /etc/neutron/policy.json\nchmod 640 /etc/neutron/rootwrap.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-114 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "ex)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-115 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 640 /etc/neutron/neutron.conf",
@@ -2445,9 +1985,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK15"
-                },
                 {
                   "표": {
                     "열": [
@@ -2486,9 +2023,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR15"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2513,21 +2047,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT15"
-                },
-                {
                   "단계": 4,
                   "제목": "TLS 서비스 포트가 오픈되어 있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "netstat -tnlp | grep -i httpd | grep 443",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG15 page=601 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# netstat -tnlp | grep -i httpd | grep 443\n[root@localhost ~]#",
@@ -2541,9 +2066,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM15"
-                },
                 {
                   "단계": 4,
                   "제목": "TLS 서비스 활성화",
@@ -2566,9 +2088,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK16"
-                },
                 {
                   "표": {
                     "열": [
@@ -2607,9 +2126,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR16"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2634,21 +2150,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT16"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/keystone/keystone.conf 파일에서 hash_algorithm 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/keystone/keystone.conf | grep -i \"hash_algorithm = sha256\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG16 page=602 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/keystone/keystone.conf | grep -i \"hash_algorithm = sha 256\"\nhash_algorithm = sha 256",
@@ -2663,24 +2170,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM16"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/keystone/keystone.conf 파일에서 hash_algorithm 값을 sha256으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-116 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/keystone/keystone.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[token]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-117 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\nhash_algorithm = sha256",
@@ -2704,9 +2202,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK17"
-                },
                 {
                   "표": {
                     "열": [
@@ -2745,9 +2240,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR17"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2772,21 +2264,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT17"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 SECURE_PROXY_SSL_HEADER 설정값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG17 page=603 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')\"\n#SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')",
@@ -2801,15 +2284,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM17"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 SECURE_PROXY_SSL_HEADER 값을 (‘HTTP_X_FORWARDED_PROTO’, ‘https’)로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-118 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py",
                       "언어": "sh"
@@ -2818,14 +2295,8 @@
                       "본문": "SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https') 또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-119 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-120 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')",
@@ -2849,9 +2320,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK18"
-                },
                 {
                   "표": {
                     "열": [
@@ -2890,9 +2358,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR18"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2917,28 +2382,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT18"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/nova/nova.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/nova/nova.conf | grep -i \"auth_uri\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG18 page=604 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/nova/nova.conf | grep -i \"auth_uri\"\n# Deprecated group;name - [keystone_authtoken]/auth_uri\n# Reason: The auth_uri option is deprecated in favor of www_authenticate_uri and\n#auth_uri=<None>",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT18-2"
                     }
                   ]
                 },
@@ -2947,14 +2400,8 @@
                   "제목": "/etc/nova/nova.conf 파일에서 [keystone_authtoken] 섹션의 insecure 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-121 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/nova/nova.conf | grep -i \"insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG19 page=604 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/nova/nova.conf | grep -i \"insecure\"\n# Specifies if insecure TLS (https) requests. If False, the server's certificate\n#insecure=false\n#insecure=false\n#insecure=false\n#insecure=false\n#insecure=false\n#insecure=false\n#allow_insecure_clients=false\n#insecure=false\n#insecure=false\n#insecure=false\n#insecure=false",
@@ -2969,15 +2416,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM18"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/nova/nova.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 값을 https://로 시작하도록 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-122 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/nova/nova.conf",
                       "언어": "sh"
@@ -2986,17 +2427,11 @@
                       "본문": "**[keystone_authtoken]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-123 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...",
                       "언어": "text"
                     },
                     {
                       "본문": "auth_uri = https://x.x.x.x [주소]"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM18-2"
                     }
                   ]
                 },
@@ -3005,17 +2440,11 @@
                   "제목": "/etc/nova/nova.conf 파일에서 [keystone_authtoken] 섹션의 insecure 값을 false로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-124 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/nova/nova.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[keystone_authtoken]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-125 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\ninsecure = false",
@@ -3039,9 +2468,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK19"
-                },
                 {
                   "표": {
                     "열": [
@@ -3080,9 +2506,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR19"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3107,28 +2530,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT19"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/nova/nova.conf 파일에서 [glance] 섹션의 api_servers 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/nova/nova.conf | grep -i \"api_servers\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG20 page=606 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/nova/nova.conf | grep -i \"api_servers\"\n# loading options. Only use api_servers if you need multiple endpoints and are\napi_servers=http://controller:9292",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT19-2"
                     }
                   ]
                 },
@@ -3137,14 +2548,8 @@
                   "제목": "/etc/nova/nova.conf 파일에서 [glance] 섹션의 api_insecure 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/nova/nova.conf | grep -i \"api_insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG21 page=606 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/nova/nova.conf | grep -i \"api_insecure\"\napi_insecure = False",
@@ -3159,15 +2564,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM19"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/nova/nova.conf 파일에서 [glance] 섹션의 api_servers 값을 https://로 시작하도록 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-126 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/nova/nova.conf",
                       "언어": "sh"
@@ -3176,14 +2575,8 @@
                       "본문": "**[glance]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-127 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...\napi_servers = https://x.x.x.x",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM19-2"
                     }
                   ]
                 },
@@ -3192,17 +2585,11 @@
                   "제목": "/etc/nova/nova.conf 파일에서 [glance] 섹션의 api_insecure 값을 false로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-128 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/nova/nova.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[glance]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-129 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\napi_insecure = False",
@@ -3226,9 +2613,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK20"
-                },
                 {
                   "표": {
                     "열": [
@@ -3267,9 +2651,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR20"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3294,28 +2675,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT20"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"auth_uri\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG22 page=607 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"auth_uri\"\n# Deprecated group/name - [keystone_authtoken]/auth_uri\n# Reason: The auth_uri option is deprecated in favor of www_authenticate_uri\n#auth_uri = <None>",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT20-2"
                     }
                   ]
                 },
@@ -3324,14 +2693,8 @@
                   "제목": "/etc/cinder/cinder.conf 파일에서 [keystone_authtoken] 섹션의 insecure 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-130 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG23 page=607 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"insecure\"\n#backup_swift_auth_insecure = false\n# Allow to perform insecure SSL (https) requests to glance (https will be used\n#glance_api_insecure = false\n# root user and insecure. If set to True, access is not as root. If set to\n#vmware_insecure = false\n# Specifies if insecure TLS (https) requests. If False, the server's\n#insecure = false\n#insecure = false\n#allow_insecure_clients = false\n#insecure = false",
@@ -3346,15 +2709,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM20"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 값을 https://로 시작하도록 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-131 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
@@ -3363,14 +2720,8 @@
                       "본문": "**[keystone_authtoken]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-132 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...\nauth_uri = https://x.x.x.x",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM20-2"
                     }
                   ]
                 },
@@ -3379,17 +2730,11 @@
                   "제목": "/etc/cinder/cinder.conf파일에서 [keystone_authtoken] 섹션의 insecure 값을 false로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-133 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[keystone_authtoken]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-134 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\ninsecure = false",
@@ -3413,9 +2758,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK21"
-                },
                 {
                   "표": {
                     "열": [
@@ -3454,9 +2796,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR21"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3481,21 +2820,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT21"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 nova_api.insecure 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"nova_api.insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG24 page=609 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf |grep -i \"nova_api.insecure\"\nnova_api.insecure = False",
@@ -3510,21 +2840,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM21"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 nova_api.insecure 설정 값을 False로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-135 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-136 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "nova_api.insecure = False",
@@ -3545,9 +2866,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK22"
-                },
                 {
                   "표": {
                     "열": [
@@ -3586,9 +2904,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR22"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3613,28 +2928,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT22"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 glance_api.insecure 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-009 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"glance_api.insecure\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG25 page=610 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"glance_api.insecure\"\nglance_api_insecure = false",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT22-2"
                     }
                   ]
                 },
@@ -3643,14 +2946,8 @@
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 glance_api_servers 설정값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-137 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"glance_api_servers\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG26 page=610 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"glance_api_servers\"\nglance_api_servers = https://controller:5000",
@@ -3665,15 +2962,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM22"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 glance_api.insecure 값을 False로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-138 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
@@ -3682,14 +2973,8 @@
                       "본문": "**[DEFAULT]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-139 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "glance_api.insecure = False",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM22-2"
                     }
                   ]
                 },
@@ -3698,17 +2983,11 @@
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 glance_api_servers 값을 https://로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-140 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-141 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "glance_api_servers = https://x.x.x.x",
@@ -3729,9 +3008,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK23"
-                },
                 {
                   "표": {
                     "열": [
@@ -3770,9 +3046,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR23"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3797,28 +3070,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT23"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/glance/glance-api.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/glance/glance-api.conf | grep -i \"auth_uri\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG27 page=611 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/glance/glance-api.conf | grep -i \"auth_uri\"\n# Deprecated group/name - [keystone_authtoken]/auth_uri\n# Reason: The auth_uri option is deprecated in favor of www_authenticate_uri and\n#auth_uri = <None>",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT23-2"
                     }
                   ]
                 },
@@ -3827,14 +3088,8 @@
                   "제목": "/etc/glance/glance-registry.conf 파일에서 [keystone_authtoken] 섹션의 insecure 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-142 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/glance/glance-registry.conf | grep -i \"insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG28 page=611 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/glance/glance-api.conf | grep -i \"insecure\"\n# This option is ignored if the ``registry_client_insecure`` option\n#     * registry_client_insecure\n# registry's equivalent of specifying --insecure on the command line\n#registry_client_insecure = false\n# ``cinder_api_insecure`` must be set to ``True`` to enable the verification.\n#     * cinder_api_insecure\n# Allow to perform insecure SSL requests to cinder.\n#cinder_api_insecure = false\n# this option is set, the ``https_insecure`` option will be ignored and\n#     * https_insecure\n#https_insecure = true\n#swift_store_auth_insecure = false\n#     * swift_store_auth_insecure\n# Deprecated group/name - [glance_store]/vmware_api_insecure\n#vmware_insecure = false\n# If this option is set, the \"vmware_insecure\" option will be ignored\n#     * vmware_insecure\n#insecure = false\n#allow_insecure_clients = false",
@@ -3849,15 +3104,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM23"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/glance/glance-api.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 값을 https://로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-143 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/glance/glance-api.conf",
                       "언어": "sh"
@@ -3866,14 +3115,8 @@
                       "본문": "**[keystone_authtoken]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-144 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "auth_uri = https://x.x.x.x",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM23-2"
                     }
                   ]
                 },
@@ -3882,17 +3125,11 @@
                   "제목": "/etc/glance/glance-registry.conf 파일에서 [keystone_authtoken] 섹션의 insecure 값을 False로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-145 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/glance/glance-registry.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[keystone_authtoken]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-146 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "insecure = False",
@@ -3913,9 +3150,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK24"
-                },
                 {
                   "표": {
                     "열": [
@@ -3954,9 +3188,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR24"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3981,15 +3212,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT24"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [keystone_authtoken] 섹션의 auth_protocol 설정값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-011 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"auth_protocol\"",
                       "언어": "sh"
@@ -3998,14 +3223,8 @@
                       "본문": "또는\n\n/etc/manila/manila.conf 파일에서 [keystone_authtoken] 섹션의 identity_uri 설정 값 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-147 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"identity_uri\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT24-2"
                     }
                   ]
                 },
@@ -4014,14 +3233,8 @@
                   "제목": "/etc/manila/manila.conf 파일에서 [keystone_authtoken] 섹션의 insecure 설정값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-148 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG29 page=613 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/manila/manila.conf | grep -i \"insecure\"\n#knfs_export_options = rw,sync,no_root_squash,insecure,no_wdelay,no_subtree_check\n#insecure = false\n#insecure = false\n#insecure = false\n#insecure = false\n#allow_insecure_clients = false",
@@ -4036,24 +3249,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM24"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [keystone_authtoken] 섹션의 auth_protocol 값을 https로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-149 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[keystone_authtoken]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-150 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\nauth_protocol = https",
@@ -4063,9 +3267,6 @@
                       "본문": "또는\n\n/etc/manila/manila.conf 파일에서 [keystone_authtoken] 섹션의 identity_uri 값을 https://로 설정"
                     },
                     {
-                      "원본주석": "@code id=CMD-151 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
@@ -4073,14 +3274,8 @@
                       "본문": "**[keystone_authtoken]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-152 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...\nidentity_uri = https://x.x.x.x",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM24-2"
                     }
                   ]
                 },
@@ -4089,17 +3284,11 @@
                   "제목": "/etc/manila/manila.conf 파일에서 [keystone_authtoken] 섹션의 insecure 값을 False로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-153 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[keystone_authtoken]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-154 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\ninsecure = False",
@@ -4120,9 +3309,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK25"
-                },
                 {
                   "표": {
                     "열": [
@@ -4161,9 +3347,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR25"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4188,21 +3371,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT25"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 nova_api_insecure 설정값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"nova_api_insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG30 page=615 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/manila/manila.conf | grep -i \"nova_api_insecure\"\nnova_api_insecure = False",
@@ -4217,24 +3391,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM25"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 nova_api_insecure 값을 False로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-155 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-156 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\nnova_api_insecure = False",
@@ -4255,9 +3420,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK26"
-                },
                 {
                   "표": {
                     "열": [
@@ -4296,9 +3458,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR26"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4323,21 +3482,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT26"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 neutron_api_insecure 설정값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-013 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"neutron_api_insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG31 page=616 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/manila/manila.conf | grep -i \"neutron_api_insecure\"\nneutron_api_insecure = False",
@@ -4352,24 +3502,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM26"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 nova_api_insecure 값을 False로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-157 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-158 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\nnova_api_insecure = False",
@@ -4390,9 +3531,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK27"
-                },
                 {
                   "표": {
                     "열": [
@@ -4431,9 +3569,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR27"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4458,21 +3593,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT27"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 cinder_api_insecure 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"cinder_api_insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG32 page=617 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/manila/manila.conf | grep -i \"cinder_api_insecure\"\ncinder_api_insecure = False",
@@ -4487,24 +3613,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM27"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 cinder_api_insecure 값을 False로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-159 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-160 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\ncinder_api_insecure = False",
@@ -4525,9 +3642,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK28"
-                },
                 {
                   "표": {
                     "열": [
@@ -4566,9 +3680,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR28"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4593,28 +3704,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT28"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/neutron/neutron.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 설정값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-015 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/neutron/neutron.conf | grep -i \"auth_uri\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG33 page=618 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/neutron/neutron.conf | grep -i \"auth_uri\"\n# Deprecated group/name - [keystone_authtoken]/auth_uri\n# Reason: The auth_uri option is deprecated in favor of www_authenticate_uri\n#auth_uri = <None>",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT28-2"
                     }
                   ]
                 },
@@ -4623,14 +3722,8 @@
                   "제목": "/etc/neutron/neutron.conf 파일에서 [keystone_authtoken] 섹션의 insecure 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-161 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/neutron/neutron.conf | grep -i \"insecure\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG34 page=618 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/neutron/neutron.conf | grep -i \"insecure\"\n\n#insecure = false\n#insecure = false\n#allow_insecure_clients = false",
@@ -4645,15 +3738,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM28"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/neutron/neutron.conf 파일에서 [keystone_authtoken] 섹션의 auth_uri 값을 https://로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-162 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/neutron/neutron.conf",
                       "언어": "sh"
@@ -4662,14 +3749,8 @@
                       "본문": "**[keystone_authtoken]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-163 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...\nauth_uri = https://x.x.x.x",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM28-2"
                     }
                   ]
                 },
@@ -4678,17 +3759,11 @@
                   "제목": "/etc/neutron/neutron.conf 파일에서 [keystone_authtoken] 섹션의 insecure 값을 False로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-164 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/neutron/neutron.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[keystone_authtoken]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-165 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\ninsecure = False",
@@ -4709,9 +3784,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK29"
-                },
                 {
                   "표": {
                     "열": [
@@ -4750,9 +3822,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR29"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4777,21 +3846,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT29"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/neutron/neutron.conf 파일에서 [DEFAULT] 섹션의 use_ssl 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/neutron/neutron.conf | grep -i \"use_ssl\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG35 page=619 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/neutron/neutron.conf | grep -i \"use_ssl\"\n#use_ssl = false",
@@ -4806,24 +3866,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM29"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/neutron/neutron.conf 파일에서 [DEFAULT] 섹션의 use_ssl 값을 True로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-166 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/neutron/neutron.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-167 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\nuse_ssl = True",
@@ -4844,9 +3895,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK30"
-                },
                 {
                   "표": {
                     "열": [
@@ -4885,9 +3933,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR30"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4912,21 +3957,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT30"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/keystone/keystone.conf 파일에서 max_request_body_size 설정값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/keystone/keystone.conf | grep -i \"max_request_body_size\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG36 page=620 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/keystone/keystone.conf | grep -i \"max_request_body_size\"\n# Deprecated group/name - [DEFAULT]/osapi_max_request_body_size\n# Deprecated group/name - [DEFAULT]/max_request_body_size\n#max_request_body_size = 114688",
@@ -4941,21 +3977,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM30"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/keystone/keystone.conf 파일에서 max_request_body_size 값을 114688 또는 환경에 맞는 적절한 값으로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-168 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/keystone/keystone.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-169 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "max_request_body_size = 114688",
@@ -4979,9 +4006,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK31"
-                },
                 {
                   "표": {
                     "열": [
@@ -5020,9 +4044,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR31"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5047,28 +4068,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT31"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/keystone/keystone.conf 파일에서 [DEFAULT] 섹션의 admin_token 활성화 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/keystone/keystone.conf | grep -i \"admin_token\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG37 page=621 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/keystone/keystone.conf | grep -i \"admin_token\"\n# value is ignored and the `admin_token` middleware is effectively disabled.\n#admin_token = <None>",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT31-2"
                     }
                   ]
                 },
@@ -5076,9 +4085,6 @@
                   "단계": 4,
                   "제목": "/etc/keystone/keystone-paste.ini 파일에서 [filter:admin_token_auth] 섹션의 AdminTokenAuthMiddleware 존재 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-019 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/keystone/keystone-paste.ini | grep -i \"AdminTokenAuthMiddleware\"",
                       "언어": "sh"
@@ -5092,15 +4098,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM31"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/keystone/keystone.conf 파일에서 [DEFAULT] 섹션의 admin_token 비활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-170 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/keystone/keystone.conf",
                       "언어": "sh"
@@ -5109,14 +4109,8 @@
                       "본문": "**[DEFAULT]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-171 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "admin_token = 7e3a823....",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM31-2"
                     }
                   ]
                 },
@@ -5125,17 +4119,11 @@
                   "제목": "/etc/keystone/keystone-paste.ini 파일에서 [filter:admin_token_auth] 섹션의 AdminTokenAuthMiddleware 비활성화",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-172 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/keystone/keystone-paste.ini",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[filter:admin_token_auth]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-173 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "paste.filter_factory = keystone.middleware:AdminTokenAuthMiddleware.factory.",
@@ -5159,9 +4147,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK32"
-                },
                 {
                   "표": {
                     "열": [
@@ -5200,9 +4185,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR32"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5227,15 +4209,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT32"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 DISALLOW_IFRAME_EMBED 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"DISALLOW_IFRAME_EMBED\"",
                       "언어": "sh"
@@ -5244,14 +4220,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-174 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"DISALLOW_IFRAME_EMBED\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG38 page=622 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"DISALLOW_IFRAME_EMBED\"\n# DISALLOW_IFRAME_EMBED can be used to prevent Horizon from being embedded\n#DISALLOW_IFRAME_EMBED = True",
@@ -5266,24 +4236,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM32"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 DISALLOW_IFRAME_EMBED 값을 True로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-175 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py DISALLOW_IFRAME_EMBED = True",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-176 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings DISALLOW_IFRAME_EMBED = True",
@@ -5307,9 +4268,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK33"
-                },
                 {
                   "표": {
                     "열": [
@@ -5348,9 +4306,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR33"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5375,15 +4330,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT33"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 CSRF_COOKIE_SECURE 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-021 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"CSRF_COOKIE_SECURE\"",
                       "언어": "sh"
@@ -5392,14 +4341,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-177 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"CSRF_COOKIE_SECURE\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG39 page=623 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"CSRF_COOKIE_SECURE\"\n#CSRF_COOKIE_SECURE = True",
@@ -5414,15 +4357,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM33"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 CSRF_COOKIE_SECURE 값을 True로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-178 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py CSRF_COOKIE_SECURE = True",
                       "언어": "sh"
@@ -5431,14 +4368,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-179 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-180 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "CSRF_COOKIE_SECURE = True",
@@ -5459,9 +4390,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK34"
-                },
                 {
                   "표": {
                     "열": [
@@ -5500,9 +4428,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR34"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5527,15 +4452,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT34"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 SESSION_COOKIE_SECURE 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-022 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"SESSION_COOKIE_SECURE\"",
                       "언어": "sh"
@@ -5544,14 +4463,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-181 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"SESSION_COOKIE_SECURE\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG40 page=624 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"SESSION_COOKIE_SECURE\"\n#SESSION_COOKIE_SECURE = True",
@@ -5566,24 +4479,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM34"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 SESSION_COOKIE_SECURE 값을 True로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-182 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py SESSION_COOKIE_SECURE = True",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-183 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings SESSION_COOKIE_SECURE = True",
@@ -5604,9 +4508,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK35"
-                },
                 {
                   "표": {
                     "열": [
@@ -5645,9 +4546,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR35"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5672,15 +4570,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT35"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 SESSION_COOKIE_HTTPONLY 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-023 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"SESSION_COOKIE_HTTPONLY\"",
                       "언어": "sh"
@@ -5689,14 +4581,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-184 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"SESSION_COOKIE_HTTPONLY\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG41 page=625 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"SESSION_COOKIE_HTTPONLY\"\nSESSION_COOKIE_HTTPONLY = True",
@@ -5711,24 +4597,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM35"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 SESSION_COOKIE_HTTPONLY 값을 True로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-185 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py SESSION_COOKIE_HTTPONLY = True",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-186 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings SESSION_COOKIE_HTTPONLY = True",
@@ -5752,9 +4629,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK36"
-                },
                 {
                   "표": {
                     "열": [
@@ -5793,9 +4667,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR36"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5820,15 +4691,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT36"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 PASSWORD_AUTOCOMPLETE 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-024 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"PASSWORD_AUTOCOMPLETE\"",
                       "언어": "sh"
@@ -5837,14 +4702,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-187 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"PASSWORD_AUTOCOMPLETE\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG42 page=626 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"PASSWORD_AUTOCOMPLETE\"\n#HORIZON_CONFIG[\"password_autocomplete\"] = \"off\"",
@@ -5859,24 +4718,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM36"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 PASSWORD_AUTOCOMPLETE 값을 False로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-188 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py PASSWORD_AUTOCOMPLETE = false",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-189 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings PASSWORD_AUTOCOMPLETE = false",
@@ -5900,9 +4750,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK37"
-                },
                 {
                   "표": {
                     "열": [
@@ -5941,9 +4788,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR37"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5968,15 +4812,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT37"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 DISABLE_PASSWORD_REVEAL 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-025 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"DISABLE_PASSWORD_REVEAL\"",
                       "언어": "sh"
@@ -5985,14 +4823,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-190 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"DISABLE_PASSWORD_REVEAL\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG43 page=627 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"DISABLE_PASSWORD_REVEAL\"\n#HORIZON_CONFIG[\"disable_password_reveal\"] = False",
@@ -6007,24 +4839,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM37"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 DISABLE_PASSWORD_REVEAL 값을 True로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-191 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py DISABLE_PASSWORD_REVEAL = true",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-192 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings DISABLE_PASSWORD_REVEAL = true",
@@ -6048,9 +4871,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK38"
-                },
                 {
                   "표": {
                     "열": [
@@ -6089,9 +4909,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR38"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -6116,15 +4933,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT38"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 ENFORCE_PASSWORD_CHECK 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-026 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"ENFORCE_PASSWORD_CHECK\"",
                       "언어": "sh"
@@ -6133,14 +4944,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-193 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"ENFORCE_PASSWORD_CHECK\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG44 page=628 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"ENFORCE_PASSWORD_CHECK\"\nENFORCE_PASSWORD_CHECK = true",
@@ -6155,24 +4960,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM38"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 ENFORCE_PASSWORD_CHECK 값을 True로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-194 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py ENFORCE_PASSWORD_CHECK = true",
                       "언어": "sh"
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-195 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings ENFORCE_PASSWORD_CHECK = true",
@@ -6196,9 +4992,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK39"
-                },
                 {
                   "표": {
                     "열": [
@@ -6237,9 +5030,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR39"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -6264,15 +5054,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT39"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 PASSWORD_VALIDATOR 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-027 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings.py | grep -i \"PASSWORD_VALIDATOR\" -A5",
                       "언어": "sh"
@@ -6281,14 +5065,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-196 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/openstack-dashboard/local_settings | grep -i \"PASSWORD_VALIDATOR\" -A5",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG45 page=629 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/openstack-dashboard/local_settings | grep -i \"PASSWORD_VALIDATOR\" -A5\n#HORIZON_CONFIG[\"password_validator\"] = {\n#    \"regex\": '.*',\n#    \"help_text\": _(\"Your password does not meet the requirements.\"),\n#}\n\n# Turn off browser autocompletion for forms including the login form and",
@@ -6303,21 +5081,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM39"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/openstack-dashboard/local_settings.py 또는 /etc/openstack-dashboard/local_settings 파일에서 PASSWORD_VALIDATOR 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-197 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings.py HORIZON_CONFIG[\"password_validator\"] = {",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-198 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "\"regex\": '.*',\n\"help_text\": _(\"Your password does not meet the requirements.\"),",
@@ -6327,14 +5096,8 @@
                       "본문": "또는"
                     },
                     {
-                      "원본주석": "@code id=CMD-199 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/openstack-dashboard/local_settings HORIZON_CONFIG[\"password_validator\"] = {",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-200 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "\"regex\": '.*',\n\"help_text\": _(\"Your password does not meet the requirements.\"),",
@@ -6358,9 +5121,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK40"
-                },
                 {
                   "표": {
                     "열": [
@@ -6399,9 +5159,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR40"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -6426,21 +5183,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT40"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/nova/nova.conf 파일에서 [DEFAULT] 섹션의 auth_strategy 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-028 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/nova/nova.conf | grep -i \"auth_strategy\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG46 page=631 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/nova/nova.conf | grep -i \"auth_strategy\"\nauth_strategy=keystone",
@@ -6455,24 +5203,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM40"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/nova/nova.conf 파일에서 [DEFAULT] 섹션의 auth_strategy 값을 keystone으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-201 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/nova/nova.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-202 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "auth_strategy = keystone",
@@ -6496,9 +5235,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK41"
-                },
                 {
                   "표": {
                     "열": [
@@ -6537,9 +5273,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR41"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -6564,21 +5297,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT41"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 auth_strategy 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-029 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"auth_strategy\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG47 page=632 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"auth_strategy\"\nauth_strategy = keystone",
@@ -6593,24 +5317,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM41"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 auth_strategy 값을 keystone으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-203 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-204 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "auth_strategy = keystone",
@@ -6634,9 +5349,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK42"
-                },
                 {
                   "표": {
                     "열": [
@@ -6675,9 +5387,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR42"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -6702,28 +5411,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT42"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 nas_secure_file_permission 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-030 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"nas_secure_file_permission\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG48 page=633 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"nas_secure_file_permission\"\n#nas_secure_file_permissions = auto",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT42-2"
                     }
                   ]
                 },
@@ -6732,14 +5429,8 @@
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 nas_secure_file_operations 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-205 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"nas_secure_file_operations\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG49 page=633 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"nas_secure_file_operations\"\n#nas_secure_file_operations = auto",
@@ -6754,15 +5445,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM42"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 nas_secure_file_permission 값을 auto로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-206 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
@@ -6771,14 +5456,8 @@
                       "본문": "**[DEFAULT]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-207 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "nas_secure_file_permission = auto",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM42-2"
                     }
                   ]
                 },
@@ -6787,17 +5466,11 @@
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 nas_secure_file_operations 값을 auto로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-208 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-209 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "nas_secure_file_operations = auto",
@@ -6821,9 +5494,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK43"
-                },
                 {
                   "표": {
                     "열": [
@@ -6862,9 +5532,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR43"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -6889,28 +5556,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT43"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 osapi_max_request_body_size 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-031 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"osapi_max_request_body_size\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG50 page=635 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"osapi_max_request_body_size\"\n# Deprecated group/name - [DEFAULT]/osapi_max_request_body_size\nosapi_max_request_body_size = 114688",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT43-2"
                     }
                   ]
                 },
@@ -6919,14 +5574,8 @@
                   "제목": "/etc/cinder/cinder.conf 파일에서 [oslo_middleware] 섹션의 max_request_body_size 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-210 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"max_request_body_size\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG51 page=635 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"max_request_body_size\"\n# Deprecated group/name - [DEFAULT]/osapi_max_request_body_size\n# Deprecated group/name - [DEFAULT]/max_request_body_size\nosapi_max_request_body_size = 114688\nmax_request_body_size = 114688",
@@ -6941,15 +5590,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM43"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [DEFAULT] 섹션의 osapi_max_request_body_size 값을 114866 또는 환경에 맞는 적절한 값으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-211 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
@@ -6958,14 +5601,8 @@
                       "본문": "**[DEFAULT]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-212 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...\nosapi_max_request_body_size = 114688",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM43-2"
                     }
                   ]
                 },
@@ -6974,17 +5611,11 @@
                   "제목": "/etc/cinder/cinder.conf 파일에서 [oslo_middleware] 섹션의 max_request_body_size 값을 114866 또는 환경에 맞는 적절한 값으로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-213 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[oslo_middleware]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-214 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\nmax_request_body_size = 114688",
@@ -7008,9 +5639,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK44"
-                },
                 {
                   "표": {
                     "열": [
@@ -7049,9 +5677,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR44"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -7076,28 +5701,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT44"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [KEY_MANAGER] 섹션의 api_class 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-032 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/cinder/cinder.conf | grep -i \"api_class\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG52 page=637 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/cinder/cinder.conf | grep -i \"api_class\"\n#volume_api_class = cinder.volume.api.API\n#backup_api_class = cinder.backup.api.API\n#transfer_api_class = cinder.transfer.api.API\n#consistencygroup_api_class = cinder.consistencygroup.api.API\n#group_api_class = cinder.group.api.API\n#compute_api_class = cinder.compute.nova.API\n# [key_manager]/api_class for some time. (string value)\n# Deprecated group/name - [key_manager]/api_class",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT44-2"
                     }
                   ]
                 },
@@ -7106,14 +5719,8 @@
                   "제목": "/etc/nova/nova.conf 파일에서 [KEY_MANAGER] 섹션의 api_class 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-215 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/nova/nova.conf | grep -i \"api_class\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG53 page=637 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/nova/nova.conf | grep -i \"api_class\"\n# [key_manager]/api_class for some time. (string value)\n# Deprecated group;name - [key_manager]/api_class",
@@ -7128,15 +5735,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM44"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cinder/cinder.conf 파일에서 [KEY_MANAGER] 섹션의 api_class 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-216 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/cinder/cinder.conf",
                       "언어": "sh"
@@ -7145,14 +5746,8 @@
                       "본문": "**[KEY_MANAGER]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-217 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...\napi_class = castellan.key_manager.barbican_key_manager.BarbicanKeyManager",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM44-2"
                     }
                   ]
                 },
@@ -7161,17 +5756,11 @@
                   "제목": "/etc/nova/nova.conf 파일에서 [KEY_MANAGER] 섹션의 api_class 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-218 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/nova/nova.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[KEY_MANAGER]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-219 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\napi_class = castellan.key_manager.barbican_key_manager.BarbicanKeyManager",
@@ -7195,9 +5784,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK45"
-                },
                 {
                   "표": {
                     "열": [
@@ -7236,9 +5822,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR45"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -7263,28 +5846,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT45"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/glance/glance-api.conf 파일에서 [DEFAULT] 섹션의 auth_strategy 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-033 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/glance/glance-api.conf | grep -i \"auth_strategy\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG54 page=639 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/glance/glance-api.conf | grep -i \"auth_strategy\"\n#auth_strategy = noauth",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT45-2"
                     }
                   ]
                 },
@@ -7292,9 +5863,6 @@
                   "단계": 4,
                   "제목": "/etc/glance/glance-registry.conf 파일에서 [DEFAULT] 섹션의 auth_strategy 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-220 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/glance/glance-registry.conf | grep -i \"auth_strategy\"",
                       "언어": "sh"
@@ -7308,15 +5876,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM45"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/glance/glance-api.conf 파일에서 [DEFAULT] 섹션의 auth_strategy를 keystone으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-221 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/glance/glance-api.conf",
                       "언어": "sh"
@@ -7325,14 +5887,8 @@
                       "본문": "**[DEFAULT]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-222 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "auth_strategy = keystone",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM45-2"
                     }
                   ]
                 },
@@ -7341,17 +5897,11 @@
                   "제목": "/etc/glance/glance-registry.conf 파일에서 [DEFAULT] 섹션의 auth_strategy를 keystone으로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-223 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/glance/glance-registry.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-224 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "auth_strategy = keystone",
@@ -7375,9 +5925,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK46"
-                },
                 {
                   "표": {
                     "열": [
@@ -7416,9 +5963,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR46"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -7443,21 +5987,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT46"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 auth_strategy 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-034 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"auth_strategy\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG55 page=641 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/manila/manila.conf | grep -i \"auth_strategy\"\nauth_strategy = keystone",
@@ -7472,24 +6007,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM46"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf파일에서 [DEFAULT] 섹션의 auth_strategy를 keystone으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-225 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[DEFAULT]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-226 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "auth_strategy = keystone",
@@ -7513,9 +6039,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK47"
-                },
                 {
                   "표": {
                     "열": [
@@ -7554,9 +6077,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR47"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -7581,28 +6101,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT47"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 osapi_max_request_body_size 설정 값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-035 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"osapi_max_request_body_size\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG56 page=642 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/manila/manila.conf | grep -i \"osapi_max_request_body_size\"\n# Deprecated group/name - [DEFAULT]/osapi_max_request_body_size\nosapi_max_request_body_size = 114688",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT47-2"
                     }
                   ]
                 },
@@ -7611,14 +6119,8 @@
                   "제목": "/etc/manila/manila.conf 파일에서 [oslo_middleware] 섹션의 max_request_body_size 설정 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-227 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/manila/manila.conf | grep -i \"max_request_body_size\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG57 page=642 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# cat /etc/manila/manila.conf | grep -i \"max_request_body_size\"\n# Deprecated group/name - [DEFAULT]/osapi_max_request_body_size\n# Deprecated group/name - [DEFAULT]/max_request_body_size\nosapi_max_request_body_size = 114688\nmax_request_body_size = 114688",
@@ -7633,15 +6135,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM47"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/manila/manila.conf 파일에서 [DEFAULT] 섹션의 osapi_max_request_body_size 값을 114688 또는 환경에 맞는 적절한 값으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-228 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
@@ -7650,14 +6146,8 @@
                       "본문": "**[DEFAULT]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-229 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "...\nosapi_max_request_body_size = 114688",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM47-2"
                     }
                   ]
                 },
@@ -7666,17 +6156,11 @@
                   "제목": "/etc/manila/manila.conf 파일에서 [oslo_middleware] 섹션의 max_request_body_size 값을 114688 또는 환경에 맞는 적절한 값으로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-230 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/manila/manila.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "**[oslo_middleware]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-231 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "...\nmax_request_body_size = 114688",
@@ -7696,9 +6180,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.19_Tibero.md",
   "제목": "2.19 Tibero",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.19 Tibero",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_TIBERO id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 19] Tibero 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -130,9 +120,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -170,9 +157,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -197,15 +181,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "활성화 계정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT USERNAME,ACCOUNT_STATUS FROM DBA_USERS;",
                       "언어": "sql"
@@ -219,15 +197,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "활성화 계정 중 불필요한 계정 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-002 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "DROP USER 'username' cascade;",
                       "언어": "sql"
@@ -247,9 +219,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -288,9 +257,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -315,21 +281,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "계정별 적용된 프로파일 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT USERNAME, ACCOUNT_STATUS FROM DBA_USERS;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -337,9 +294,6 @@
                   "단계": 4,
                   "제목": "프로파일 설정 내용 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT * FROM DBA_PROFILES;",
                       "언어": "sql"
@@ -353,21 +307,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "프로파일 리소스 수정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-005 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "ALTER PROFILE DEFAULT LIMIT PASSWORD_LIFE_TIME 90;\nALTER PROFILE DEFAULT LIMIT PASSWORD_VERIFY_FUNCTION NULL_VERIFY_FUNCTION;\nALTER PROFILE DEFAULT LIMIT FAILED_LOGIN_ATTEMPTS 3;\nALTER PROFILE DEFAULT LIMIT PASSWORD_LOCK_TIME 1/1440;\nALTER PROFILE DEFAULT LIMIT PASSWORD_REUSE_TIME UNLIMITED;\nALTER PROFILE DEFAULT LIMIT PASSWORD_REUSE_MAX 10;\nALTER PROFILE DEFAULT LIMIT PASSWORD_GRACE_TIME 10;\nALTER PROFILE DEFAULT LIMIT VERIFY_FUNCTION VERIFY_FUNCTION;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -377,9 +322,6 @@
                   "내용": [
                     {
                       "본문": "`ALTER USER ‘USERNAME’ IDENTIFIED BY` ‘새로운 비밀번호’;"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-006 block=remediation language=sql role=command"
                     },
                     {
                       "코드블록": "ALTER USER 'USERNAME' IDENTIFIED BY",
@@ -409,9 +351,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -450,9 +389,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -477,21 +413,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템 계정, 일반 계정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT USERNAME, DEFAULT_TABLESPACE FROM DBA_USERS;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -499,9 +426,6 @@
                   "단계": 4,
                   "제목": "시스템 권한을 부여 받은 일반 계정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT * FROM DBA_SYS_PRIVS;",
                       "언어": "sql"
@@ -515,17 +439,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요한 사용자 권한 회수",
                   "내용": [
                     {
                       "본문": "`REVOKE` ‘권한’ FROM ‘사용자’;"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sql role=command"
                     },
                     {
                       "코드블록": "REVOKE",
@@ -546,9 +464,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -587,9 +502,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -614,21 +526,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "홈 디렉터리 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG1 page=427 lang=text"
-                    },
-                    {
                       "코드블록": "[ec2-user@ip-172-31-0-15 ~]$ ls -l\ntotal 4\ndrwxrwxr-x 11 ec2-user ec2-user 4096 Jun 12  2018 tibero6\n[ec2-user@ip-172-31-0-15 ~]$",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "ls -l $TB_HOME",
@@ -643,15 +546,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "홈 디렉터리 일반 사용자 쓰기 권한 제거",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod o-w $TB_HOME",
                       "언어": "sh"
@@ -671,9 +568,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -712,9 +606,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -739,21 +630,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "주요 실행 파일 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l $TB_HOME/bin",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=428 lang=text"
                     },
                     {
                       "코드블록": "[ec2-user@ip-172-31-0-15 bin]$ ls -l\ntotal 684652\n-rwxr-xr-x 1 ec2-user ec2-user     1266 Jan  4  2021 alterdd.sh\n-rw-r--r-- 1 ec2-user ec2-user      946 Jan  4  2021 base_env.sh\n-rwxrwxr-x 4 ec2-user ec2-user 30391940 Jan  4  2021 cmrctl\n-rwxr-xr-x 1 ec2-user ec2-user      225 Jan  4  2021 cm_res_exec.sh\n-rwxrwxr-x 4 ec2-user ec2-user 30391940 Jan  4  2021 crfconf\n-rwxr-xr-x 1 ec2-user ec2-user      849 Jan  4  2021 dbctl_for_cm.sh\n-rwxr-xr-x 2 ec2-user ec2-user     1346 Jan  4  2021 internal_svr_env.sh",
@@ -768,15 +650,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "주요 실행 파일 일반 사용자 권한 제거",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod -R 640 $TB_HOME/bin",
                       "언어": "sh"
@@ -796,9 +672,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -837,9 +710,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -864,28 +734,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "환경 설정 파일 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -l $TB_HOME/config/$TB_SID.tip\nls -l $TB_HOME/client/config/tbdsn.tbr",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG4 page=429 lang=text"
-                    },
-                    {
                       "코드블록": "-rwxr-xr-x 1 ec2-user ec2-user 786 Jan  4  2021 gen_esql_cfg.sh\n-rw-rw-r-- 1 ec2-user ec2-user 296 Jun 12  2018 tbdsn.tbr\n-rw-rw-r-- 1 ec2-user ec2-user 502 Jan  4  2021 tbertl.cfg\n-rw-rw-r-- 1 ec2-user ec2-user 323 Jan  4  2021 tbpcb.cfg\n-rw-rw-r-- 1 ec2-user ec2-user 598 Jan  4  2021 tbpc.cfg\n[ec2-user@ip-172-31-0-15 config]$",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=429 lang=text"
                     },
                     {
                       "코드블록": "-rw-r--r-- 1 ec2-user ec2-user 489 May 30  2018 tibero.template\n-rw-rw-r-- 1 ec2-user ec2-user 712 Jun 12  2018 tibero.tip\n-rw-r--r-- 1 ec2-user ec2-user 689 May 30  2018 tip_dev.template\n-rw-r--r-- 1 ec2-user ec2-user 340 May 30  2018 tip_max.template\n-rw-r--r-- 1 ec2-user ec2-user 582 May 30  2018 tip.ssa.template\n-rw-r--r-- 1 ec2-user ec2-user 525 Jan  4  2021 tip.template\n-rw-rw-r-- 1 ec2-user ec2-user   4 Jan  4  2021 variant\n[ec2-user@ip-172-31-0-15 config]$",
@@ -900,15 +758,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "환경 설정 파일 일반 사용자 권한 제거",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-015 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 $TB_HOME/config/$TB_SID.tip\nchmod 640 $TB_HOME/client/config/tbdsn.tbr",
                       "언어": "sh"
@@ -928,9 +780,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -969,9 +818,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -996,15 +842,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "감사 기록 설정 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "vi $TB_HOME/config/$TB_SID.tip",
                       "언어": "sh"
@@ -1017,9 +857,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "감사 기록 설정",
@@ -1042,9 +879,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1083,9 +917,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1110,21 +941,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "아카이브 모드 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT LOG_MODE FROM V$DATABASE;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=431 lang=text"
                     },
                     {
                       "코드블록": "SQL> SELECT LOG_MODE FROM V$DATABASE;\n\nLOG_MODE\n------------\nNOARCHIVELOG\n\n1 row selected.\n\nSQL>",
@@ -1138,9 +960,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "아카이브 모드 설정",
@@ -1182,9 +1001,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1222,9 +1038,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1249,15 +1062,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "버전 확인 후 최신 보안 패치 적용 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-021 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT * FROM V$VERSION;",
                       "언어": "sql"
@@ -1270,9 +1077,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 확인 후 업그레이드 및 패치 수행",
@@ -1296,9 +1100,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

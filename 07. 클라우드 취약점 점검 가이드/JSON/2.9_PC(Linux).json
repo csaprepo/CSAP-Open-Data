@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.9_PC(Linux).md",
   "제목": "2.9 PC(Linux)",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.9 PC(Linux)",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=PC_LINUX id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 9] PC(Linux) 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -145,9 +135,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -185,9 +172,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -212,17 +196,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "root 접속 가능 여부 확인 (SSH 사용 시)",
                   "내용": [
                     {
                       "본문": "- /etc/ssh/sshd_config 파일 내 PermitRootLogin 설정 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -242,17 +220,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "root 접속 차단 (SSH 사용 시)",
                   "내용": [
                     {
                       "본문": "- vi 편집기를 이용하여 /etc/ssh/sshd_config 파일 열기\n- PermitRootLogin No로 변경"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -287,9 +259,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -328,9 +297,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -355,17 +321,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 최대 사용 기간 설정 확인",
                   "내용": [
                     {
                       "본문": "- /etc/login.defs 파일 내 PASS_MAX_DAYS 설정 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -375,9 +335,6 @@
                   "내용": [
                     {
                       "본문": "- chage –l [계정명] | grep –i maximum"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "chage -l [계정명] | grep -i maximum",
@@ -392,17 +349,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 최대 사용 기간 90일로 설정",
                   "내용": [
                     {
                       "본문": "- vi 편집기를 이용하여 /etc/login.defs 파일 열기\n- PASS_MAX_DAYS 90 (단위: 일) 삽입"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -437,9 +388,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -478,9 +426,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -505,9 +450,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "비밀번호 복잡도 설정 확인",
                   "내용": [
@@ -523,9 +465,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "비밀번호 복잡도 설정 정책 적용",
                   "내용": [
@@ -533,21 +472,12 @@
                       "본문": "- /etc/pam.d/common-password (또는 /etc/security/pwquality.conf) 파일에서 아래와 같이 설정"
                     },
                     {
-                      "원본주석": "@code id=CMD-004 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/pam.d/common-password",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-005 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "password requisite pam_pwquality.so\nenforce_for_root retry=3 minlen=8 lcredit=-1\nucredit=-1 dcredit=-1 ocredit=-1",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -578,9 +508,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -619,9 +546,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -646,9 +570,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "자동 로그인 설정 여부 확인",
                   "내용": [
@@ -664,9 +585,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "자동 로그인 비활성화 설정",
                   "내용": [
@@ -674,17 +592,11 @@
                       "본문": "`CLI` 설정"
                     },
                     {
-                      "원본주석": "@code id=CMD-006 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "CLI",
                       "언어": "sh"
                     },
                     {
                       "본문": "- /etc/gdm3/custom.conf 파일 내 AutomaticLoginEnable 값 False 또는 주석 처리\n\n`GUI` 설정"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-007 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "GUI",
@@ -708,9 +620,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -749,9 +658,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -776,9 +682,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "공유 폴더 존재 여부 확인",
                   "내용": [
@@ -786,14 +689,8 @@
                       "본문": "- ps –ef | egrep –i “smbd|nfsd” 입력 후 공유 폴더 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | egrep -i \"smbd|nfsd\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -813,17 +710,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "공유 폴더가 불필요한 경우 (NFS 서비스 사용 시)",
                   "내용": [
                     {
                       "본문": "- systemctl stop nfs-kernel-server\n- systemctl disable nfs-kernel-server"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -833,9 +724,6 @@
                   "내용": [
                     {
                       "본문": "- systemctl stop smbd\n- systemctl disable smbd"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM5-3"
                     }
                   ]
                 },
@@ -845,9 +733,6 @@
                   "내용": [
                     {
                       "본문": "- 공유 디렉터리 속성 → 공유 “다른 사용자가 이 폴더에 파일을 생성하거나 지우는 것을 허용”, “게스트 접속 허용” 설정 체크 해제"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=4 form=list id=RM5-4"
                     }
                   ]
                 },
@@ -856,17 +741,11 @@
                   "제목": "Samba 서비스 이용 시",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/samba/smb.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "- 공유 디렉터리에 ID 지정 및 guest ok = No 설정"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=5 form=list id=RM5-5"
                     }
                   ]
                 },
@@ -876,9 +755,6 @@
                   "내용": [
                     {
                       "본문": "`vi /etc/exports` (예시)"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/exports",
@@ -911,9 +787,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -952,9 +825,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -979,17 +849,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템 테이블에 접근할 수 있는 일반 사용자 출력",
                   "내용": [
                     {
                       "본문": "- ps –ef | egrep –i “kakao|nate|telegram” | grep –v grep"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "ps -ef | egrep -i \"kakao|nate|telegram\" | grep -v grep",
@@ -1006,9 +870,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
                 {
                   "단계": 4,
                   "제목": "상용 메신저 삭제",
@@ -1027,9 +888,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1068,9 +926,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1095,9 +950,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "버전 확인",
                   "내용": [
@@ -1112,9 +964,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "버전 패치",
@@ -1137,9 +986,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1178,9 +1024,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1205,9 +1048,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 및 패스워드 파일 설정 확인",
                   "내용": [
@@ -1223,17 +1063,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 및 패스워드 파일 권한 변경",
                   "내용": [
                     {
                       "본문": "- chmod 644 /etc/passwd\n- chmod 400 /etc/shadow"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM8-2"
                     }
                   ]
                 },
@@ -1259,9 +1093,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1300,9 +1131,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1327,9 +1155,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "OS에서 제공하는 방화벽 활성화 여부 확인",
                   "내용": [
@@ -1345,17 +1170,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "OS에서 제공하는 방화벽 활성화",
                   "내용": [
                     {
                       "본문": "(방화벽 활성화 시, 모든 포트 차단되므로 별도 접근 설정 필요)\n\n- ufw enable"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM9-2"
                     }
                   ]
                 },
@@ -1365,9 +1184,6 @@
                   "내용": [
                     {
                       "본문": "- ufw allow [허용 포트]"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM9-3"
                     }
                   ]
                 },
@@ -1393,9 +1209,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1434,9 +1247,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1461,9 +1271,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "화면보호기 설정 여부 확인",
                   "내용": [
@@ -1479,17 +1286,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "화면보호기 설정",
                   "내용": [
                     {
                       "본문": "- Setting → Privacy → Screen Lock → 화면보호기 설정"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM10-2"
                     }
                   ]
                 },
@@ -1524,9 +1325,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1565,9 +1363,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1592,17 +1387,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "CLI 환경 무선랜 접속 이력 확인",
                   "내용": [
                     {
                       "본문": "- ls –l /etc/NetworkManager/system-connections"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT11-2"
                     }
                   ]
                 },
@@ -1622,25 +1411,14 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "무선랜 사용 중지",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM11-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
                   "제목": "비인가 무선랜 사용 기록 삭제",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM11-3"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -1660,9 +1438,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -1701,9 +1476,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1728,9 +1500,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "이동식 미디어 자동실행 설정 확인",
                   "내용": [
@@ -1745,9 +1514,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
                 {
                   "단계": 4,
                   "제목": "이동식 미디어 자동실행 방지 설정",
@@ -1766,9 +1532,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.22_Apache.md",
   "제목": "2.22 Apache",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.22 Apache",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=WEB_APACHE id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 22] Apache 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -120,9 +110,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -160,9 +147,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -187,21 +171,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "기본 디렉터리 확인 (예시)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [Apache 환경 설정 파일] | grep DocumentRoot",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=464 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/apache2/sites-available# cat 000-default.conf | grep DocumentRoot\n        DocumentRoot /var/www/html",
@@ -218,9 +193,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "기본 디렉터리 변경",
@@ -247,9 +219,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -288,9 +257,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -315,15 +281,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "매뉴얼 디렉터리 존재 여부 확인 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cd [Apache 설치 디렉터리]",
                       "언어": "sh"
@@ -339,9 +299,6 @@
                       "본문": "3) httpd.conf 파일에 manual에 관련 설정 존재 여부 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi [Apache2 설정 디렉터리]/httpd.conf",
                       "언어": "sh"
                     }
@@ -354,24 +311,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "매뉴얼 디렉터리 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "rm -rf [Apache2 설치 디렉터리/manual]",
                       "언어": "sh"
                     },
                     {
                       "본문": "2) Apache 설정 파일에 매뉴얼에 관한 설정이 존재할 경우 삭제 또는 주석처리"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-010 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi [Apahce 설정 파일]",
@@ -392,9 +340,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -433,9 +378,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -460,28 +402,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "심볼릭 링크 사용 제한 여부 확인 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/apache2/apache2.conf | grep FollowSymLinks",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG2 page=466 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:/etc/apache2# cat apache2.conf | grep FollowSymLinks\n        Options FollowSymLinks\n        Options Indexes FollowSymLinks\n#       Options Indexes FollowSymLinks\nroot@ubuntu:/etc/apache2#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -490,14 +420,8 @@
                   "제목": "aliases 사용 제한 여부 확인 (예시)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-011 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [Apahce Alias 설정 파일] | grep Alias",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=466 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/apache2/mods-enabled# cat alias.conf | grep Alias\n        # Aliases: Add here as many aliases as you need (with no limit). The format is\n        # Alias fakename realname\n        Alias /icons/ \"/usr/share/apache2/icons/\"",
@@ -515,17 +439,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "심볼릭 링크 사용 제한",
                   "내용": [
                     {
                       "본문": "1) 환경 설정 파일 내에 FollowSymLinks Options 중 Indexes 제거"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -551,9 +469,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -592,9 +507,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -619,15 +531,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "파일 업로드 및 다운로드 용량 제한",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/apache2/apache2.conf | grep LimitRequestBody",
                       "언어": "sh"
@@ -644,15 +550,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "파일 업로드 및 다운로드 용량 제한 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-012 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/apache2/apache2.conf",
                       "언어": "sh"
@@ -672,9 +572,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -713,9 +610,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -740,9 +634,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "디렉터리 검색 기능 사용 여부 확인",
                   "내용": [
@@ -761,9 +652,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "디렉터리 검색 기능 제거",
@@ -786,9 +674,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -827,9 +712,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -854,21 +736,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "웹 서버 프로세스 소유자의 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | grep apache2",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=469 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/apache2# ps -ef | grep apache2\nroot      4163     1  0 15:22 ?        00:00:00 /usr/sbin/apache2 -k start\nwww-data  4166  4163  0 15:22 ?        00:00:00 /usr/sbin/apache2 -k start\nwww-data  4167  4163  0 15:22 ?        00:00:00 /usr/sbin/apache2 -k start\nwww-data  4284     1  0 15:22 ?        00:00:00 /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n\nroot      8124  4643  0 16:30 pts/0    00:00:00 grep --color=auto apache2\nroot@ubuntu:/etc/apache2#",
@@ -886,15 +759,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "apache 데몬 user/group 변경 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Apache 설정 디렉터리]/envvars",
                       "언어": "sh"
@@ -930,9 +797,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -971,9 +835,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -998,21 +859,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "현재 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-015 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "apache2 -v",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=470 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/apache2# apache2 -v\nServer version: Apache/2.4.52 (Ubuntu)\nServer built:   2023-10-26T13:44:44\nroot@ubuntu:/etc/apache2#",
@@ -1026,9 +878,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -1056,9 +905,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

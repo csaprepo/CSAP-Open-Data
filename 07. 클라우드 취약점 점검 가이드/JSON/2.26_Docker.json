@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.26_Docker.md",
   "제목": "2.26 Docker",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.26 Docker",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=CNT_DOCKER id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 26] Docker 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -245,9 +235,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -285,9 +272,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -312,21 +296,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "현재 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "docker version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=512 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# docker version\nClient: Docker Engine - Community\n Version:           24.0.6\n API version:       1.43\n Go version:        go1.20.7\n Git commit:        ed223bc\n Built:             Mon Sep  4 12:31:44 2023\n OS/Arch:           linux/amd64\n Context:           default\n\nServer: Docker Engine - Community\n Engine:\n  Version:          24.0.6\n  API version:      1.43 (minimum version 1.12)\n  Go version:       go1.20.7\n  Git commit:       1a79695\n  Built:            Mon Sep  4 12:31:44 2023\n  OS/Arch:          linux/amd64\n  Experimental:     false\n containerd:\n  Version:          1.6.24\n  GitCommit:        61f9fd88f79f081d64d6fa3bb1a0dc71ec870523\n runc:\n  Version:          1.1.9\n  GitCommit:        v1.1.9-0-gccaecfc\n docker-init:\n  Version:          0.19.0\n  GitCommit:        de40ad0\nroot@k8s-master:~#",
@@ -354,9 +329,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -388,9 +360,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -429,9 +398,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -456,28 +422,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "도커 그룹에 속한 사용자 계정 조회",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/group | grep docker",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG2 page=514 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:~# cat /etc/group | grep docker\ndocker:x:999:test",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -501,9 +455,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "도커 그룹에서 불필요한 사용자 제거",
                   "내용": [
@@ -513,9 +464,6 @@
                     {
                       "코드블록": "   vi /etc/group",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -545,9 +493,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -586,9 +531,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -613,28 +555,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 감사 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "auditctl -l | grep /usr/bin/docker",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG3 page=515 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# auditctl -l | grep /usr/bin/docker\n-w /usr/bin/docker -p rwxa\nroot@k8s-master:/etc/audit/rules.d#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -643,14 +573,8 @@
                   "제목": "명령어를 통해 파일 내용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-025 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [audit.rules 파일 위치] | grep /usr/bin/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=515 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# cat audit.rules | grep /usr/bin/docker\n-w /usr/bin/docker\nroot@k8s-master:/etc/audit/rules.d#",
@@ -664,9 +588,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
                 {
                   "단계": 4,
                   "제목": "audit 설정 적용",
@@ -693,9 +614,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -734,9 +652,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -761,28 +676,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 감사 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "auditctl -l | grep /var/lib/docker",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG5 page=516 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# auditctl -l | grep /var/lib/docker\n-w /var/lib/docker -p rwxa -k docker",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -791,14 +694,8 @@
                   "제목": "명령어를 통해 파일 내용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-027 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [audit.rules 파일 위치] | grep /var/lib/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=516 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# cat audit.rules | grep /var/lib/docker\n-w /var/lib/docker -k docker",
@@ -812,9 +709,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
                 {
                   "단계": 4,
                   "제목": "audit 설정 적용",
@@ -841,9 +735,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -882,9 +773,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -909,28 +797,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 감사 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "auditctl -l | grep /etc/docker",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG7 page=517 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# auditctl -l | grep /etc/docker\n-w /etc/docker -p rwxa -k docker",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -939,14 +815,8 @@
                   "제목": "명령어를 통해 파일 내용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-029 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [audit.rules 파일 위치] | grep /etc/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG8 page=517 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# cat audit.rules | grep /etc/docker\n-w /etc/docker -k docker",
@@ -960,9 +830,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "audit 설정 적용",
@@ -989,9 +856,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -1030,9 +894,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1057,28 +918,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 감사 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "auditctl -l | grep /lib/systemd/system/docker.service",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG9 page=518 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# auditctl -l | grep /lib/systemd/system/docker.service\n-w /lib/systemd/system/docker.service -p rwxa -k docker",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -1087,14 +936,8 @@
                   "제목": "명령어를 통해 파일 내용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-031 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [audit.rules 파일 위치] | /lib/systemd/system/docker.service",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG10 page=518 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# cat audit.rules | grep /lib/systemd/system/docker.service\n-w /lib/systemd/system/docker.service -k docker",
@@ -1108,9 +951,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
                 {
                   "단계": 4,
                   "제목": "audit 설정 적용",
@@ -1137,9 +977,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1178,9 +1015,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1205,28 +1039,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 감사 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "auditctl -l | grep /lib/systemd/system/docker.socket",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG11 page=519 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# auditctl -l | grep /lib/systemd/system/docker.service\n-w /lib/systemd/system/docker.service -p rwxa -k docker",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT7-2"
                     }
                   ]
                 },
@@ -1235,14 +1057,8 @@
                   "제목": "명령어를 통해 파일 내용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-033 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [audit.rules 파일 위치] | /lib/systemd/system/docker.socket",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG12 page=519 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# cat audit.rules | grep /lib/systemd/system/docker.service\n-w /lib/systemd/system/docker.service -k docker",
@@ -1256,9 +1072,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "audit 설정 적용",
@@ -1285,9 +1098,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1326,9 +1136,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1353,28 +1160,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 감사 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-009 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "auditctl -l | grep /etc/default/docker",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG13 page=520 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# auditctl -l | grep /etc/default/docker\n-w /etc/default/docker -p rwxa -k docker",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1383,14 +1178,8 @@
                   "제목": "명령어를 통해 파일 내용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-035 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [audit.rules 파일 위치] | /etc/default/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG14 page=520 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# cat audit.rules | grep /etc/default/docker\n-w /etc/default/docker -k docker",
@@ -1404,9 +1193,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "audit 설정 적용",
@@ -1433,9 +1219,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1474,9 +1257,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1501,21 +1281,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "프로세스 확인을 통해 제한 옵션 적용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | grep docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG15 page=521 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ps -ef | grep docker\nroot      8115  6791  5 15:38 pts/2    00:00:00 dockerd\nroot      8271  7765  0 15:38 pts/3    00:00:00 grep --color=auto docker\nroot@k8s-master:~#",
@@ -1523,9 +1294,6 @@
                     },
                     {
                       "본문": "> ※ docker 데몬 프로세스에 --icc=false 인자값이 존재하지 않음 (취약)"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT9-2"
                     }
                   ]
                 },
@@ -1534,14 +1302,8 @@
                   "제목": "명령어를 통해 제한 옵션 적용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-037 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "docker network ls --quiet | xargs docker network inspect --format '{{ .Name}}: {{ .Options }}'",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG16 page=521 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:/etc/audit/rules.d# docker network ls --quiet | xargs docker network inspect --format '\nbridge: map[com.docker.network.bridge.default_bridge:true com.docker.network.bridge.enable_icc:true com.\nm.docker.network.bridge.host_binding_ipv4:0.0.0.0 com.docker.network.bridge.name:docker0 com.docker.netw\nhost: map[]\nnone: map[]",
@@ -1559,21 +1321,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "아래와 같은 옵션으로 데몬 재시작",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-038 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "dockerd --icc=true",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM9-2"
                     }
                   ]
                 },
@@ -1627,9 +1380,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1667,9 +1417,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1693,9 +1440,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
                 {
                   "단계": 4,
                   "제목": "명령어를 통해 인증 플러그인 옵션 적용 확인",
@@ -1727,9 +1471,6 @@
                     {
                       "코드블록": "   root@k8s-master:~# docker plugin ls\n   ID        NAME      DESCRIPTION      ENABLED",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT10-2"
                     }
                   ]
                 },
@@ -1737,9 +1478,6 @@
                   "단계": 4,
                   "제목": "명령어를 통해 제한 옵션 적용 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-041 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker search hello-world",
                       "언어": "sh"
@@ -1753,16 +1491,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "인증 플러그인 설치",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM10-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -1795,9 +1526,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1836,9 +1564,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1863,15 +1588,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 입력하여 —disable-legacy-registry 옵션 적용 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ps -ef | grep docker",
                       "언어": "sh"
@@ -1888,15 +1607,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "아래와 같은 옵션으로 데몬 시작",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-042 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "docker daemon --disable-legacy-registry",
                       "언어": "sh"
@@ -1928,9 +1641,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -1969,9 +1679,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1996,9 +1703,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "추가 권한 획득 제한 설정 적용 확인",
                   "내용": [
@@ -2010,14 +1714,8 @@
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-013 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "docker inspect <CONTAINER ID> | grep SecurityOpt",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT12-2"
                     }
                   ]
                 },
@@ -2025,9 +1723,6 @@
                   "단계": 4,
                   "제목": "추가 권한 획득 제한 설정 적용 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-044 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker ps --quiet --all | xargs docker inspect --format '{{ .Id }}: SecurityOpt={{ .HostConfig.SecurityOpt }}'",
                       "언어": "sh"
@@ -2041,15 +1736,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
-                {
                   "단계": 4,
                   "제목": "컨테이너 옵션 실행",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-045 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "docker run --security-opt=no-new-privileges",
                       "언어": "sh"
@@ -2069,9 +1758,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK13"
-                },
                 {
                   "표": {
                     "열": [
@@ -2110,9 +1796,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR13"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2137,35 +1820,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT13"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.service 파일의 소유자 및 소유 그룹 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-046 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /lib/systemd/system/docker.service",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG21 page=526 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /lib/systemd/system/docker.service\n-rw-r--r-- 1 root root 1730  9월  4 21:30 /lib/systemd/system/docker.service",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-047 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %U:%G /lib/systemd/system/docker.service",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG22 page=526 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %U:%G /lib/systemd/system/docker.service\nroot:root",
@@ -2183,15 +1851,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM13"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.service 파일의 소유자 및 소유 그룹을 root:root로 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-048 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:root /lib/systemd/system/docker.service",
                       "언어": "sh"
@@ -2211,9 +1873,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK14"
-                },
                 {
                   "표": {
                     "열": [
@@ -2252,9 +1911,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR14"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2279,28 +1935,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT14"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.service 파일 경로 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-049 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "systemctl show -p FragmentPath docker.service",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG23 page=527 lang=text"
-                    },
-                    {
                       "코드블록": "test@k8s-master:~$  systemctl show -p FragmentPath docker.service\nFragmentPath=/lib/systemd/system/docker.service",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT14-2"
                     }
                   ]
                 },
@@ -2309,14 +1953,8 @@
                   "제목": "docker.service 파일의 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-050 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /lib/systemd/system/docker.service",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG24 page=527 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /lib/systemd/system/docker.service\n-rw-r--r-- 1 root root 1730  9월  4 21:30 /lib/systemd/system/docker.service",
@@ -2334,15 +1972,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM14"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.service 파일 접근 권한 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-051 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 644 /lib/systemd/system/docker.service",
                       "언어": "sh"
@@ -2362,9 +1994,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK15"
-                },
                 {
                   "표": {
                     "열": [
@@ -2403,9 +2032,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR15"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2430,28 +2056,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT15"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.socket 파일 경로 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-052 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "systemctl show -p FragmentPath docker.socket",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG25 page=528 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:~# systemctl show -p FragmentPath docker.socket\nFragmentPath=/lib/systemd/system/docker.socket",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT15-2"
                     }
                   ]
                 },
@@ -2460,28 +2074,16 @@
                   "제목": "docker.socket 파일의 소유자 및 소유 그룹 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-053 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /lib/systemd/system/docker.socket",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG26 page=528 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /lib/systemd/system/docker.socket\n-rw-r--r-- 1 root root 295  9월  4 21:30 /lib/systemd/system/docker.socket",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-054 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %U:%G /lib/systemd/system/docker.socket",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG27 page=528 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %U:%G /lib/systemd/system/docker.socket\nroot:root",
@@ -2496,15 +2098,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM15"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.socket 파일 소유자 및 소유 그룹 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-055 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:root /lib/systemd/system/docker.socket",
                       "언어": "sh"
@@ -2524,9 +2120,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK16"
-                },
                 {
                   "표": {
                     "열": [
@@ -2565,9 +2158,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR16"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2592,28 +2182,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT16"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.socket 파일 경로 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-056 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "systemctl show -p FragmentPath docker.socket",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG28 page=529 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:~# systemctl show -p FragmentPath docker.socket\nFragmentPath=/lib/systemd/system/docker.socket",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT16-2"
                     }
                   ]
                 },
@@ -2622,14 +2200,8 @@
                   "제목": "docker.socket 파일의 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-057 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /lib/systemd/system/docker.socket",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG29 page=529 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /lib/systemd/system/docker.socket\n-rw-r--r-- 1 root root 295  9월  4 21:30 /lib/systemd/system/docker.socket",
@@ -2644,15 +2216,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM16"
-                },
-                {
                   "단계": 4,
                   "제목": "docker.socket 파일 접근 권한 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-058 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 644 /lib/systemd/system/docker.socket",
                       "언어": "sh"
@@ -2672,9 +2238,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK17"
-                },
                 {
                   "표": {
                     "열": [
@@ -2713,9 +2276,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR17"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2740,35 +2300,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT17"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/docker 디렉터리 소유자 및 소유 그룹 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-059 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -ld /etc/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG30 page=530 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -ld /etc/docker\ndrwxr-xr-x 2 root root 4096  9월  2 02:35 /etc/docker",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-060 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %U:%G /etc/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG31 page=530 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %U:%G /etc/docker\nroot:root",
@@ -2783,15 +2328,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM17"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/docker 디렉터리 소유자 및 소유 그룹 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-061 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:root /etc/docker",
                       "언어": "sh"
@@ -2811,9 +2350,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK18"
-                },
                 {
                   "표": {
                     "열": [
@@ -2852,9 +2388,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR18"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2879,35 +2412,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT18"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/docker 디렉터리 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-062 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -ld /etc/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG32 page=531 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -ld /etc/docker\ndrwxr-xr-x 2 root root 4096  9월  2 02:35 /etc/docker",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-063 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %a /etc/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG33 page=531 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~#\nroot@k8s-master:~# stat -c %a /etc/docker\n755",
@@ -2922,15 +2440,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM18"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/docker 디렉터리 접근 권한 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-064 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 755 /etc/docker",
                       "언어": "sh"
@@ -2950,9 +2462,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK19"
-                },
                 {
                   "표": {
                     "열": [
@@ -2991,9 +2500,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR19"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3018,35 +2524,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT19"
-                },
-                {
                   "단계": 4,
                   "제목": "/var/run/docker.sock 파일 소유자 및 소유 그룹 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-065 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /var/run/docker.sock",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG34 page=532 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /var/run/docker.sock\nsrw-rw---- 1 root docker 0 10월  11 16:39 /var/run/docker.sock",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-066 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %U:%G /var/run/docker.sock",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG35 page=532 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %U:%G /var/run/docker.sock\nroot:docker",
@@ -3060,9 +2551,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM19"
-                },
                 {
                   "단계": 4,
                   "제목": "/var/dun/docker.sock 파일 소유자 및 소유 그룹 수정",
@@ -3096,9 +2584,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK20"
-                },
                 {
                   "표": {
                     "열": [
@@ -3137,9 +2622,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR20"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3164,35 +2646,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT20"
-                },
-                {
                   "단계": 4,
                   "제목": "/var/run/docker.sock 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-069 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /var/run/docker.sock",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG36 page=533 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /var/run/docker.sock\nsrw-rw---- 1 root docker 0 10월  11 16:39 /var/run/docker.sock",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-070 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %a /var/run/docker.sock",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG37 page=533 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %a /var/run/docker.sock\n660",
@@ -3207,15 +2674,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM20"
-                },
-                {
                   "단계": 4,
                   "제목": "/var/dun/docker.sock 파일 접근 권한 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-071 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 660 /var/run/docker.sock",
                       "언어": "sh"
@@ -3235,9 +2696,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK21"
-                },
                 {
                   "표": {
                     "열": [
@@ -3276,9 +2734,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR21"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3303,35 +2758,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT21"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/docker/daemon.json 파일 소유자 및 소유 그룹 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-072 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/docker/daemon.json",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG38 page=534 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /etc/docker/daemon.json\n-rw-r--r-- 1 root root 156  9월  2 02:35 /etc/docker/daemon.json",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-073 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %U:%G /etc/docker/daemon.json",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG39 page=534 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %U:%G /etc/docker/daemon.json\nroot:root",
@@ -3346,15 +2786,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM21"
-                },
-                {
                   "단계": 4,
                   "제목": "daemon.json 파일 소유자 및 소유 그룹 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-074 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown root:root /etc/docker/daemon.json",
                       "언어": "sh"
@@ -3374,9 +2808,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK22"
-                },
                 {
                   "표": {
                     "열": [
@@ -3415,9 +2846,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR22"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3442,35 +2870,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT22"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/docker/daemon.json 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-075 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/docker/daemon.json",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG40 page=535 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /etc/docker/daemon.json\n-rw-r--r-- 1 root root 156  9월  2 02:35 /etc/docker/daemon.json",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-076 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %a /etc/docker/daemon.json",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG41 page=535 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %a /etc/docker/daemon.json\n644",
@@ -3485,15 +2898,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM22"
-                },
-                {
                   "단계": 4,
                   "제목": "daemon.json 파일 접근 권한 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-077 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 644 /etc/docker/daemon.json",
                       "언어": "sh"
@@ -3513,9 +2920,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK23"
-                },
                 {
                   "표": {
                     "열": [
@@ -3554,9 +2958,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR23"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3581,35 +2982,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT23"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/default/docker 파일 소유자 및 소유 그룹 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-078 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/default/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG42 page=536 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /etc/default/docker\n-rw-r--r-- 1 root root 642  7월  22 05:33 /etc/default/docker",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-079 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %U:%G /etc/default/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG43 page=536 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %U:%G /etc/default/docker\nroot:root",
@@ -3623,9 +3009,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM23"
-                },
                 {
                   "단계": 4,
                   "제목": "/etc/default/docker 파일 소유자 및 소유 그룹 수정",
@@ -3669,9 +3052,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK24"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -3709,9 +3089,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR24"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3736,35 +3113,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT24"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/default/docker 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-082 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/default/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG44 page=537 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# ls -l /etc/default/docker\n-rw-r--r-- 1 root root 642  7월  22 05:33 /etc/default/docker",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-083 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "stat -c %a /etc/default/docker",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG45 page=537 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# stat -c %a /etc/default/docker\n644",
@@ -3778,9 +3140,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM24"
-                },
                 {
                   "단계": 4,
                   "제목": "/etc/default/docker 파일 접근 권한 수정",
@@ -3824,9 +3183,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK25"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -3864,9 +3220,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR25"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3891,15 +3244,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT25"
-                },
-                {
                   "단계": 4,
                   "제목": "컨테이너를 실행시킨 계정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker ps --quiet --all | xargs docker inspect --format '{{ .Id }}: User={{.Config.User }}'",
                       "언어": "sh"
@@ -3912,9 +3259,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM25"
-                },
                 {
                   "단계": 4,
                   "제목": "Dockerfile에 아래의 내용 추가",
@@ -3937,9 +3281,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK26"
-                },
                 {
                   "표": {
                     "열": [
@@ -3978,9 +3319,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR26"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4005,21 +3343,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT26"
-                },
-                {
                   "단계": 4,
                   "제목": "아래 명령어를 입력하여 ‘1‘을 반환하는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-086 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "echo $DOCKER_CONTENT_TRUST",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG46 page=539 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# echo $DOCKER_CONTENT_TRUST\n\nroot@k8s-master:~#",
@@ -4037,15 +3366,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM26"
-                },
-                {
                   "단계": 4,
                   "제목": "사용하는 shell에 아래의 내용을 추가",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-087 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "export DOCKER_CONTENT_TRUST=1",
                       "언어": "sh"
@@ -4074,9 +3397,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK27"
-                },
                 {
                   "표": {
                     "열": [
@@ -4115,9 +3435,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR27"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4142,28 +3459,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT27"
-                },
-                {
                   "단계": 4,
                   "제목": "프로세스 확인을 통해 SELinux 옵션 적용 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-015 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ps -ef | grep docker | grep selinux-enabled",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG47 page=540 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:~# ps -ef | grep docker | grep selinux-enabled\nroot@k8s-master:~#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT27-2"
                     }
                   ]
                 },
@@ -4171,9 +3476,6 @@
                   "단계": 4,
                   "제목": "명령어를 입력하여 SELinux 옵션 적용 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-088 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker ps --quiet --all | xargs docker inspect --format '{{ .Id }}: SecurityOpt={{ .HostConfig.SecurityOpt }}'",
                       "언어": "sh"
@@ -4186,9 +3488,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM27"
-                },
                 {
                   "단계": 4,
                   "제목": "SELinux 활성화",
@@ -4211,9 +3510,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK28"
-                },
                 {
                   "표": {
                     "열": [
@@ -4252,9 +3548,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR28"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4279,21 +3572,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT28"
-                },
-                {
                   "단계": 4,
                   "제목": "ssh 목록 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-089 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "docker ps --quiet",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-090 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "docker exec <컨테이너 ID> ps -el",
@@ -4308,21 +3592,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM28"
-                },
-                {
                   "단계": 4,
                   "제목": "컨테이너에서 ssh를 제거하고 docker exec, docker attach 명령어 통해 컨테이너 접속",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-091 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "docker exec --interactive --tty $INSTANCE_ID sh",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-092 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "docker attach $INSTANCE_ID",
@@ -4343,9 +3618,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK29"
-                },
                 {
                   "표": {
                     "열": [
@@ -4384,9 +3656,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR29"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4411,28 +3680,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT29"
-                },
-                {
                   "단계": 4,
                   "제목": "privileged 포트 매핑 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-093 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker ps --quiet --all",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "docker inspect <CONTAINER ID> | grep -A 50 NetworkSettings | grep Ports",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT29-2"
                     }
                   ]
                 },
@@ -4440,9 +3697,6 @@
                   "단계": 4,
                   "제목": "컨테이너 전체 목록 출력 옵션을 통해 포트 매핑 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-094 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker ps -a",
                       "언어": "sh"
@@ -4455,9 +3709,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM29"
-                },
                 {
                   "단계": 4,
                   "제목": "privileged가 아닌 포트로 매핑",
@@ -4480,9 +3731,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK30"
-                },
                 {
                   "표": {
                     "열": [
@@ -4521,9 +3769,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR30"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4548,15 +3793,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT30"
-                },
-                {
                   "단계": 4,
                   "제목": "PIDs cgroup 제한 설정 적용 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker ps --quiet --all | xargs docker inspect --format '{{ .Id }}:PidsLimit= {{ .HostConfig.PidsLimit }}'",
                       "언어": "sh"
@@ -4573,15 +3812,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM30"
-                },
-                {
                   "단계": 4,
                   "제목": "컨테이너 시작 시 —pids-limit 플래그를 사용 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-095 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "docker run -it --pids-limit 100 <image_id>",
                       "언어": "sh"
@@ -4601,9 +3834,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK31"
-                },
                 {
                   "표": {
                     "열": [
@@ -4642,9 +3872,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR31"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4669,28 +3896,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT31"
-                },
-                {
                   "단계": 4,
                   "제목": "ifconfig 명령어를 통해 Default bridge docker0를 사용하고 있는지 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ifconfig | grep docker",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG48 page=544 lang=text"
-                    },
-                    {
                       "코드블록": "root@k8s-master:~# ifconfig | grep docker\ndocker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT31-2"
                     }
                   ]
                 },
@@ -4699,14 +3914,8 @@
                   "제목": "docker 명령어로 Default bridge docker0를 사용하고 있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-096 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "docker network ls --quiet | xargs xargs docker network inspect --format '{{.Name }}: {{ .Options }}' | grep name",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG49 page=544 lang=text"
                     },
                     {
                       "코드블록": "root@k8s-master:~# docker network ls --quiet | xargs xargs docker network inspect --format '{{.Name }}: {{\nbridge: map[com.docker.network.bridge.default_bridge:true com.docker.network.bridge.enable_icc:true com.do\nst_binding_ipv4:0.0.0.0 com.docker.network.bridge.name:docker0 com.docker.network.driver.mtu:1500]",
@@ -4721,17 +3930,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM31"
-                },
-                {
                   "단계": 4,
                   "제목": "Default bridge docker() 비활성화",
                   "내용": [
                     {
                       "본문": "1) /etc/default/docker 파일 내 DOCKER_OPTS=“--icc=false” 설정\n2) /lib/systemd/system/docker.service 파일에 아래의 내용 수정\n3) docker 데몬 재시작"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-097 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "docker network inspect bridge",
@@ -4766,9 +3969,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK32"
-                },
                 {
                   "표": {
                     "열": [
@@ -4807,9 +4007,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR32"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4834,15 +4031,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT32"
-                },
-                {
                   "단계": 4,
                   "제목": "UsrnsMode 값 반환 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-019 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "docker ps --quiet --all | xargs docker inspect --format '{{ .Id }} :UsernsMode={{ .HostConfig.UsernsMode }}'",
                       "언어": "sh"
@@ -4858,9 +4049,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM32"
-                },
                 {
                   "단계": 4,
                   "제목": "호스트, 컨테이너 user namespaces 공유 제한",
@@ -4890,9 +4078,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

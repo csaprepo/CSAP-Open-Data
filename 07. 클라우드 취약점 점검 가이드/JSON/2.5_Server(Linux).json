@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.5_Server(Linux).md",
   "제목": "2.5 Server(Linux)",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.5 Server(Linux)",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=SRV_LINUX id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 5] Server(Linux) 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -265,9 +255,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -305,9 +292,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -332,9 +316,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "root 계정 telnet 제한 확인",
                   "내용": [
@@ -347,9 +328,6 @@
                     },
                     {
                       "본문": "> ※ CentOS 8, Ubuntu 20.04 이상부터 /etc/securetty 파일이 존재하지 않으며 telnet 비활성화 디폴트 적용"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -376,17 +354,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "root 계정 telnet 접속 제한 설정",
                   "내용": [
                     {
                       "본문": "1) /etc/securetty 파일에서 pts/0 ~ pts/x 설정 제거 또는 주석처리"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -405,9 +377,6 @@
               "단계": 3,
               "제목": "비고",
               "내용": [
-                {
-                  "원본주석": "@block name=table cols=argument,description id=TB"
-                },
                 {
                   "표": {
                     "열": [
@@ -452,9 +421,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -492,9 +458,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -518,9 +481,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
                 {
                   "단계": 4,
                   "제목": "패스워드 복잡도 설정 적용 확인 (RedHat 계열)",
@@ -552,9 +512,6 @@
                     {
                       "코드블록": "   [root@localhost pam.d]# cat /etc/security/pwquality.conf\n   # Configuration for systemwide password quality limits\n   # Defaults:\n   #\n   # Number of characters in the new password that must not be present in the\n   # old password.\n   # difok = 1\n   #\n   # Minimum acceptable size for the new password (plus one if\n   # credits are not disabled which is the default). (See pam_cracklib manual.)\n   # Cannot be set to lower value than 6.\n   # minlen = 8\n   #\n   # The maximum credit for having digits in the new password. If less than 0\n   # it is the minimum number of digits in the new password.\n   # dcredit = 0\n   #\n   # The maximum credit for having uppercase characters in the new password.\n   # If less than 0 it is the minimum number of uppercase characters in the new\n   # password.\n   # ucredit = 0\n   #\n   # The maximum credit for having lowercase characters in the new password.\n   # If less than 0 it is the minimum number of lowercase characters in the new\n   # password.\n   # lcredit = 0\n   #\n   # The maximum credit for having other characters in the new password.\n   # If less than 0 it is the minimum number of other characters in the new\n   # password.\n   # ocredit = 0",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -592,9 +549,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 복잡도 설정 및 enforce_for_root 적용 (RedHat 계열)",
                   "내용": [
@@ -614,9 +568,6 @@
                     },
                     {
                       "본문": "minlen = 8, dcredit=-1, ucredit=-1,lcredit=-1,ocredt=-1으로 수정\n\n   > ※ 복잡도 설정은 system-auth 또는 pwquality.conf 파일에 적용해야 하지만 enforce_for_root 설정은 반드시 system-auth 파일에 적용해야 함"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -657,9 +608,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -697,9 +645,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -724,9 +669,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 임계값 설정 확인 (Debian 계열)",
                   "내용": [
@@ -743,9 +685,6 @@
                     {
                       "코드블록": "   auth  required  pam_tally2.so  deny=5  no_magic_root  (첫 번째 단락 2번째 줄)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -790,9 +729,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 임계값 5회 이하로 설정 (Debian 계열)",
                   "내용": [
@@ -802,9 +738,6 @@
                     {
                       "코드블록": "   vi /etc/pam.d/common-auth",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -854,9 +787,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -894,9 +824,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -921,24 +848,15 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 최대 사용 기간 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-031 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/login.defs",
                       "언어": "sh"
                     },
                     {
                       "본문": "PASS_MAX_DAYS 값 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -947,14 +865,8 @@
                   "제목": "계정별 패스워드 최대 사용 기간 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-032 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/passwd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=132 lang=text"
                     },
                     {
                       "코드블록": "sshd:!!:18323::::::\navahi:!!:18323::::::\npostfix:!!:18323::::::\ntcpdump:!!:18323::::::\nsjko:$1$lxvebFkE$GWoI2y4/AV9cLDYmJwbAV.:18323:0:99999:7:::\nsaned:!!:18324::::::\ncouchdb:!!:18526::::::\n[root@localhost ~]#",
@@ -969,28 +881,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 최대 사용 기간 90일 이하로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-033 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/login.defs",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-034 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "PASS_MAX_DAYS 90",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM4-2"
                     }
                   ]
                 },
@@ -998,9 +898,6 @@
                   "단계": 4,
                   "제목": "계정별 패스워드 최대 사용 기간 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-035 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chage -M 90 [계정명]",
                       "언어": "sh"
@@ -1020,9 +917,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -1061,9 +955,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1088,28 +979,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/shadow 파일 존재 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-036 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -l /etc/shadow",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG8 page=133 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:~# ls -l /etc/shadow\n-rw-r----- 1 root shadow 1787 12월  7 10:56 /etc/shadow",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -1118,14 +997,8 @@
                   "제목": "/etc/passwd 파일 내 두 번째 필드가 “x”표시가 되어 있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-037 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/passwd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG9 page=133 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# cat /etc/passwd\nroot:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin\nsys:x:3:3:sys:/dev:/usr/sbin/nologin\nsync:x:4:65534:sync:/bin:/bin/sync\ngames:x:5:60:games:/usr/games:/usr/sbin/nologin\nman:x:6:12:man:/var/cache/man:/usr/sbin/nologin\nlp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin\nmail:x:8:8:mail:/var/mail:/usr/sbin/nologin",
@@ -1140,21 +1013,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "쉐도우 패스워드 정책 적용 방법",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-038 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "pwconv",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -1162,9 +1026,6 @@
                   "단계": 4,
                   "제목": "일반 패스워드 정책 적용 방법",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-039 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "pwunconv",
                       "언어": "sh"
@@ -1184,9 +1045,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -1225,9 +1083,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1252,21 +1107,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "echo $PATH 명령어로 현재 설정된 PATH 값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-040 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "echo $PATH",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG10 page=134 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# echo $PATH\n/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin",
@@ -1284,21 +1130,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "vi 편집기를 이용하여 root 계정의 설정 파일(~/.profile 과 /etc/profile)을 연 후",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-041 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/profile",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM6-2"
                     }
                   ]
                 },
@@ -1324,9 +1161,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1365,9 +1199,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1392,9 +1223,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템에서 소유자나 그룹이 존재하지 않는 파일 및 디렉터리를 검색",
                   "내용": [
@@ -1404,9 +1232,6 @@
                     {
                       "코드블록": "   find / -nouser -nogroup",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-043 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "find /etc /tmp /bin /sbin \\( -nouser -o -nogroup \\) -xdev -exec ls -al {} \\; 2> /dev/null",
@@ -1421,28 +1246,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "소유자가 존재하지 않는 파일이나 디렉터리가 불필요한 경우 rm 명령으로 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-044 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "rm <file_name>",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-045 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "rm -rf <directory_name>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
                     }
                   ]
                 },
@@ -1450,9 +1263,6 @@
                   "단계": 4,
                   "제목": "필요한 경우 chown 명령으로 소유자 및 그룹 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-046 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown <user_name> <file_name>",
                       "언어": "sh"
@@ -1472,9 +1282,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1513,9 +1320,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1540,21 +1344,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/passwd 파일의 접근 권한 및 소유자 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-047 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/passwd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG11 page=136 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ls -l /etc/passwd\n-rw-r--r-- 1 root root 3408 12월  7 10:56 /etc/passwd",
@@ -1569,21 +1364,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/passwd 파일 소유자 및 권한 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-048 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown root /etc/passwd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-049 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 644 /etc/passwd",
@@ -1604,9 +1390,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1645,9 +1428,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1672,21 +1452,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/shadow 파일 접근 권한 및 소유자 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-050 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/shadow",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG12 page=137 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ls -l /etc/shadow\n-rw-r----- 1 root shadow 1787 12월  7 10:56 /etc/shadow\nroot@ubuntu:~#",
@@ -1701,21 +1472,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/shadow 파일 소유자 및 권한 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-051 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown root /etc/shadow",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-052 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 400 /etc/shadow",
@@ -1736,9 +1498,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1777,9 +1536,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1804,21 +1560,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/hosts 파일 접근 권한 및 소유자 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-053 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/hosts",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG13 page=138 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ls -l /etc/hosts\n-rw-r--r-- 1 root root 235  8월   7 15:12 /etc/hosts\nroot@ubuntu:~#",
@@ -1833,21 +1580,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/hosts 파일 접근 권한 644, 소유자 root로 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-054 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 644 /etc/hosts",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-055 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root /etc/hosts",
@@ -1868,9 +1606,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1909,9 +1644,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1936,21 +1668,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/(x)inetd.conf 파일 접근 권한 및 소유자 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-056 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/(x)inetd.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG14 page=139 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost ~]# ls -l /etc/xinetd.conf\n-rw-r--r--. 1 root root 0 Sep 16 13:44 /etc/xinetd.conf",
@@ -1965,21 +1688,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/(x)inetd.conf 파일 접근 권한 644, 소유자 root로 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-057 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 644 /etc/(x)inetd.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-058 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root /etc/(x)inetd.conf",
@@ -2000,9 +1714,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -2041,9 +1752,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2068,21 +1776,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/(r)syslog.conf 파일 접근 권한 및 소유자 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-059 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/(r)syslog.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG15 page=140 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ls -l /etc/rsyslog.conf\n-rw-r--r-- 1 root root 1382 12월  24  2021 /etc/rsyslog.conf\nroot@ubuntu:~#",
@@ -2097,21 +1796,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/(r)syslog.conf 파일 접근 권한 644, 소유자 root로 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-060 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 644 /etc/(r)syslog.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-061 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root /etc/(r)syslog.conf",
@@ -2141,9 +1831,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK13"
-                },
                 {
                   "표": {
                     "열": [
@@ -2182,9 +1869,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR13"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2209,21 +1893,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT13"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/services 파일 접근 권한 및 소유자 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-062 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/services",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG16 page=141 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ls -l /etc/services\n-rw-r--r-- 1 root root 12813  3월  28  2021 /etc/services",
@@ -2238,21 +1913,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM13"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/services 파일의 퍼미션을 644로, 소유자를 root로 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-063 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 644 /etc/services",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-064 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root /etc/services",
@@ -2273,9 +1939,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK14"
-                },
                 {
                   "표": {
                     "열": [
@@ -2314,9 +1977,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR14"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2341,21 +2001,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT14"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 SUID와 SGID 파일 검색하여 주요 파일의 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-065 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "find / -user root -type f \\( -perm -4000 -o -perm -2000 \\) -exec ls -lg {} \\;",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG17 page=142 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# find / -user root -type f \\( -perm -4000 -o -perm -2000 \\) -exec ls -lg {} \\;\nfind: '/proc/28019/task/28019/fdinfo/6': 그런 파일이나 디렉터리가 없습니다\nfind: '/proc/28019/fdinfo/5': 그런 파일이나 디렉터리가 없습니다\n-rwsr-xr-x 1 root 131832  9월  16 05:13 /snap/snapd/20290/usr/lib/snapd/snap-confine\n-rwsr-xr-x 1 root 131832  8월  26 02:26 /snap/snapd/20092/usr/lib/snapd/snap-confine\n-rwxr-sr-x 1 shadow 72184 11월  24  2022 /snap/core22/864/usr/bin/chage",
@@ -2370,21 +2021,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM14"
-                },
-                {
                   "단계": 4,
                   "제목": "SUID, SGID Sticky bit 설정 파일 제거",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-066 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod -s <file_name>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM14-2"
                     }
                   ]
                 },
@@ -2393,14 +2035,8 @@
                   "제목": "주기적인 감사 방법",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-067 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "find / -user root -type f \\( -perm -04000 -o -perm -02000 \\) -xdev -exec ls -al {} \\;",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM14-3"
                     }
                   ]
                 },
@@ -2409,14 +2045,8 @@
                   "제목": "반드시 사용이 필요한 경우 특정 그룹에서만 사용하도록 제한하는 방법(일반 사용자의 Setuid 사용을 제한함, 임의의 그룹만 가능)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-068 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "/usr/bin/chgrp <group_name> <setuid_file_name>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-069 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "/usr/bin/chmod 4750 <setuid_file_name>",
@@ -2446,9 +2076,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK15"
-                },
                 {
                   "표": {
                     "열": [
@@ -2487,9 +2114,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR15"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2514,28 +2138,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT15"
-                },
-                {
                   "단계": 4,
                   "제목": "사용자 홈 디렉터리 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/passwd | grep /home",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG18 page=143 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:~# cat /etc/passwd | grep /home\nsyslog:x:104:111::/home/syslog:/usr/sbin/nologin\ncups-pk-helper:x:115:122:user for cups-pk-helper service,,,:/home/cups-pk-helper:/usr/sbin/nologin\n:x:1000:1000:ksel,,,:/home/:/bin/bash\nmongodb:x:136:65534::/home/mongodb:/usr/sbin/nologin",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT15-2"
                     }
                   ]
                 },
@@ -2544,28 +2156,16 @@
                   "제목": "해당 홈 디렉터리 소유자 및 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-070 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -ld <사용자 홈 디렉터리>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG19 page=143 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ls -ld /home/\ndrwxr-x--- 22  4096 12월  11 19:40 /home/",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-071 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al <사용자 홈 디렉터리>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG20 page=143 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ls -al /home/\n합계 232\ndrwxr-x--- 22   4096 12월  11 19:40 .\ndrwxr-xr-x  3   4096  8월   7 15:14 ..\n-rw-------  1    104 12월  11 19:40 .Xauthority\n-rw-------  1  10897 12월   7 14:25 .bash_history\n-rw-r--r--  1    220  8월   7 15:14 .bash_logout\n-rw-rw-r--  1    251 12월   4 10:20 .bash_profile\n-rw-r--r--  1   3771  8월   7 15:14 .bashrc\ndrwx------ 11   4096  9월  22 10:33 .cache\ndrwx------ 11   4096  8월   7 15:46 .config",
@@ -2580,21 +2180,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM15"
-                },
-                {
                   "단계": 4,
                   "제목": "소유자 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-072 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown <user_name> <file_name>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM15-2"
                     }
                   ]
                 },
@@ -2602,9 +2193,6 @@
                   "단계": 4,
                   "제목": "일반 사용자 쓰기 권한 제거",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-073 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod o-w <file_name>",
                       "언어": "sh"
@@ -2624,9 +2212,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK16"
-                },
                 {
                   "표": {
                     "열": [
@@ -2665,9 +2250,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR16"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2692,21 +2274,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT16"
-                },
-                {
                   "단계": 4,
                   "제목": "world writable 파일 존재 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-074 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "find / -type f -perm -2 -exec ls -l {} \\;",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG21 page=144 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# find / -type f -perm -2 -exec ls -l {} \\;\n-rw-rw-rw- 1 root root 0 12월  11 20:49 /proc/sys/kernel/ns_last_pid\n-rw-rw-rw- 1 root root 0 12월  11 10:59 /proc/pressure/io\n-rw-rw-rw- 1 root root 0 12월  11 10:59 /proc/pressure/cpu",
@@ -2724,21 +2297,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM16"
-                },
-                {
                   "단계": 4,
                   "제목": "일반 사용자 쓰기 권한 제거",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-075 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod o-w <file_name>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM16-2"
                     }
                   ]
                 },
@@ -2746,9 +2310,6 @@
                   "단계": 4,
                   "제목": "파일 삭제 방법",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-076 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "rm -rf <world-writable 파일명>",
                       "언어": "sh"
@@ -2768,9 +2329,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK17"
-                },
                 {
                   "표": {
                     "열": [
@@ -2809,9 +2367,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR17"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2836,28 +2391,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT17"
-                },
-                {
                   "단계": 4,
                   "제목": "파일 소유자 및 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-077 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al /etc/hosts.equiv",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-078 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al $HOME/.rhosts",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT17-2"
                     }
                   ]
                 },
@@ -2866,14 +2409,8 @@
                   "제목": "계정 별 ‘+’ 부여 적절성 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-079 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/hosts.equiv",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-080 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "cat $HOME/.rhosts",
@@ -2887,9 +2424,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM17"
-                },
                 {
                   "단계": 4,
                   "제목": ".rhosts, hosts.equiv 파일 미사용 시",
@@ -2907,9 +2441,6 @@
                     {
                       "코드블록": "   rm -f $HOME/.rhosts",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM17-2"
                     }
                   ]
                 },
@@ -2954,9 +2485,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK18"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -2994,9 +2522,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR18"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3021,9 +2546,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT18"
-                },
-                {
                   "단계": 4,
                   "제목": "All deny 적용 확인 및 접근 허용 IP 적절성 확인 또는 iptables에서 서버로 접속 하는 IP 설정 확인",
                   "내용": [
@@ -3042,9 +2564,6 @@
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-088 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "firewall-cmd --list-all",
                       "언어": "sh"
                     },
@@ -3060,24 +2579,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM18"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/hosts.deny 파일 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-089 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/hosts.deny",
                       "언어": "sh"
                     },
                     {
                       "본문": "2) ALL deny 설정\n\n   ALL:ALL"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM18-2"
                     }
                   ]
                 },
@@ -3085,9 +2595,6 @@
                   "단계": 4,
                   "제목": "/etc/hosts.allow 파일 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-090 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/hosts.allow",
                       "언어": "sh"
@@ -3127,9 +2634,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK19"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -3167,9 +2671,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR19"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3194,21 +2695,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT19"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cron.allow 및 /etc/cron.deny 파일 접근 권한 및 소유자 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-092 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l /etc/cron.allow",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-093 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "ls -l /etc/cron.deny",
@@ -3226,21 +2718,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM19"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/cron.allow 및 /etc/cron.deny 파일의 소유자 및 권한 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-094 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown root /etc/cron.allow\nchmod 640 /etc/cron.allow",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-095 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown root /etc/cron.deny\nchmod 640 /etc/cron.deny",
@@ -3261,9 +2744,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK20"
-                },
                 {
                   "표": {
                     "열": [
@@ -3302,9 +2782,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR20"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3329,28 +2806,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT20"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/finger 파일에서 서비스 비활성화 여부 확인 (xinetd)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/xinetd.d/finger | grep disable",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG22 page=148 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost ~]# cat /etc/xinetd.d/finger | grep disable\ndisable         = no",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT20-2"
                     }
                   ]
                 },
@@ -3358,9 +2823,6 @@
                   "단계": 4,
                   "제목": "/etc/inetd.conf 파일에서 finger 서비스 라인 #처리(주석처리) 또는 삭제되어 있는지 확인 (inetd)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-096 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/inetd.conf | grep finger",
                       "언어": "sh"
@@ -3374,21 +2836,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM20"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/finger 파일에서 서비스 비활성화 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-097 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/xinetd.d/finger",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-098 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "disable = no",
@@ -3409,9 +2862,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK21"
-                },
                 {
                   "표": {
                     "열": [
@@ -3450,9 +2900,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR21"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3477,21 +2924,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT21"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/passwd 파일에 ftp 계정 존재 여부 확인 (일반 FTP)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/passwd | grep ftp",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT21-2"
                     }
                   ]
                 },
@@ -3503,21 +2941,12 @@
                       "본문": "> ※ UserAlias 항목이 주석처리 되어있거나, 없으면 양호"
                     },
                     {
-                      "원본주석": "@code id=CMD-099 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat etc/proftpd/proftpd.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-100 block=check_steps language=text role=output"
-                    },
-                    {
                       "코드블록": "UserAlias anonymous ftp",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT21-3"
                     }
                   ]
                 },
@@ -3526,14 +2955,8 @@
                   "제목": "vsftpd.conf 파일에서 anonymous_enable 값이 No로 설정되어 있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-101 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/vsftpd/vsftpd.conf (vsFTP)",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-102 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "anonymous_enable = Yes",
@@ -3548,21 +2971,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM21"
-                },
-                {
                   "단계": 4,
                   "제목": "Anonymous FTP 접속 제한 설정 방법 /etc/passwd 파일에서 ftp 또는, anonymous 계정 삭제 (일반 FTP)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-103 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "userdel ftp",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM21-2"
                     }
                   ]
                 },
@@ -3574,14 +2988,8 @@
                       "본문": "/etc/passwd 파일에서 ftp 계정 삭제"
                     },
                     {
-                      "원본주석": "@code id=CMD-104 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "userdel ftp",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM21-3"
                     }
                   ]
                 },
@@ -3616,9 +3024,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK22"
-                },
                 {
                   "표": {
                     "열": [
@@ -3657,9 +3062,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR22"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3684,28 +3086,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT22"
-                },
-                {
                   "단계": 4,
                   "제목": "rsh, rlogin, rexec (shell, login, exec) 서비스 비활성화 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/xinetd.d/rsh | grep disable",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-105 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/xinetd.d/rlogin | grep disable",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-106 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "cat /etc/xinetd.d/rexec | grep disable",
@@ -3720,16 +3110,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM22"
-                },
-                {
                   "단계": 4,
                   "제목": "vi 편집기를 이용하여 /etc/xinetd.d/ 디렉터리 내 rlogin, rsh, rexec 파일을 연 후,",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM22-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -3774,9 +3157,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK23"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -3814,9 +3194,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR23"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3841,35 +3218,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT23"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/ 디렉터리 내 echo, discard, daytime, chargen 서비스 비활성화 여부 확인 (xinetd)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/xinetd.d/echo | grep disable",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-109 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "cat /etc/xinetd.d/discard | grep disable",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-110 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/xinetd.d/daytime | grep disable",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-111 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "cat /etc/xinetd.d/chargen | grep disable",
@@ -3887,15 +3249,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM23"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/ 디렉터리 내 echo, discard, daytime, chargen 파일 열기",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-112 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/xinetd.conf/...",
                       "언어": "sh"
@@ -3965,9 +3321,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK24"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -4005,9 +3358,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR24"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4032,21 +3382,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT24"
-                },
-                {
                   "단계": 4,
                   "제목": "NFS 데몬 구동 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-009 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | grep nfsd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG23 page=152 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ps -ef | grep nfsd\nroot       41837   25472  0 21:40 pts/1    00:00:00 grep --color=auto nfsd",
@@ -4061,15 +3402,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM24"
-                },
-                {
                   "단계": 4,
                   "제목": "NFS 데몬(nfsd)을 중지",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-120 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "kill -9 [NFS 데몬 PID]",
                       "언어": "sh"
@@ -4098,9 +3433,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK25"
-                },
                 {
                   "표": {
                     "열": [
@@ -4139,9 +3471,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR25"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4166,21 +3495,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT25"
-                },
-                {
                   "단계": 4,
                   "제목": "everyone으로 시스템이 마운트 되어 있는지 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-121 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "showmount -e hostname",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT25-2"
                     }
                   ]
                 },
@@ -4188,9 +3508,6 @@
                   "단계": 4,
                   "제목": "/etc/exports 파일에서 접근 통제 설정 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-122 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/exports",
                       "언어": "sh"
@@ -4207,9 +3524,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM25"
-                },
-                {
                   "단계": 4,
                   "제목": "everyone 마운트 제거",
                   "내용": [
@@ -4219,9 +3533,6 @@
                     {
                       "코드블록": "   umount",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM25-2"
                     }
                   ]
                 },
@@ -4230,14 +3541,8 @@
                   "제목": "/etc/exports 파일에서 접근 통제 설정 (예시)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-124 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/exports",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-125 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "/data 172.27.0.0/16(rw,no_root_squash)",
@@ -4267,9 +3572,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK26"
-                },
                 {
                   "표": {
                     "열": [
@@ -4308,9 +3610,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR26"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4335,21 +3634,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT26"
-                },
-                {
                   "단계": 4,
                   "제목": "automountd 서비스 데몬 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | grep automountd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG24 page=154 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ps -ef | grep automountd\nroot       42929   25472  0 21:45 pts/1    00:00:00 grep --color=auto automountd",
@@ -4364,28 +3654,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM26"
-                },
-                {
                   "단계": 4,
                   "제목": "automountd 서비스 데몬 실행 중지",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "ps -ef | grep automountd",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-126 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "kill -9 [automountd 서비스 PID]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM26-2"
                     }
                   ]
                 },
@@ -4397,17 +3675,11 @@
                       "본문": "-1 부팅스크립트에서 automountd 제거"
                     },
                     {
-                      "원본주석": "@code id=CMD-127 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chkconfig --level 0123456 autofs off",
                       "언어": "sh"
                     },
                     {
                       "본문": "-2 아래와 같이 파일경로 확인 후 파일명 변경 (예시)"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-128 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "mv /etc/rc2.d/S28autofs /etc/rc2.d/S28autofs.orig",
@@ -4437,9 +3709,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK27"
-                },
                 {
                   "표": {
                     "열": [
@@ -4478,9 +3747,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR27"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4505,15 +3771,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT27"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/ 디렉터리 내 RPC 서비스 파일에서 비활성화 여부 확인 (xinetd)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-129 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/xinetd.d/rstatd",
                       "언어": "sh"
@@ -4529,9 +3789,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM27"
-                },
                 {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/ 디렉터리 내의 불필요한 RPC 서비스 파일 수정",
@@ -4568,9 +3825,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK28"
-                },
                 {
                   "표": {
                     "열": [
@@ -4609,9 +3863,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR28"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4636,21 +3887,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT28"
-                },
-                {
                   "단계": 4,
                   "제목": "NIS, NIS+ 서비스 구동 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | egrep \"ypserv|ypbind|ypxfrd|rpc.yppasswdd|rpc.ypupdated\" | grep -v \"grep\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG25 page=156 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ps -ef | egrep \"ypserv|ypbind|ypxfrd|rpc.yppasswdd|rpc.ypupdated\" | grep -v \"grep\"\nroot       44259       1  0 21:52 ?        00:00:00 rpc.yppasswdd\nroot@ubuntu:~#",
@@ -4665,15 +3907,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM28"
-                },
-                {
                   "단계": 4,
                   "제목": "NFS 서비스 데몬 중지",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-132 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "kill -9 [NIS, NIS+ 서비스 PID]",
                       "언어": "sh"
@@ -4693,9 +3929,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK29"
-                },
                 {
                   "표": {
                     "열": [
@@ -4734,9 +3967,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR29"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4761,15 +3991,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT29"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/ 디렉터리 내 tftp, talk, ntalk서비스 파일에서 비활성화 여부 확인 (xinetd)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-133 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/xinetd.d/tftp",
                       "언어": "sh"
@@ -4782,9 +4006,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM29"
-                },
                 {
                   "단계": 4,
                   "제목": "/etc/xinetd.d/ 디렉터리 내 tftp, talk, ntalk 파일 수정",
@@ -4821,9 +4042,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK30"
-                },
                 {
                   "표": {
                     "열": [
@@ -4862,9 +4080,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR30"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -4889,28 +4104,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT30"
-                },
-                {
                   "단계": 4,
                   "제목": "Sendmail 프로세스 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ps -ef | grep sendmail",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG26 page=158 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:~# ps -ef | grep sendmail\nroot       44515   25472  0 21:56 pts/1    00:00:00 grep --color=auto sendmail\nroot@ubuntu:~#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT30-2"
                     }
                   ]
                 },
@@ -4919,14 +4122,8 @@
                   "제목": "Sendmail 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-136 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/mail/sendmail.cf | grep DZ",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG27 page=158 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# cat /etc/mail/sendmail.cf | grep DZ\ncat: /etc/mail/sendmail.cf: 그런 파일이나 디렉터리가 없습니다",
@@ -4934,9 +4131,6 @@
                     },
                     {
                       "본문": "> ※ Sendmail을 사용하지 않는 경우, 해당사항 없음(N/A)으로 처리함"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT30-3"
                     }
                   ]
                 },
@@ -4945,14 +4139,8 @@
                   "제목": "Postfix 프로세스 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-137 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "systemctl status postfix",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG28 page=158 lang=text"
                     },
                     {
                       "코드블록": "root@RR:~# systemctl status postfix\n● postfix.service - Postfix Mail Transport Agent\n     Loaded: loaded (/lib/systemd/system/postfix.service; enabled; vendor preset: en>\n     Active: active (exited) since Wed 2023-04-19 14:15:06 KST; 1h 13min ago\n   Main PID: 1309 (code=exited, status=0/SUCCESS)\n      Tasks: 0 (limit: 4580)\n     Memory: 0B\n     CGroup: /system.slice/postfix.service\n\n 4월 19 14:15:06 RR systemd[1]: Starting Postfix Mail Transport Agent...\n 4월 19 14:15:06 RR systemd[1]: Finished Postfix Mail Transport Agent.",
@@ -4998,16 +4186,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM30"
-                },
-                {
                   "단계": 4,
                   "제목": "Sendmail 서비스 실행 여부 및 버전 점검 후, http://www.sendmail.org/ 또는, 각 OS 벤더사의 보안 패치 설치",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM30-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -5040,9 +4221,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK31"
-                },
                 {
                   "표": {
                     "열": [
@@ -5081,9 +4259,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR31"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5108,15 +4283,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT31"
-                },
-                {
                   "단계": 4,
                   "제목": "SMTP 서비스 사용 여부 및 릴레이 제한 옵션 확인 (Sendmail 사용 시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ps -ef | grep sendmail | grep -v \"grep\"",
                       "언어": "sh"
@@ -5125,21 +4294,12 @@
                       "본문": "> ※ SMTP 서비스가 비활성화되어 있는 경우, Sendmail 서비스가 미구동 상태이므로 해당사항 없음(N/A)으로 처리함"
                     },
                     {
-                      "원본주석": "@code id=CMD-140 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/mail/sendmail.cf | grep \"R$ \\*\" | grep \"Relaying denied\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG31 page=160 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:~# cat /etc/mail/sendmail.cf | grep \"R$ \\*\" | grep \"Relaying denied\"\ncat: /etc/mail/sendmail.cf: 그런 파일이나 디렉터리가 없습니다",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT31-2"
                     }
                   ]
                 },
@@ -5148,28 +4308,16 @@
                   "제목": "릴레이 제한 확인 (Postfix 사용 시)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-141 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/postfix/main.cf | grep 'mynetworks ='",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG32 page=160 lang=text"
                     },
                     {
                       "코드블록": "root@RR:~# cat /etc/postfix/main.cf | grep 'mynetworks = '\nmynetworks = 127.0.0.0/8",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-142 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/postfix/main.cf | grep 'permit_mynetworks'",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG33 page=160 lang=text"
                     },
                     {
                       "코드블록": "root@RR:~# cat /etc/postfix/main.cf | grep 'permit_mynetworks'\nsmtpd_relay_restrictions = permit_mynetworks,permit_sasl_authenticated,reject_unauth_destination",
@@ -5184,16 +4332,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM31"
-                },
-                {
                   "단계": 4,
                   "제목": "vi 편집기를 이용하여 sendmail.cf 설정파일을 연 후",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM31-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -5201,9 +4342,6 @@
                   "내용": [
                     {
                       "본문": "(수정 전) #R$* $#error $@ 5.7.1 $: \"550 Relaying denied\"\n\n(수정 후) R$* $#error $@ 5.7.1 $: \"550 Relaying denied\""
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM31-3"
                     }
                   ]
                 },
@@ -5212,14 +4350,8 @@
                   "제목": "특정 IP, domain, Email Address 및 네트워크에 대한 sendmail 접근 제한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-143 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/mail/access",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=4 form=list id=RM31-4"
                     }
                   ]
                 },
@@ -5254,9 +4386,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK32"
-                },
                 {
                   "표": {
                     "열": [
@@ -5295,9 +4424,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR32"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5322,28 +4448,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT32"
-                },
-                {
                   "단계": 4,
                   "제목": "sendmail.cf 파일에서 restrictqrun 옵션 설정 여부 확인 (Sendmail 사용)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-015 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/mail/sendmail.cf | grep PrivacyOptions",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-144 block=check_steps language=text role=output"
-                    },
-                    {
                       "코드블록": "O PrivacyOptions=authwarnings, novrfy, noexpn",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT32-2"
                     }
                   ]
                 },
@@ -5388,24 +4502,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM32"
-                },
-                {
                   "단계": 4,
                   "제목": "sendmail.cf 설정 파일 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-147 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/mail/sendmail.cf",
                       "언어": "sh"
                     },
                     {
                       "본문": "2) O PrivacyOptions= 설정 부분에 restrictqrun 옵션 추가\n\n   O PrivacyOptions=authwarnings, novrfy, noexpn (수정 전)\n\n   O PrivacyOptions=authwarnings, novrfy, noexpn, restrictqrun (수정 후)"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM32-2"
                     }
                   ]
                 },
@@ -5414,14 +4519,8 @@
                   "제목": "postfix 파일 접근 권한 및 소유자 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-148 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown /usr/sbin/postfix",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-149 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 750 /usr/sbin/postfix",
@@ -5456,9 +4555,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK33"
-                },
                 {
                   "표": {
                     "열": [
@@ -5497,9 +4593,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR33"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5524,28 +4617,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT33"
-                },
-                {
                   "단계": 4,
                   "제목": "DNS 서비스 사용 및 BIND 버전 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ps -ef | grep named",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG36 page=164 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:~# ps -ef | grep named\nroot       46313   25472  0 22:31 pts/1    00:00:00 grep --color=auto named",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-152 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "named -v",
@@ -5560,17 +4641,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM33"
-                },
-                {
                   "단계": 4,
                   "제목": "DNS 서비스를 사용할 경우, 최신 보안 패치 적용",
                   "내용": [
                     {
                       "본문": "1) BIND 버전 확인 후, 최신 보안 패치 버전으로 업데이트"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM33-2"
                     }
                   ]
                 },
@@ -5613,9 +4688,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK34"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -5653,9 +4725,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR34"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5680,21 +4749,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT34"
-                },
-                {
                   "단계": 4,
                   "제목": "/etc/named.conf 설정 파일에서 zone transfer 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-154 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/named.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-155 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "Options {\nallow-transfer{10.10.10.10;};\n};",
@@ -5712,28 +4772,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM34"
-                },
-                {
                   "단계": 4,
                   "제목": "특정 서버 Zone Transfer 지정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-156 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/named.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-157 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "Options {\nallow-transfer{10.10.10.111; 10.10.10.112;};\n};",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM34-2"
                     }
                   ]
                 },
@@ -5742,14 +4790,8 @@
                   "제목": "특정 도메인의 Zone에 대해서 제한할 경우에는 다음과 같이 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-158 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/named.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-159 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "zone \"xxx.co.kr\" {\nType master ;\nFile \"db.xxx.co.kr\";\nallow-transfer{10.10.10.111; 10.10.10.112;};\n}",
@@ -5779,9 +4821,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK35"
-                },
                 {
                   "표": {
                     "열": [
@@ -5820,9 +4859,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR35"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -5847,21 +4883,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT35"
-                },
-                {
                   "단계": 4,
                   "제목": "Linux OS 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-160 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/os-release",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG37 page=166 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# cat /etc/os-release\nPRETTY_NAME=\"Ubuntu 22.04.3 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.3 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\nroot@ubuntu:~#",
@@ -5869,9 +4896,6 @@
                     },
                     {
                       "본문": "> ※ EOL 상태인 OS 버전을 사용하고 있다면 취약"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT35-2"
                     }
                   ]
                 },
@@ -5880,14 +4904,8 @@
                   "제목": "Kernel 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-161 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "uname -r",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG38 page=166 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# uname -r\n6.2.0-37-generic\nroot@ubuntu:~#",
@@ -5901,9 +4919,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM35"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용",
@@ -5935,9 +4950,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK36"
-                },
                 {
                   "표": {
                     "열": [
@@ -5976,9 +4988,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR36"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -6003,9 +5012,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT36"
-                },
-                {
                   "단계": 4,
                   "제목": "로그 정책 수립 여부 및 정책에 따른 로그 검토 여부 확인",
                   "내용": [
@@ -6020,9 +5026,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM36"
-                },
                 {
                   "단계": 4,
                   "제목": "로그 기록 관리 및 백업",
@@ -6041,9 +5044,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.27_Kubernetes(Master).md",
   "제목": "2.27 Kubernetes(Master)",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.27 Kubernetes(Master)",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=K8S_MASTER id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 27] Kubernetes(Master) 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -170,9 +160,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -210,9 +197,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -237,9 +221,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "Master Node에서 /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자 값 설정 여부 확인",
                   "내용": [
@@ -254,9 +235,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "비인증 접근 차단",
@@ -290,9 +268,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -331,9 +306,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -358,9 +330,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "취약한 방식의 인증 사용",
                   "내용": [
@@ -375,9 +344,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "취약한 방식의 인증 사용 제한",
@@ -400,9 +366,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -441,9 +404,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -468,9 +428,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "서비스 API 외부 오픈 금지",
                   "내용": [
@@ -486,9 +443,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "서비스 API 외부 오픈 금지",
                   "내용": [
@@ -496,14 +450,8 @@
                       "본문": "1) scheduler API 서비스\n\n   etc/kubernetes/manifests/kube-scheduler.yaml 파일 내 아래와 같이 설정\n\n2) controller manager API 서비스 etc/kubernetes/manifests/kube-controller-manager.yaml 파일 내 아래와 같이 설정"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG"
-                    },
-                    {
                       "코드블록": "- kube-scheduler\n- --authentication-kubeconfig=/etc/kubernetes/scheduler.conf\n- --authorization-kubeconfig=/etc/kubernetes/scheduler.conf\n- --bind-address=127.0.0.1\n- --kubeconfig=/etc/kubernetes/scheduler.conf\n- --leader-elect=true\nimage: registry.k8s.io/kube-scheduler:v1.28.1",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2"
                     },
                     {
                       "코드블록": "- --authentication-kubeconfig=/etc/kubernetes/controller-manager.conf\n- --authorization-kubeconfig=/etc/kubernetes/controller-manager.conf\n- --bind-address=127.0.0.1\n- --client-ca-file=/etc/kubernetes/pki/ca.crt",
@@ -533,9 +481,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -574,9 +519,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -601,9 +543,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "API server 권한 제어 설정 확인",
                   "내용": [
@@ -626,9 +565,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "API server 권한 제어 설정",
                   "내용": [
@@ -643,9 +579,6 @@
               "단계": 3,
               "제목": "비고",
               "내용": [
-                {
-                  "원본주석": "@block name=table cols=mode,description id=TB4"
-                },
                 {
                   "표": {
                     "열": [
@@ -694,9 +627,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -734,9 +664,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -761,9 +688,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "Admission Control 설정 검토",
                   "내용": [
@@ -778,9 +702,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "Admission Control 설정 검토",
@@ -812,9 +733,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -853,9 +771,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -880,17 +795,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL/TLS 적용을 통한 네트워크 구간 데이터 보호",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --secure-port"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -900,9 +809,6 @@
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --kubelet-certificate-authority\n   - --kubelet-client-certificate\n   - --kubelet-client-key\n   - --kubelet-account-key-file"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT6-3"
                     }
                   ]
                 },
@@ -912,9 +818,6 @@
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --tls-cert-file\n   - --tls-private-key-file\n   - --client-ca-file"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=4 form=list id=MT6-4"
                     }
                   ]
                 },
@@ -934,17 +837,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL/TLS 적용을 통한 네트워크 구간 데이터 보호",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터를 제거 또는 0이 아닌 값으로 설정\n\n   - --secure-port"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM6-2"
                     }
                   ]
                 },
@@ -954,9 +851,6 @@
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터에 파일 추가\n\n   - --kubelet-certificate-authority=<인증서 파일>\n   - --kubelet-client-certificate=<client 인증서 파일>\n   - --kubelet-client-key=<client 키 파일>\n   - --kubelet-account-key-file=<servive account 키 파일>"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM6-3"
                     }
                   ]
                 },
@@ -966,9 +860,6 @@
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터에 파일 추가\n\n   - --tls-cert-file=<tls 인증서 파일>\n   - --tls-private-key-file=<tls 키 파일>\n   - --client-ca-file=<client ca 인증서 파일>"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=4 form=list id=RM6-4"
                     }
                   ]
                 },
@@ -994,9 +885,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1035,9 +923,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1062,9 +947,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "로그 관리",
                   "내용": [
@@ -1079,9 +961,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "로그 설정",
@@ -1104,9 +983,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1145,9 +1021,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1172,17 +1045,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "컨트롤러에 대해 개별 서비스 계정 자격증명",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-controller-manager.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --use-service-account-credentials"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1202,17 +1069,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "컨트롤러에 대해 개별 서비스 계정 자격증명",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-controller-manager.yaml 파일 내 아래의 파라미터에 설정\n\n   - --use-service-account-credentials=true"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM8-2"
                     }
                   ]
                 },
@@ -1247,9 +1108,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1288,9 +1146,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1315,17 +1170,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL/TLS 적용을 통한 클라이언트 인증",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-controller-manager.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --root-ca-file"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT9-2"
                     }
                   ]
                 },
@@ -1345,17 +1194,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL/TLS 적용을 통한 클라이언트 인증",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-controller-manager.yaml 파일 내 아래의 파라미터에 파일 추가\n\n   - --root-ca-file=<>"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM9-2"
                     }
                   ]
                 },
@@ -1381,9 +1224,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1422,9 +1262,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1449,17 +1286,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "etcd 암호화 적용",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정여부 확인\n\n   - --encryption-provider-config"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT10-2"
                     }
                   ]
                 },
@@ -1486,17 +1317,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "etcd 암호화 적용",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래의 파라미터에 파일 추가\n\n   - --encryption-provider-config=<>"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM10-2"
                     }
                   ]
                 },
@@ -1526,9 +1351,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1567,9 +1389,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1594,17 +1413,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL/TLS 적용을 통한 클라이언트 인증(etcd peer 및 클라이언트)",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/etcd.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --client-cert-auth\n   - --perr-client-cert-auth (etcd server의 경우 적용 필요 없음)"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT11-2"
                     }
                   ]
                 },
@@ -1614,9 +1427,6 @@
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/etcd.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --cert-file\n   - --key-file\n   - --peer-cert-file\n   - --peer-key-file\n\n2) /etc/kubernetes/manifests/etcd.yaml 파일 내 아래의 파라미터 존재 및 적절한 인자값 설정 여부 확인\n\n   - --etcd-certfile\n   - --etcd-keyfile\n   - --etcd-cafile"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT11-3"
                     }
                   ]
                 },
@@ -1636,17 +1446,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL/TLS 적용을 통한 클라이언트 인증(etcd peer 및 클라이언트)",
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/etcd.yaml 파일 내 아래와 같이 설정 --client-cert-auth=true 추가\n\n   --peer-client-cert-auth=true 수정 (etcd server의 경우 적용 필요 없음)"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM11-2"
                     }
                   ]
                 },
@@ -1656,9 +1460,6 @@
                   "내용": [
                     {
                       "본문": "1) /etc/kubernetes/manifests/etcd.yaml 파일 내 아래와 같이 설정 --cert-file=<인증서 파일> 추가\n\n   --key-file=<키 파일> 추가\n\n   --peer-cert-file=<peer 인증서 파일>\n\n   --peer-key-file=<peer 키 파일> 추가\n\n2) /etc/kubernetes/manifests/kube-apiserver.yaml 파일 내 아래와 같이 설정 --etcd-certfile=<etcd cert 인증서 파일> 추가\n\n   --etcd-keyfile=<etcd 키 파일> 추가\n\n   --etcd-cafile=<etcd ca 인증서 파일> 추가"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM11-3"
                     }
                   ]
                 },
@@ -1684,9 +1485,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -1725,9 +1523,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1752,9 +1547,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "컨테이너 권한 제어",
                   "내용": [
@@ -1769,9 +1561,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
                 {
                   "단계": 4,
                   "제목": "컨테이너 권한 제어",
@@ -1813,9 +1602,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK13"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1853,9 +1639,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR13"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1880,9 +1663,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT13"
-                },
-                {
                   "단계": 4,
                   "제목": "네임스페이스 공유 금지",
                   "내용": [
@@ -1905,9 +1685,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM13"
-                },
-                {
                   "단계": 4,
                   "제목": "네임스페이스 공유 금지",
                   "내용": [
@@ -1929,9 +1706,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK14"
-                },
                 {
                   "표": {
                     "열": [
@@ -1970,9 +1744,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR14"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1997,21 +1768,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT14"
-                },
-                {
                   "단계": 4,
                   "제목": "kube-apiserver.yaml 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/kube-apiserver.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT14-2"
                     }
                   ]
                 },
@@ -2020,14 +1782,8 @@
                   "제목": "kube-controller-manager.yaml 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-009 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/kube-controller-manager.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT14-3"
                     }
                   ]
                 },
@@ -2036,14 +1792,8 @@
                   "제목": "kube-scheduler.yaml 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/kube-scheduler.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=4 form=list id=MT14-4"
                     }
                   ]
                 },
@@ -2052,14 +1802,8 @@
                   "제목": "etcd.yaml 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-011 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/etcd.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=5 form=list id=MT14-5"
                     }
                   ]
                 },
@@ -2068,14 +1812,8 @@
                   "제목": "admin.conf 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/admin.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=6 form=list id=MT14-6"
                     }
                   ]
                 },
@@ -2084,14 +1822,8 @@
                   "제목": "scheduler.conf 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-013 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/scheduler.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=7 form=list id=MT14-7"
                     }
                   ]
                 },
@@ -2099,9 +1831,6 @@
                   "단계": 4,
                   "제목": "controller-manager.conf 접근 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al /etc/kubernetes/manifests/controller-manager.conf",
                       "언어": "sh"
@@ -2115,21 +1844,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM14"
-                },
-                {
                   "단계": 4,
                   "제목": "kube-apiserver.yaml 소유자 및 소유 그룹은 root, 접근 권한은 644 이하로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-015 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/kube-apiserver.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM14-2"
                     }
                   ]
                 },
@@ -2138,14 +1858,8 @@
                   "제목": "kube-controller-manager.yaml 소유자 및 소유 그룹은 root, 접근 권한은 644 이하로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-016 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/kube-controller-manager.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM14-3"
                     }
                   ]
                 },
@@ -2154,14 +1868,8 @@
                   "제목": "kube-scheduler.yaml 소유자 및 소유 그룹은 root, 접근 권한은 644 이하로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-017 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/kube-scheduler.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=4 form=list id=RM14-4"
                     }
                   ]
                 },
@@ -2170,14 +1878,8 @@
                   "제목": "etcd.yaml 소유자 및 소유 그룹은 root, 접근 권한은 644 이하로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-018 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/etcd.yaml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=5 form=list id=RM14-5"
                     }
                   ]
                 },
@@ -2186,14 +1888,8 @@
                   "제목": "admin.conf 소유자 및 소유 그룹은 root, 접근 권한은 644 이하로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-019 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/admin.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=6 form=list id=RM14-6"
                     }
                   ]
                 },
@@ -2202,14 +1898,8 @@
                   "제목": "scheduler.conf 소유자 및 소유 그룹은 root, 접근 권한은 644 이하로 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-020 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/manifests/scheduler.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=7 form=list id=RM14-7"
                     }
                   ]
                 },
@@ -2217,9 +1907,6 @@
                   "단계": 4,
                   "제목": "controller-manager.conf 소유자 및 소유 그룹은 root, 접근 권한은 644 이하로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-021 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al /etc/kubernetes/manifests/controller-manager.conf",
                       "언어": "sh"
@@ -2239,9 +1926,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK15"
-                },
                 {
                   "표": {
                     "열": [
@@ -2280,9 +1964,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR15"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2307,21 +1988,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT15"
-                },
-                {
                   "단계": 4,
                   "제목": "pki 인증서 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-022 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/pki/*.crt",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT15-2"
                     }
                   ]
                 },
@@ -2330,14 +2002,8 @@
                   "제목": "pki 키 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-023 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al /etc/kubernetes/pki/*.key",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT15-3"
                     }
                   ]
                 },
@@ -2347,9 +2013,6 @@
                   "내용": [
                     {
                       "본문": "`ls –al /var/;ib/kubernetes/` 내 pem 파일 접근 권한 확인"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-024 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "ls -al /var/;ib/kubernetes/",
@@ -2364,21 +2027,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM15"
-                },
-                {
                   "단계": 4,
                   "제목": "pki 인증서 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-025 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 644 /etc/kubernetes/pki/*.crt",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM15-2"
                     }
                   ]
                 },
@@ -2387,14 +2041,8 @@
                   "제목": "pki 키 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-026 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 600 /etc/kubernetes/pki/*.key",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM15-3"
                     }
                   ]
                 },
@@ -2402,9 +2050,6 @@
                   "단계": 4,
                   "제목": "Hardway로 설치된 경우(예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-027 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 600 /var/lib/kubernetes/*.pem",
                       "언어": "sh"
@@ -2424,9 +2069,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK16"
-                },
                 {
                   "표": {
                     "열": [
@@ -2465,9 +2107,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR16"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2492,15 +2131,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT16"
-                },
-                {
                   "단계": 4,
                   "제목": "etcd 디렉터리 접근 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-028 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -ald /var/lib/etcd",
                       "언어": "sh"
@@ -2514,15 +2147,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM16"
-                },
-                {
                   "단계": 4,
                   "제목": "etcd 디렉터리 소유자 및 소유자 그룹 root, 접근 권한 700 이하로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-029 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 700 /var/lib/etcd\nchown root:root /var/lib/etcd",
                       "언어": "sh"
@@ -2542,9 +2169,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK17"
-                },
                 {
                   "표": {
                     "열": [
@@ -2583,9 +2207,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR17"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2610,21 +2231,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT17"
-                },
-                {
                   "단계": 4,
                   "제목": "최신 업데이트 설치 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-030 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "kubectl version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=569 lang=text"
                     },
                     {
                       "코드블록": "test@k8s-master:/var/lib$ kubectl version\nClient Version: v1.28.1\nKustomize Version: v5.0.4-0.20230601165947-6ce0bf390ce3\nServer Version: v1.28.1\ntest@k8s-master:/var/lib$",
@@ -2639,15 +2251,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM17"
-                },
-                {
                   "단계": 4,
                   "제목": "최신 보안 업데이트 적용 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-031 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "kubectl version",
                       "언어": "sh"
@@ -2675,9 +2281,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

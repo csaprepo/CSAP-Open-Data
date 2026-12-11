@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.23_Nginx.md",
   "제목": "2.23 Nginx",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.23 Nginx",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=WEB_NGINX id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 23] Nginx 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -120,9 +110,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -160,9 +147,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -187,21 +171,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "기본 디렉터리 위치 확인 (예시)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [Nginx 환경 설정 파일] | grep root",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=474 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/nginx/sites-available# cat default | grep root\n        root /var/www/html;\n        # deny access to .htaccess files, if Apache's document root\n#       root /var/www/example.com;\nroot@ubuntu:/etc/nginx/sites-available#",
@@ -219,15 +194,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "기본 디렉터리 위치 변경 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-006 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Nginx 환경 설정 파일]",
                       "언어": "sh"
@@ -247,9 +216,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -288,9 +254,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -314,9 +277,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
                 {
                   "단계": 4,
                   "제목": "불필요한 디렉터리 존재 여부 확인",
@@ -344,9 +304,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요한 파일 삭제",
                   "내용": [
@@ -354,14 +311,8 @@
                       "본문": "1) 주기적으로 Nginx 설정 디렉터리 내 불필요한 파일(test, old, bak 파일 등)을 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "cd [Nginx 설치 디렉터리]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "rm -rf [불필요한 파일명]",
@@ -391,9 +342,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -432,9 +380,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -459,21 +404,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "심볼릭 링크, aliases 사용 제한 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "car [Nginx 설정 파일] | grep \"disable_symlinks",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=476 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/nginx# cat nginx.conf | grep \"disable_symlinks off\"\nroot@ubuntu:/etc/nginx#",
@@ -491,15 +427,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "심볼릭 링크 제한",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-010 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Nginx 설정 파일]",
                       "언어": "sh"
@@ -519,9 +449,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -560,9 +487,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -587,15 +511,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "파일 업로드 및 다운로드 용량 제한 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat [Ningx 설정 파일] | grep clien_max_body_size",
                       "언어": "sh"
@@ -612,15 +530,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "파일 업로드 및 다운로드 용량 제한 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Nginx 설정 파일]",
                       "언어": "sh"
@@ -640,9 +552,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -681,9 +590,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -708,15 +614,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "디렉터리 검색 기능 사용 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat [Ningx 설정 파일] | grep autoindex",
                       "언어": "sh"
@@ -733,15 +633,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "디렉터리 검색 기능 비활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-012 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Nginx 설정 파일]",
                       "언어": "sh"
@@ -761,9 +655,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -802,9 +693,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -829,21 +717,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "Nginx 프로세스 소유자 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | grep nginx",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=479 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/nginx# ps -ef | grep nginx\nroot      5322     1  0 09:48 ?        00:00:00 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;\nwww-data  5323  5322  0 09:48 ?        00:00:00 nginx: worker process\nwww-data  5324  5322  0 09:48 ?        00:00:00 nginx: worker process\nwww-data  5325  5322  0 09:48 ?        00:00:00 nginx: worker process\nwww-data  5326  5322  0 09:48 ?        00:00:00 nginx: worker process\nroot      7194  2631  0 10:24 pts/0    00:00:00 grep --color=auto nginx",
@@ -857,9 +736,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
                 {
                   "단계": 4,
                   "제목": "Nginx 데몬 user/group 변경",
@@ -889,9 +765,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -930,9 +803,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -957,15 +827,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "현재 Nginx 버전 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "[Nginx 실행 디렉터리]/nginx -v",
                       "언어": "sh"
@@ -978,9 +842,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -1008,9 +869,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

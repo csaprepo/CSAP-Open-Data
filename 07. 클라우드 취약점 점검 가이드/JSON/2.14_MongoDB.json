@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.14_MongoDB.md",
   "제목": "2.14 MongoDB",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.14 MongoDB",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_MONGO id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 14] MongoDB 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -130,9 +120,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -170,9 +157,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -197,28 +181,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "존재하는 데이터베이스 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "show dbs;",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG1 page=358 lang=text"
-                    },
-                    {
                       "코드블록": "test_mongo> show dbs\nadmin        40.00 KiB\nconfig      108.00 KiB\nlocal        40.00 KiB\ntest_mongo    8.00 KiB\ntest_mongo>",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -227,21 +199,12 @@
                   "제목": "존재하는 collection 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "use [DB 명];",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show collections;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=358 lang=text"
                     },
                     {
                       "코드블록": "test_mongo> show collections\nasd\ncollection_test\ntest_mongo>",
@@ -256,28 +219,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요한 데이터베이스 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "use [삭제할 DB명]",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@code id=CMD-009 block=remediation language=js role=command"
-                    },
-                    {
                       "코드블록": "db.dropDatabase();",
                       "언어": "js"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -286,14 +237,8 @@
                   "제목": "불필요한 collection 삭제",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-010 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "use [삭제할 collection이 존재하는 DB명]",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "db.[collection명].drop();",
@@ -314,9 +259,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -355,9 +297,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -382,21 +321,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "존재하는 계정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show users;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=359 lang=text"
                     },
                     {
                       "코드블록": "admin> show users;\n[\n  {\n    _id: 'admin.test_developer',\n    userId: UUID('bfa865d3-ac3e-44dd-bcbe-a880c785041f'),\n    user: 'test_developer',\n    db: 'admin',\n    roles: [ { role: 'readWrite', db: 'admin' } ],\n    mechanisms: [ 'SCRAM-SHA-1', 'SCRAM-SHA-256' ]\n  },\n  {\n    _id: 'admin.tester',\n    userId: UUID('c79c4bfa-2d04-4735-b0e5-e17bc668eadf'),\n    user: 'tester',\n    db: 'admin',\n    roles: [ { role: 'read', db: 'admin' } ],\n    mechanisms: [ 'SCRAM-SHA-1', 'SCRAM-SHA-256' ]\n  }\n]\nadmin>",
@@ -411,15 +341,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요한 계정 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=js role=command"
-                    },
                     {
                       "코드블록": "db.dropUser(\"계정명\");",
                       "언어": "js"
@@ -442,9 +366,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -483,9 +404,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -509,9 +427,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
                 {
                   "단계": 4,
                   "제목": "인증 옵션 확인",
@@ -542,17 +457,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "인증 옵션 사용 활성화",
                   "내용": [
                     {
                       "본문": "1) 환경설정 파일 내 security 필드 아래 authorization 값 enabled 설정\n\n   > ※ MongoDB v3.0 이하에서는 auth=true로 설정"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -561,14 +470,8 @@
                   "제목": "MongoDB 재구동 (예시)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-014 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "systemctl restart mongod",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM3-3"
                     }
                   ]
                 },
@@ -576,9 +479,6 @@
                   "단계": 4,
                   "제목": "사용자 인증 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-015 block=remediation language=js role=command"
-                    },
                     {
                       "코드블록": "db.auth(\"사용자 계정\", \"패스워드\");",
                       "언어": "js"
@@ -598,9 +498,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -639,9 +536,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -666,28 +560,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 목록 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "use admin;",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show users;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=361 lang=text"
                     },
                     {
                       "코드블록": "admin> use admin\nalready on db admin\nadmin> show users;\n[\n  {\n    _id: 'admin.test_developer',\n    userId: UUID('bfa865d3-ac3e-44dd-bcbe-a880c785041f'),\n    user: 'test_developer',\n    db: 'admin',\n    roles: [ { role: 'readWrite', db: 'admin' } ],\n    mechanisms: [ 'SCRAM-SHA-1', 'SCRAM-SHA-256' ]\n  },\n  {\n    _id: 'admin.test_root',\n    userId: UUID('152d5c6c-e4f1-4059-aff8-644e87a0bdb3'),\n    user: 'test_root',\n    db: 'admin',\n    roles: [ { role: 'root', db: 'admin' } ],\n    mechanisms: [ 'SCRAM-SHA-1', 'SCRAM-SHA-256' ]\n  },\n  {\n    _id: 'admin.test_root1',\n    userId: UUID('31141f48-1427-412f-b1c8-0d385c738198'),\n    user: 'test_root1',\n    db: 'admin',\n    roles: [\n      { role: 'readWriteAnyDatabase', db: 'admin' },\n      { role: 'userAdminAnyDatabase', db: 'admin' },\n      { role: 'dbAdminAnyDatabase', db: 'admin' }\n    ],\n    mechanisms: [ 'SCRAM-SHA-1', 'SCRAM-SHA-256' ]\n  },\n  {\n    _id: 'admin.tester',\n    userId: UUID('c79c4bfa-2d04-4735-b0e5-e17bc668eadf'),\n    user: 'tester',\n    db: 'admin',\n    roles: [ { role: 'read', db: 'admin' } ],\n    mechanisms: [ 'SCRAM-SHA-1', 'SCRAM-SHA-256' ]\n  }",
@@ -701,9 +583,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
                 {
                   "단계": 4,
                   "제목": "관리자 계정 생성",
@@ -726,9 +605,6 @@
               "단계": 3,
               "제목": "비고",
               "내용": [
-                {
-                  "원본주석": "@block name=table cols=role,description id=TB4"
-                },
                 {
                   "표": {
                     "열": [
@@ -769,9 +645,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -809,9 +682,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -836,28 +706,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "실행 파일 권한 확인 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al [MongoDB 실행 파일] | grep \"mongo*\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG6 page=363 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:/# ls -al /usr/bin | grep \"mongo*\"\n-rwxr-xr-x  1  181872200 12월 19  2013 mongod\n-rwxr-xr-x  1   16191528 11월 18 02:31 mongodump\n-rwxr-xr-x  1   15882792 11월 18 02:31 mongoexport\n-rwxr-xr-x  1   16731424 11월 18 02:31 mongofiles\n-rwxr-xr-x  1   16134272 11월 18 02:31 mongoimport\n-rwxr-xr-x  1   16522968 11월 18 02:31 mongorestore\n-rwxr-xr-x  1  129520840 12월 19  2013 mongos\n-rwxr-xr-x  1  111718960 11월 21 03:27 mongosh\n-rwxr-xr-x  1   15751912 11월 18 02:31 mongostat\n-rwxr-xr-x  1   15327224 11월 18 02:31 mongotop\nroot@ubuntu:/#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -866,14 +724,8 @@
                   "제목": "설정 파일 권한 확인 (예시)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-019 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al [MongoDB 설정 파일]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=363 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/# ls -al /etc/mongod.conf\n-rw-r--r-- 1 root root 604 11월  30 17:25 /etc/mongod.conf\nroot@ubuntu:/#",
@@ -888,21 +740,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "실행 파일, 설정 파일 소유자 수정 및 Others 실행 권한 제거",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-020 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown dba:dba [file명]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-021 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 750 [file명]",
@@ -932,9 +775,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -973,9 +813,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1000,13 +837,7 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "본문": "> ※ http interface 사용하고 있는지 확인 필요"
-                },
-                {
-                  "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                 },
                 {
                   "단계": 4,
@@ -1037,9 +868,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
                 {
                   "단계": 4,
                   "제목": "인증 옵션 추가 후, 데몬 재시작 (예시)",
@@ -1076,9 +904,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1117,9 +942,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1144,21 +966,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "환경 설정 파일에서 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [MongoDB 환경 설정 파일] | grep bind",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG10 page=365 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# cat /etc/mongod.conf | grep bind\n  bindIp: 127.0.0.1\nroot@ubuntu:~#",
@@ -1176,15 +989,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "환경 설정 파일에서 bindip 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-024 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [MongoDB 환경 설정 파일]",
                       "언어": "sh"
@@ -1216,9 +1023,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1257,9 +1061,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1283,9 +1084,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
                 {
                   "단계": 4,
                   "제목": "수동 점검",
@@ -1316,9 +1114,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "정책 수립",
                   "내용": [
@@ -1340,9 +1135,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1381,9 +1173,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1408,35 +1197,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "설치 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-025 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "mongod --version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG12 page=367 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# mongod --version\ndb version v7.0.4\nBuild Info: {\n    \"version\": \"7.0.4\",\n    \"gitVersion\": \"38f3e37057a43d2e9f41a39142681a76062d582e\",\n    \"openSSLVersion\": \"OpenSSL 3.0.2 15 Mar 2022\",\n    \"modules\": [],\n    \"allocator\": \"tcmalloc\",\n    \"environment\": {\n        \"distmod\": \"ubuntu2204\",\n        \"distarch\": \"x86_64\",\n        \"target_arch\": \"x86_64\"\n    }\n}\nroot@ubuntu:~#",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-026 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "mongosh",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG13 page=367 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# mongosh\nCurrent Mongosh Log ID: 656c9c37abd863aebfe01a0b\nConnecting to:          mongodb://127.0.0.1:27017/?directConnection=t\nUsing MongoDB:          7.0.4\nUsing Mongosh:          2.1.0\n\nFor mongosh info see: https://docs.mongodb.com/mongodb-shell/\n\ntest>",
@@ -1450,9 +1224,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -1480,9 +1251,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

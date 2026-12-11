@@ -1,20 +1,13 @@
 {
-  "원본파일": "00_통제항목_색인.md",
   "제목": "보안인증기준 해설서 통제항목별 색인",
   "통제번호": null,
   "내용": [
-    {
-      "원본주석": "@meta doc_type=csap_standards_manual_index"
-    },
     {
       "단계": 1,
       "제목": "보안인증기준 해설서 통제항목별 색인",
       "내용": [
         {
           "본문": "- 통제항목: 117개"
-        },
-        {
-          "원본주석": "@block name=index cols=control_no,title,domain,target_file id=IX"
         },
         {
           "표": {

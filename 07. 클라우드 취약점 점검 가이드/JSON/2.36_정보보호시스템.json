@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.36_정보보호시스템.md",
   "제목": "2.36 정보보호시스템",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.36 정보보호시스템",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=SEC_DEV id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 36] 정보보호시스템 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -155,9 +145,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -195,9 +182,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -222,9 +206,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "Default 계정 확인",
                   "내용": [
@@ -239,9 +220,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "Default 계정 변경",
@@ -264,9 +242,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -305,9 +280,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -332,9 +304,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "Default 패스워드 확인",
                   "내용": [
@@ -349,9 +318,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "Default 패스워드 변경",
@@ -374,9 +340,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -415,9 +378,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -442,15 +402,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "보안장비에서 제공하고 있는 계정 메뉴에서 계정별 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=730 lang=text"
-                    },
                     {
                       "코드블록": "새로생성\n이름   내부(망) 호스트 IP                  허가\nadmin  0.0.0.0/0, 0.0.0.0/0, 127.0.0.1/32  prof_admin\ntest   0.0.0.0/0, 0.0.0.0/0, 127.0.0.1/32  prof_admin",
                       "언어": "text"
@@ -467,17 +421,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "계정별 권한 부여",
                   "내용": [
                     {
                       "본문": "1) 기존 계정의 권한 검토 필요 ( 불필요한 권한 삭제 )"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -503,9 +451,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -544,9 +489,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -571,15 +513,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "보안장비에서 제공하고 있는 계정 메뉴에서 계정 및 담당자 확인",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG page=731 lang=text"
-                    },
                     {
                       "코드블록": "새로생성\n이름   내부(망) 호스트 IP                  허가\nadmin  0.0.0.0/0, 0.0.0.0/0, 127.0.0.1/32  prof_admin\ntest   0.0.0.0/0, 0.0.0.0/0, 127.0.0.1/32  prof_admin",
                       "언어": "text"
@@ -592,9 +528,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
                 {
                   "단계": 4,
                   "제목": "공용계정 및 불필요한 계정 제거",
@@ -617,9 +550,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -658,9 +588,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -685,9 +612,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "보안장비에서 제공하고 있는 메뉴에서 접속 IP나 계정 제한 확인",
                   "내용": []
@@ -699,15 +623,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "특정 IP 및 계정에서만 접속할 수 있도록 설정",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure cols=item,value id=FG2"
-                    },
                     {
                       "표": {
                         "열": [
@@ -775,9 +693,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -815,9 +730,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -842,9 +754,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "https 또는 ssh를 통한 접속 확인",
                   "내용": [
@@ -866,9 +775,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
                 {
                   "단계": 4,
                   "제목": "보안장비 접속 시, 가능하다면 SSL 등의 암호화 접속 활용",
@@ -900,9 +806,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -941,9 +844,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -968,9 +868,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "관리자의 부재 시 불법 사용자들의 접속을 차단하기 위해서 관리자의 logout을 하지 않고 자리를 비우는 실수에도 자동으로 logout 사용 여부를 확인",
                   "내용": []
@@ -982,15 +879,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "보안장비가 제공하는 Timeout 기능 활성화",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure cols=item,value id=FG3"
-                    },
                     {
                       "표": {
                         "열": [
@@ -1029,9 +920,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1069,9 +957,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1096,16 +981,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "자동 업데이트 기능 설정이 활성화되어 있는지 확인",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -1123,15 +1001,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "벤더사에 문의하여 자동 업데이트 기능 설정",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure cols=item,value id=FG4"
-                    },
                     {
                       "표": {
                         "열": [
@@ -1187,9 +1059,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1227,9 +1096,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1254,9 +1120,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "정책에 대한 주기적인 검사로 미사용 또는 불필요한 정책을 확인",
                   "내용": []
@@ -1267,9 +1130,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
                 {
                   "단계": 4,
                   "제목": "정책 적용 시 아래와 같이 적용",
@@ -1301,9 +1161,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1342,9 +1199,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1369,9 +1223,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "방화벽에서 허용되지 않은 포트 접속 확인",
                   "내용": []
@@ -1382,9 +1233,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
                 {
                   "단계": 4,
                   "제목": "아래의 보안설정방법에 따라 설정을 변경",
@@ -1416,9 +1264,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1457,9 +1302,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1484,9 +1326,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "정보보호시스템 담당자 인터뷰 및 UI 설정을 통해 정보보호시스템 이상징후 발생 시 알람 기능을 설정하고 있는지 확인",
                   "내용": [
@@ -1502,15 +1341,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "24시간 모니터링을 통한 감시가 여건상 어려울 경우 이메일이나 SMS을 통한 경고 기능 설정으로 대체",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure cols=item,value id=FG5"
-                    },
                     {
                       "표": {
                         "열": [
@@ -1578,9 +1411,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1618,9 +1448,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1645,16 +1472,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "보안장비의 Web Dash Board 모니터링 UI 확인",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT12-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -1667,9 +1487,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
                 {
                   "단계": 4,
                   "제목": "보안장비의 Web Dash Board 모니터링",
@@ -1697,9 +1514,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK13"
-                },
                 {
                   "표": {
                     "열": [
@@ -1738,9 +1552,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR13"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1765,9 +1576,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT13"
-                },
-                {
                   "단계": 4,
                   "제목": "보안장비의 SNMP 설정 메뉴에서 확인",
                   "내용": []
@@ -1779,15 +1587,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM13"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요하다면 SNMP 서비스를 중지하고, 관리를 위해 NMS 솔루션과의 연동이 필요하다면 SNMP 설정",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure cols=item,value id=FG6"
-                    },
                     {
                       "표": {
                         "열": [
@@ -1851,9 +1653,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK14"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1891,9 +1690,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR14"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1918,16 +1714,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT14"
-                },
-                {
                   "단계": 4,
                   "제목": "보안장비의 SNMP 설정 메뉴에서 Community string을 확인",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT14-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -1940,9 +1729,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM14"
-                },
                 {
                   "단계": 4,
                   "제목": "아래와 같이 SNMP Community string 변경",
@@ -1970,9 +1756,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

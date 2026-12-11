@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.18_SQLite.md",
   "제목": "2.18 SQLite",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.18 SQLite",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_SQLITE id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 18] SQLite 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -115,9 +105,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -155,9 +142,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -182,15 +166,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "DB 파일 접근 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al [DB 파일명]",
                       "언어": "sh"
@@ -204,15 +182,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "DB 파일 접근 권한 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-003 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 [DB 파일명]",
                       "언어": "sh"
@@ -232,9 +204,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -273,9 +242,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -300,15 +266,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "SQLCipher 설치 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "dpkg -l | grep -i sqlcipher",
                       "언어": "sh"
@@ -322,21 +282,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "SQLCipher 설치",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-004 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "sudo apt install sqlcipher",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -345,14 +296,8 @@
                   "제목": "SQLCipher 설치 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-005 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "sqlcipher --version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM2-3"
                     }
                   ]
                 },
@@ -441,9 +386,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -481,9 +423,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -508,9 +447,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "SHA-256 이상의 암호화 알고리즘 사용 여부 확인",
                   "내용": []
@@ -521,9 +457,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
                 {
                   "단계": 4,
                   "제목": "SHA-256 이상 암호화 알고리즘 사용",
@@ -551,9 +484,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -592,9 +522,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -619,21 +546,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "실행 파일 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "which sqlite3",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -641,9 +559,6 @@
                   "단계": 4,
                   "제목": "실행 파일 소유자 및 소유그룹, 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-015 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al [파일명]",
                       "언어": "sh"
@@ -656,9 +571,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
                 {
                   "본문": "1) 파일의 소유자 및 소유그룹을 별도의 계정으로 변경\n\n   <!-- @code id=CMD-016 block=remediation language=sh role=command -->"
                 },
@@ -686,9 +598,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -727,9 +636,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -754,21 +660,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "journal_mode 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "pragma journal_mode;",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=419 lang=text"
                     },
                     {
                       "코드블록": "sqlite> pragma journal_mode;\ndelete\nsqlite>",
@@ -783,15 +680,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "WAL mode 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-019 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "pragma journal_mode=WAL;",
                       "언어": "sh"
@@ -811,9 +702,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -852,9 +740,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -879,15 +764,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "sqlite3 --version",
                       "언어": "sh"
@@ -900,9 +779,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 버전 확인 후 업그레이드 및 패치 수행",
@@ -930,9 +806,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

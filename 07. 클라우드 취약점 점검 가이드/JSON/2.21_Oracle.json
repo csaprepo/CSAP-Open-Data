@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.21_Oracle.md",
   "제목": "2.21 Oracle",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.21 Oracle",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_ORACLE id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 21] Oracle 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -145,9 +135,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -185,9 +172,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -212,9 +196,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "기본 계정 및 패스워드 정보 확인",
                   "내용": [
@@ -230,15 +211,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "사용되는 계정의 경우 패스워드 변경 후 사용",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-001 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "alter user username identified by new_password;",
                       "언어": "sql"
@@ -247,14 +222,8 @@
                       "본문": "> ※ 그 이외에 객체 권한 부여, 기본 role 확인 및 변경 수행\n\n> ※ DBSNMP 파일의 접근권한 설정이 필요함"
                     },
                     {
-                      "원본주석": "@code id=CMD-002 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 700 snmp_rw.ora",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -262,9 +231,6 @@
                   "단계": 4,
                   "제목": "불필요한 계정 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-003 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "DROP USER 'username';",
                       "언어": "sql"
@@ -284,9 +250,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -325,9 +288,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -352,15 +312,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "활성화 계정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT USERNAME, ACCOUNT_STATUS FROM DBA_USERS WHERE ACCOUNT_STATUS='OPEN';",
                       "언어": "sql"
@@ -374,15 +328,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "활성화 계정 중 불필요한 계정 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-005 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "DROP USER 'username';",
                       "언어": "sql"
@@ -411,9 +359,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -452,9 +397,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -479,28 +421,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "유저 별 적용된 프로파일 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT USERNAME, PROFILE FROM DBA_USERS WHERE ACCOUNT_STATUS='OPEN';",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG1 page=450 lang=text"
-                    },
-                    {
                       "코드블록": "SQL> SELECT USERNAME, PROFILE FROM DBA_USERS WHERE ACCOUNT_STATUS='OPEN';\n\nUSERNAME                  PROFILE\n------------------------- --------------------\nSYS                       DEFAULT\nSYSTEM                    DEFAULT\nCLOUD_USER                DEFAULT\nCLOUD                     CLOUD1",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -509,14 +439,8 @@
                   "제목": "프로파일 리소스 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT PROFILE, RESOURCE_NAME, LIMIT FROM DBA_PROFILES;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=450 lang=text"
                     },
                     {
                       "코드블록": "PROFILE    RESOURCE_NAME              LIMIT\n---------- -------------------------- ----------\nCLOUD1     PASSWORD_LIFE_TIME         90\nCLOUD1     PASSWORD_REUSE_TIME        DEFAULT\nCLOUD1     PASSWORD_REUSE_MAX         DEFAULT\nCLOUD1     PASSWORD_VERIFY_FUNCTION   VERIFY_FUN\n                                      CTION\n\nCLOUD1     PASSWORD_LOCK_TIME         1\nCLOUD1     PASSWORD_GRACE_TIME        DEFAULT",
@@ -531,15 +455,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "프로파일 리소스 수정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "ALTER PROFILE 'profile_name' LIMIT 'resource_name' value",
                       "언어": "sql"
@@ -548,17 +466,11 @@
                       "본문": "예시)\n\n`ALTER PROFILE CLOUD1 LIMIT ‘PASSWORD_LIFE_TIME’ 90;` (패스워드 최대 사용일을 90일로 설정)"
                     },
                     {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "ALTER PROFILE CLOUD1 LIMIT 'PASSWORD_LIFE_TIME' 90;",
                       "언어": "sql"
                     },
                     {
                       "본문": "`ALTER PROFILE CLOUD1 LIMIT ‘PASSWORD_VERIFY_FUNCTION’ VERIFY_FUNCTION;` (패스워드 점검 함수로 VERIFY_FUNCTION 사용)"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-010 block=remediation language=sql role=command"
                     },
                     {
                       "코드블록": "ALTER PROFILE CLOUD1 LIMIT 'PASSWORD_VERIFY_FUNCTION' VERIFY_FUNCTION;",
@@ -588,9 +500,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -629,9 +538,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -656,24 +562,15 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "SYSDBA 권한 점검",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-011 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT USERNAME FROM V$PWFILE_USERS WHERE USERNAME NOT IN (SELECT GRANTEE FROM DBA_ROLE_PRIVS WHERE GRANTED_ROLE='DBA') AND USERNAME!='INTERNAL' AND sysdba='TRUE';",
                       "언어": "sql"
                     },
                     {
                       "본문": "> ※ 계정 출력 시 취약"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -681,9 +578,6 @@
                   "단계": 4,
                   "제목": "Admin에 부적합 계정 존재 여부 점검",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT GRANTEE, PRIVILEGE FROM DBA_SYS_PRIVS WHERE GRANTEE NOT IN ('SYS, 'SYSTEM', 'AQ_ADMINISTARTOR_ROLE', 'DBA', 'MDSYS', 'LBACSYS', 'SCHEDULER_ADMIN', 'WMSHS') AND ADMIN_OPTION='YES' AND GRANTEE NOT IN (SELECT GRANTEE FROM DBA_ROLE_PRIVS WHERE GRANTED_ROLE='DBA');",
                       "언어": "sql"
@@ -700,15 +594,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요한 계정일 경우 계정 삭제",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "DROP USER 'username';",
                       "언어": "sql"
@@ -728,9 +616,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -769,9 +654,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -796,9 +678,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "방화벽 등 보안 솔루션을 통해 원격에서 Oracle에 원격으로 접속이 가능한지 여부 파악",
                   "내용": []
@@ -809,9 +688,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "원격 OS 인증 방식이 불필요한 경우 REMOTE_OS_AUTHENT=FALSE로 설정",
@@ -829,9 +705,6 @@
                     {
                       "코드블록": "   ALTER SYSTEM SET REMOTE_OS_AUTHENT=FALSE;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -857,9 +730,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -898,9 +768,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -925,21 +792,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템 테이블에 접근할 수 있는 일반 사용자 출력",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG3 page=454 lang=text"
-                    },
-                    {
                       "코드블록": "GRANTEE                    PRIVILEGE              OWNER                  TABLE_NAME\n-------------------------- ---------------------- ---------------------- ------------------------\nAPPLICATION_TRACE_VIEWER   SELECT                 SYS                    V_$DIAG_SESS_OPT_TRACE_RE\n                                                                         CORDS\n\nAPPLICATION_TRACE_VIEWER   SELECT                 SYS                    V_$DIAG_SESS_SQL_TRACE_RE\n                                                                         CORDS\n\nAPPLICATION_TRACE_VIEWER   SELECT                 SYS                    V_$DIAG_OPT_TRACE_RECORDS\nAPPLICATION_TRACE_VIEWER   SELECT                 SYS                    V_$DIAG_SQL_TRACE_RECORDS\nAPPLICATION_TRACE_VIEWER   SELECT                 SYS                    V_$DIAG_APP_TRACE_FILE\nAUDIT_ADMIN                READ                   SYS                    V_$ASM_AUDIT_CONFIG_PARAM\n                                                                         S\n\nAUDIT_ADMIN                READ                   SYS                    GV_$ASM_AUDIT_LAST_ARCH_T\n                                                                         S",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sql role=command"
                     },
                     {
                       "코드블록": "select grantee, privilege, owner, table_name from dba_tab_privs where (owner='SYS' or table_name like 'DBA_%') and privilege <> 'EXECUTE' and grantee not in ('PUBLIC', 'AQ_ADMINISTRATOR_ROLE', 'AQ_USER_ROLE', 'AURORA$JIS$UTILITY$', 'OSE$HTTP$ADMIN', 'TRACESVR', 'CTXSYS', 'DBA', 'DELETE_CATALOG_ROLE', 'EXECUTE_CATALOG_ROLE', 'EXP_FULL_DATABASE', 'GATHER_SYSTEM_STATISTICS', 'HS_ADMIN_ROLE', 'IMP_FULL_DATABASE', 'LOGSTDBY_ADMINISTRATOR', 'MDSYS', 'ODM', 'OEM_MONITOR', 'OLAPSYS', 'ORDSYS', 'OUTLN', 'RECOVERY_CATALOG_OWNER', 'SELECT_CATALOG_ROLE', 'SNMPAGENT', 'SYSTEM', 'WKSYS', 'WKUSER', 'WMSYS', 'WM_ADMIN_ROLE', 'XDB', 'LBACSYS', 'PERFSTAT', 'XDBADMIN', 'ADM_PARALLEL_EXECUTE_TASK', 'DBFS_ROLE', 'HS_ADMIN_SELECT_ROLE', 'OLAPI_TRACE_USER', 'OLAP_XS_ADMIN', 'OWB$CLIENT', 'SYSMAN') and grantee not in (select grantee from dba_role_privs where granted_role='DBA') and grantee not in (select username from dba_users where account_status !='OPEN') order by grantee;",
@@ -954,17 +812,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요하게 테이블 접근 권한이 사용자 계정에 할당된 경우 권한 제거",
                   "내용": [
                     {
                       "본문": "`REVOKE` 권한 ON 객체 FROM USER"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-017 block=remediation language=sql role=command"
                     },
                     {
                       "코드블록": "REVOKE",
@@ -985,9 +837,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1026,9 +875,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1053,9 +899,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "Listener 파일 확인",
                   "내용": [
@@ -1063,14 +906,8 @@
                       "본문": "`cat $ORACLE_HOME/network/admin/listener.ora PASSWORD_LISTENER:` 암호화된 패스워드 저장"
                     },
                     {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat $ORACLE_HOME/network/admin/listener.ora PASSWORD_LISTENER:",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=455 lang=text"
                     },
                     {
                       "코드블록": "[oracle@localhost admin]$ cat listener.ora\n# listener.ora Network Configuration File: /u01/app/oracle/product/19.3.0/db_1/network/admin/listener.ora\n# Generated by Oracle configuration tools.\n\nLISTENER =\n  (DESCRIPTION_LIST =\n    (DESCRIPTION =\n      (ADDRESS = (PROTOCOL = TCP)(HOST = test.com)(PORT = 1539))\n      (ADDRESS = (PROTOCOL = IPC)(KEY = EXTPROC1521))\n    )\n  )",
@@ -1088,17 +925,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "Listener 파일 수정",
                   "내용": [
                     {
                       "본문": "기본 포트 변경(1539) → 원하는 포트 번호 LOCAL_OS_AUTHENTICATION_LISTENER = OFF 내용 추가"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
                     }
                   ]
                 },
@@ -1107,14 +938,8 @@
                   "제목": "Listener 접속 후 패스워드 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-019 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "lsnrctl\nchange_password",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM7-3"
                     }
                   ]
                 },
@@ -1122,9 +947,6 @@
                   "단계": 4,
                   "제목": "패스워드 변경 후 저장",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-020 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "save_config",
                       "언어": "sh"
@@ -1144,9 +966,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1185,9 +1004,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1212,9 +1028,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "sqlnet.ora 파일 내용 확인",
                   "내용": [
@@ -1222,14 +1035,8 @@
                       "본문": "`cat $ORACLE_HOME/network/admin/sqlnet.ora SQLNET.AUTHENTICATION_SERVICES` 옵션 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-021 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat $ORACLE_HOME/network/admin/sqlnet.ora SQLNET.AUTHENTICATION_SERVICES",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=456 lang=text"
                     },
                     {
                       "코드블록": "[oracle@localhost ~]$ cat $ORACLE_HOME/network/admin/sqlnet.ora\n# sqlnet.ora Network Configuration File: /u01/app/oracle/product/19.3.0/db_1/network/admin/sqlnet.ora\n# Generated by Oracle configuration tools.\n\nNAMES.DIRECTORY_PATH= (TNSNAMES, EZCONNECT)\n\n[oracle@localhost ~]$",
@@ -1244,17 +1051,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "sqlnet.ora 파일 내용 수정",
                   "내용": [
                     {
                       "본문": "`vi $ORACLE_HOME/network/admin/sqlnet.ora SQLNET.AUTHENTICATION_SERVICES=(NONE)` 추가"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-022 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi $ORACLE_HOME/network/admin/sqlnet.ora SQLNET.AUTHENTICATION_SERVICES=(NONE)",
@@ -1275,9 +1076,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1316,9 +1114,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1343,28 +1138,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "role 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-023 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT GRANTED_ROLE FROM DBA_ROLE_PRIVS WHERE GRANTEE='PUBLIC';",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG6 page=457 lang=text"
-                    },
-                    {
                       "코드블록": "SQL> SELECT GRANTED_ROLE FROM DBA_ROLE_PRIVS WHERE GRANTEE='PUBLIC';\n\nno rows selected",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT9-2"
                     }
                   ]
                 },
@@ -1373,21 +1156,12 @@
                   "제목": "Restricted PL/SQL Package 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG7 page=457 lang=text"
-                    },
-                    {
                       "코드블록": "SQL> SELECT grantee,table_name,privilege FROM dba_tab_privs WHERE grantee='PU\n_RESTORE', 'DBMS_OBFUSCATION_TOOLKIT', 'UTL_INADDR');\n\nGRANTEE                   TABLE_NAME                 PRIVILEGE\n------------------------- -------------------------- -------------------------\nPUBLIC                    DBMS_LOB                   EXECUTE\nPUBLIC                    UTL_TCP                    EXECUTE\nPUBLIC                    UTL_HTTP                   EXECUTE\nPUBLIC                    DBMS_SQL                   EXECUTE\nPUBLIC                    UTL_FILE                   EXECUTE\nPUBLIC                    UTL_INADDR                 EXECUTE\nPUBLIC                    UTL_SMTP                   EXECUTE\nPUBLIC                    DBMS_JOB                   EXECUTE\nPUBLIC                    DBMS_OBFUSCATION_TOOLKIT   EXECUTE\nPUBLIC                    DBMS_RANDOM                EXECUTE",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-024 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT GRANTEE, TABLE_NAME, PRIVILEGE FROM DBA_TAB_PRIVS WHERE GRANTEE='PUBLIC' AND PRIVILEGE='EXECUTE' AND TABLE_NAME IN('UTL_STMP', 'UTL_TCP', 'UTL_HTTP', 'UTL_FILE', 'DBMS_RANDOM', 'DBMS_LOB', 'DBMS_SQL', 'DBMS_JOB', 'DBMS_BACKUP_RESTORE', 'DBMS_OBFUSCATION_TOOLKIT', 'UTL_INADDR');",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT9-3"
                     }
                   ]
                 },
@@ -1395,9 +1169,6 @@
                   "단계": 4,
                   "제목": "Public system privileges 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-025 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT * FROM DBA_SYS_PRIVS WHERE GRANTEE='PUBLIC';",
                       "언어": "sql"
@@ -1411,15 +1182,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "권한 취소",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-026 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "REVOKE ROLE FROM PUBLIC;",
                       "언어": "sql"
@@ -1439,9 +1204,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1480,9 +1242,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1507,21 +1266,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "OS_ROLES 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-027 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SHOW PARAMETER OS_ROLES;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT10-2"
                     }
                   ]
                 },
@@ -1530,14 +1280,8 @@
                   "제목": "REMOTE_OS_ROLES 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-028 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SHOW PARAMETER REMOTE_OS_ROLES;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG8 page=458 lang=text"
                     },
                     {
                       "코드블록": "SQL> SHOW PARAMETER OS_ROLES;\n\nNAME                                 TYPE        VALUE\n------------------------------------ ----------- ------\nos_roles                             boolean     FALSE\nremote_os_roles                      boolean     FALSE",
@@ -1552,15 +1296,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "설정 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-029 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "ALTER SYSTEM SET OS_ROLES=FALSE SCOPE=spfile;\nALTER SYSTEM SET REMOTE_OS_ROLES=FALSE SCOPE=spfile;",
                       "언어": "sql"
@@ -1580,9 +1318,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1621,9 +1356,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1648,21 +1380,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "Oracle 버전 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-030 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT VERSION, PRODUCT FROM PRODUCT_COMPONENT_VERSION;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT11-2"
                     }
                   ]
                 },
@@ -1671,14 +1394,8 @@
                   "제목": "릴리즈 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-031 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT BANNER_FULL FROM V$VERSION;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG9 page=459 lang=text"
                     },
                     {
                       "코드블록": "SQL> SELECT BANNER_FULL FROM V$VERSION;\n\nBANNER_FULL\n--------------------------------------------------------------------------------\nOracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production\nVersion 19.3.0.0.0",
@@ -1692,9 +1409,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용",
@@ -1713,9 +1427,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -1754,9 +1465,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1781,9 +1489,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "데이터베이스 감사기록 정책 및 백업 정책 수립 확인",
                   "내용": []
@@ -1794,9 +1499,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
                 {
                   "단계": 4,
                   "제목": "데이터베이스 감사기록 정책 및 백업 정책 수립",
@@ -1811,9 +1513,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

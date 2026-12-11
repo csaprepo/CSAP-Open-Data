@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.35_Network_Device.md",
   "제목": "2.35 Network Device",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.35 Network Device",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=NET_DEV id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 35] Network Device 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -145,9 +135,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -185,9 +172,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -212,35 +196,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 패스워드 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show running-config",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=700 lang=text"
                     },
                     {
                       "코드블록": "line con 0\n!\nline aux 0\n!\nline vty 0 4\n login\n!\n!\n!\nend",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=text role=output"
-                    },
-                    {
                       "코드블록": "line con 0\npassword <password>\nlogin\nline vty 0 4\npassword <password>\nlogin",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -249,14 +218,8 @@
                   "제목": "[Juniper] 패스워드 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show configuration",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "system {\nroot-authentication {\nencrypted-password \"password\";\n## SECRET-DATA\n}\nlogin {\nuser mims {\nfull-name mims;\nuid 2000;\nclass super-user;\nauthentication {\nencrypted-password \"password\";\n## SECRET-DATA\n}",
@@ -271,21 +234,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] Privileged mode 암호화 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-007 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "enable secret <패스워드>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -294,14 +248,8 @@
                   "제목": "vty 패스워드 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "line vty 0 4\nlogin\npassword <패스워드>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM-3"
                     }
                   ]
                 },
@@ -310,14 +258,8 @@
                   "제목": "Console 패스워드 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "line console 0\nlogin\npassword <패스워드>",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=4 form=list id=RM-4"
                     }
                   ]
                 },
@@ -326,21 +268,12 @@
                   "제목": "[Juniper] root 패스워드 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-010 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "set system root-authentication plain-text-password",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-011 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "New Password :\nRetype new password:",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=5 form=list id=RM-5"
                     }
                   ]
                 },
@@ -349,9 +282,6 @@
                   "제목": "User 계정 패스워드 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-012 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "edit system login",
                       "언어": "sh"
                     },
@@ -359,21 +289,12 @@
                       "본문": "`edit user` 계정명"
                     },
                     {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "edit user",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-014 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "set authentication plain-text-password",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-015 block=remediation language=text role=output"
                     },
                     {
                       "코드블록": "New Password :\nRetype new password:",
@@ -403,9 +324,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -444,9 +362,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -471,21 +386,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 패스워드 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show running-config",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=703 lang=text"
                     },
                     {
                       "코드블록": "Router#show running-config\nBuilding configuration...\n\nCurrent configuration : 679 bytes\n!\nversion 15.1\nno service timestamps log datetime msec\nno service timestamps debug datetime msec\nno service password-encryption\n!\nhostname Router\n!\n!\n!\nline con 0\n password nobiz\n login\n!",
@@ -493,9 +399,6 @@
                     },
                     {
                       "본문": "enable password <패스워드>\n\nline con 0\n\npassword <패스워드>"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -504,14 +407,8 @@
                   "제목": "[Juniper] 패스워드 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show configuration",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "system {\nroot-authentication {\nencrypted-password \"<password>\"; ## SECRET-DATA\n}\nlogin {\nclass super-user-local {\nidle-timeout 1;\npermissions all;\n}\nuser ksel {\nfull-name monitor;\nuid 110;\nclass super-user-local;\nauthentication {\nencrypted-password \"<password>\"; ## SECRET-DATA",
@@ -525,9 +422,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "패스워드 설정을 참고하여 패스워드 설정 시 아래와 같은 규칙을 적용하여 변경",
@@ -550,9 +444,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -591,9 +482,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -618,35 +506,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 패스워드 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-019 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show running-config",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "no service password-encryption",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG3 page=705 lang=text"
-                    },
-                    {
                       "코드블록": "Router#show running-config\nBuilding configuration...\n\nCurrent configuration : 804 bytes\n!\nversion 16.6.4\nno service timestamps log datetime msec\nno service timestamps debug datetime msec\nno service password-encryption\n!",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -655,14 +528,8 @@
                   "제목": "[Juniper] 패스워드 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-021 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show configuration",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-022 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "password {\nformat sha1;\n}",
@@ -677,24 +544,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 명령어를 통해 패스워드 암호화 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-023 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "service password-encryption\nenable algorithm-type sha256\nsecret cisco",
                       "언어": "sh"
                     },
                     {
                       "본문": "> ※ 단순 암호화 설정할 경우 취약한 암호화 알고리즘이 적용되므로 SHA2 이상 암호화 알고리즘 적용이 필요"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -702,9 +560,6 @@
                   "단계": 4,
                   "제목": "[Juniper] 명령어를 통해 plain-text password 설정 시 암호를 sha2으로 암호화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-024 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "set system login password format sha2",
                       "언어": "sh"
@@ -733,9 +588,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -774,9 +626,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -801,28 +650,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 설정 정보 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-025 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "show running-config",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG4 page=707 lang=text"
-                    },
-                    {
                       "코드블록": "!\nline con 0\n!\nline aux 0\n!\nline vty 0 4\n login\n!\n!\n!\nend",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -831,14 +668,8 @@
                   "제목": "[Juniper] 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-026 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "Show configuration",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-027 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "firewall {\nfamily inet {\nfilter local-access-control {\nterm terminal-access {\nfrom {\naddress {\n192.168.xxx.xxx/24;\n}\nprotocol tcp;\nport [ssh telnet];\n}\nthen accept;\n}\nterm terminal-access-denied {\nfrom {\nprotocol tcp;\nport [ssh telnet];\n}\nthen {\nlog;\nreject;\n}\n}\nterm default-term {\nthen accept;\n}\n}\n}\n}",
@@ -853,21 +684,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 다음 명령어를 통해 VTY 접근 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-001 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "access-list [1-99] {permit|deny} [Source Network] [WildcardMask]\naccess-list [1-99] {deny|permit} any\nline vty 0 4\naccess-class [1-99] in",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM4-2"
                     }
                   ]
                 },
@@ -876,9 +698,6 @@
                   "제목": "[Juniper] 다음 명령어를 통해 VTY 접근 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-028 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "edit firewall family inet filter filter-name",
                       "언어": "sh"
                     },
@@ -886,14 +705,8 @@
                       "본문": "`set term rule-name1 from address` 허용 지정 IP/32"
                     },
                     {
-                      "원본주석": "@code id=CMD-029 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "set term rule-name1 from address",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-030 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "set term rule-name1 from protocol tcp\nset term rule-name1 from port ssh\nset term rule-name1 from port telnet\nset term rule-name1 then accept\nset term rule-name2 from protocol tcp\nset term rule-name2 from port ssh\nset term rule-name2 from port telnet\nset term rule-name2 then log\nset term rule-name2 then reject\nset term default-term then accept\nexit\nset interfaces lo0 unit 0 family inet filter input filer-name\nset interfaces lo0 unit 0 family inet address 127.0.0.1/32",
@@ -923,9 +736,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -964,9 +774,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -991,49 +798,28 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-031 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show running-config",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=710 lang=text"
                     },
                     {
                       "코드블록": "!\nline con 0\n!\nline aux 0\n!\nline vty 0 4\n login\n!\n!\n!\nend",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-032 block=check_steps language=text role=output"
-                    },
-                    {
                       "코드블록": "line con 0",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-033 block=check_steps language=sql role=command"
                     },
                     {
                       "코드블록": "exec-timeout <minute> <second>",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@code id=CMD-034 block=check_steps language=text role=output"
-                    },
-                    {
                       "코드블록": "line vty 0 4",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-035 block=check_steps language=sql role=command"
                     },
                     {
                       "코드블록": "exec-timeout <minute> <second>\nexec-timeout 0 0",
@@ -1041,9 +827,6 @@
                     },
                     {
                       "본문": "> ※ Telnet에 대한 timeout이 발생하지 않도록 하는 설정으로 이를 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -1102,15 +885,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 다음 명령어를 통해 Session Timeout 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-040 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "line vty 0 4",
                       "언어": "sh"
@@ -1119,14 +896,8 @@
                       "본문": "`exec-timeout 5 0 →` 접속 후 5분 동안 어떠한 입력이 없는 경우"
                     },
                     {
-                      "원본주석": "@code id=CMD-041 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "exec-timeout 5 0 →",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -1135,14 +906,8 @@
                   "제목": "자동 종료 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-042 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "line con 0",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-043 block=remediation language=sql role=command"
                     },
                     {
                       "코드블록": "exec-timeout <minute> <second>",
@@ -1150,26 +915,17 @@
                     },
                     {
                       "본문": "→ idle timeout 시간을 분, 초로 설정"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-044 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "line vty 0 4",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-045 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "exec-timeout <minute> <second>",
                       "언어": "sql"
                     },
                     {
                       "본문": "→ idle timeout 시간을 분, 초로 설정"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM5-3"
                     }
                   ]
                 },
@@ -1178,17 +934,11 @@
                   "제목": "[Juniper] Session Timeout 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-046 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "set system login class class-name idle-timeout 1\nset system login class class-name permissions all",
                       "언어": "sh"
                     },
                     {
                       "본문": "`set system login user` 계정명 class class-name"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-047 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "set system login user",
@@ -1209,9 +959,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -1250,9 +997,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1277,28 +1021,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "[Cisco] 다음 명령어를 통해 버전 정보를 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-048 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "show version",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG8 page=713 lang=text"
-                    },
-                    {
                       "코드블록": "Router>show version\nCisco IOS Software [Everest], ISR Software (X86_64_LINUX_IOSD-UNIVERSALK9-M),\nVersion 16.6.4,RELEASE SOFTWARE (fc3)\nTechnical Support: http://www.cisco.com/techsupport\nCopyright (c) 1986-2018 by Cisco Systems, Inc.\nCompiled Sun 08-Jul-18 04:33 by mcpre",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -1307,14 +1039,8 @@
                   "제목": "[Juniper] 다음 명령어를 통해 버전 정보를 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-049 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show version",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG9 page=713 lang=text"
                     },
                     {
                       "코드블록": "root> show version\nModel: olive\nJUNOS Base OS boot [12.1R1.9]\nJUNOS Base OS Software Suite [12.1R1.9]\nJUNOS Kernel Software Suite [12.1R1.9]\nJUNOS Crypto Software Suite [12.1R1.9]\nJUNOS Packet Forwarding Engine Support (M/T Common) [12.1R1.9]\nJUNOS Packet Forwarding Engine Support (M20/M40) [12.1R1.9]\nJUNOS Online Documentation [12.1R1.9]\nJUNOS Runtime Software Suite [12.1R1.9]\nJUNOS Routing Software Suite [12.1R1.9]",
@@ -1329,13 +1055,7 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "본문": "[CISCO], [Juniper] 공통"
-                },
-                {
-                  "원본주석": "@block name=remediation method_no=2 form=list id=RM6-2"
                 },
                 {
                   "단계": 4,
@@ -1368,9 +1088,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1409,9 +1126,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1436,28 +1150,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP 설정 현황 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-050 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "show snmp",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG10 page=715 lang=text"
-                    },
-                    {
                       "코드블록": "Router#show snmp\n%SNMP agent not enabled",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT7-2"
                     }
                   ]
                 },
@@ -1466,14 +1168,8 @@
                   "제목": "[Juniper] SNMP 설정 현황 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-051 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show configuration",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-052 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "snmp {\n...\n}",
@@ -1488,24 +1184,14 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP 서비스를 사용하지 않을 경우 다음 명령어를 통해 비활성화",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
                   "제목": "[Juniper] SNMP 서비스를 사용하지 않을 경우 다음 명령어를 통해 비활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-053 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "delete snmp",
                       "언어": "sql"
@@ -1534,9 +1220,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1575,9 +1258,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1602,28 +1282,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP community string 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-054 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "snmp-server community community_string RO 2",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG11 page=716 lang=text"
-                    },
-                    {
                       "코드블록": "!\nsnmp-server community public RW\n!",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1632,14 +1300,8 @@
                   "제목": "[Juniper] SNMP ACL 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-055 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show configuration",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-056 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "community name {\nauthorization read-only;",
@@ -1654,24 +1316,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP ACL 적용",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-057 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "config terminal\nsnmp-server Community <커뮤니티 명>",
                       "언어": "sh"
                     },
                     {
                       "본문": "> ※ snmp-server community command는 IOS v10.0부터 기능 제공"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM8-2"
                     }
                   ]
                 },
@@ -1680,17 +1333,11 @@
                   "제목": "[Juniper] SNMP community string 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-058 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "edit snmp",
                       "언어": "sh"
                     },
                     {
                       "본문": "`rename community` 기존-community-string to community 새로운-community-string"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-059 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "rename community",
@@ -1711,9 +1358,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1752,9 +1396,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1779,35 +1420,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP ACL 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-060 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show run",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-061 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "access-list 1 permit xxx.xxx.xxx.xxx\nsnmp-server community Community_string RO 1",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG12 page=718 lang=text"
-                    },
-                    {
                       "코드블록": "access-list 3 permit host 192.168.150.143\naccess-list 3 deny any\n!\n!\n!\n!\nsnmp-server community public RW",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT9-2"
                     }
                   ]
                 },
@@ -1816,14 +1442,8 @@
                   "제목": "[Juniper] SNMP ACL 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-062 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show configuration firewall filter",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-063 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "snmp {\n...\nclient-list list0 {\n192.168.100.123/32;\n}\ncommunity snmp-syp {\nprotect: authorization read-only;\nprotect: client-list-name list0;\nor clients {\n192.168.40.128/32;\n}\nor\ncommunity \"community-ed-10$\" {\nclient-list-name prefixlist;\n}\n}\npolicy-options {\nprefix-list prefixlist{\n192.168.100.32/32;\n192.168.100.40/32;\n192.168.100.80/32;",
@@ -1838,21 +1458,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP ACL 적용",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-002 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "snmp-server community Community_string [ro | rw] [number]\n. access-list [number] permit xxx.xxx.xxx.xxx",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM9-2"
                     }
                   ]
                 },
@@ -1920,9 +1531,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -1960,9 +1568,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1987,35 +1592,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP Community 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-069 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show run",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-070 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "snmp-server community community_string RO 2",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG13 page=720 lang=text"
-                    },
-                    {
                       "코드블록": "!\nsnmp-server community public RO\n!",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT10-2"
                     }
                   ]
                 },
@@ -2024,21 +1614,12 @@
                   "제목": "[Juniper] SNMP Community 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-071 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show configuration",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG14 page=720 lang=text"
-                    },
-                    {
                       "코드블록": "root> show configuration\n## Last commit: 2012-05-11 11:54:23 UTC by root\nversion 12.1R1.9;\nsystem {\n    syslog {\n        user * {\n            any emergency;\n        }\n        file messages {\n            any notice;\n            authorization info;\n        }\n        file interactive-commands {\n            interactive-commands any;\n        }\n    }\n    ## Warning: missing mandatory statement(s): 'root-authentication'\n}",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-072 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "community name {\nauthorization read-only;",
@@ -2053,9 +1634,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] SNMP Community 권한을 Read Only로 설정",
                   "내용": [
@@ -2063,20 +1641,11 @@
                       "본문": "`snmp-server community <스트링 명> RO` (읽기 권한)"
                     },
                     {
-                      "원본주석": "@code id=CMD-073 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "snmp-server community <스트링 명> RO",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM10-2"
-                    },
-                    {
                       "본문": "**[Juniper]**"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-074 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "edit snmp",
@@ -2084,9 +1653,6 @@
                     },
                     {
                       "본문": "`set community` 기존-community-string authorization read-only"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-075 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "set community",
@@ -2107,9 +1673,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -2148,9 +1711,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2175,28 +1735,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] TFTP 설정 현황 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-076 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "show run",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@code id=CMD-077 block=check_steps language=text role=output"
-                    },
-                    {
                       "코드블록": "tftp-server",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT11-2"
                     }
                   ]
                 },
@@ -2205,14 +1753,8 @@
                   "제목": "[Juniper] TFTP 설정 현황 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-078 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show system",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-079 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "services {\ntftp-server;\n}",
@@ -2227,21 +1769,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] TFTP 서비스 비활성화",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-080 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "no tftp-server",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM11-2"
                     }
                   ]
                 },
@@ -2249,9 +1782,6 @@
                   "단계": 4,
                   "제목": "[Juniper] TFTP 서비스 비활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-081 block=remediation language=sql role=command"
-                    },
                     {
                       "코드블록": "delete system services tftp-server",
                       "언어": "sql"
@@ -2280,9 +1810,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -2321,9 +1848,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2348,21 +1872,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 해당 인터페이스 Shutdown 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-082 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show ip interface brief",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG15 page=723 lang=text"
                     },
                     {
                       "코드블록": "R1#show ip interface brief\nInterface              IP-Address      OK? Method Status                Protocol\nFastEthernet0/0        unassigned      YES unset  up                    up\nFastEthernet0/0.10     182.16.255.254  YES manual up                    up\nFastEthernet0/0.20     182.30.255.254  YES manual up                    up\nFastEthernet0/1        unassigned      YES unset  administratively down down\nSerial0/0/0            100.100.100.2   YES manual up                    up\nSerial0/0/1            unassigned      YES unset  administratively down down\nVlan1                  unassigned      YES unset  administratively down down",
@@ -2370,9 +1885,6 @@
                     },
                     {
                       "본문": "> ※ Protocol 필드에 해당 포트가 down/up이 되어 있는지 확인 할 수 있다."
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT12-2"
                     }
                   ]
                 },
@@ -2392,21 +1904,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
-                {
                   "단계": 4,
                   "제목": "[CISCO] 사용하지 않은 인터페이스 차단",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-083 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "interface fastethernet 0/1\nshutdown",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM12-2"
                     }
                   ]
                 },
@@ -2437,9 +1940,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

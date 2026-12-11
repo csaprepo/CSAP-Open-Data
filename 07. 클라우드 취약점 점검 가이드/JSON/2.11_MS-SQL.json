@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.11_MS-SQL.md",
   "제목": "2.11 MS-SQL",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.11 MS-SQL",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_MSSQL id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 11] MS-SQL 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -125,9 +115,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -165,9 +152,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -192,9 +176,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 불필요한 계정 삭제",
                   "내용": [
@@ -202,28 +183,16 @@
                       "본문": "1) Microsoft SQL Server Mnagement Studio → 새 쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT log.name AS [Name]",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": ",log.type_desc\n,log.is_disabled AS [IsDisabled]\n,log.create_date AS [CreateDate]\nFROM sys.server_principals AS log\nWHERE (\nlog.type in ('U', 'G', 'S', 'C', 'K')\nAND log.principal_id not between 101 and 255\nAND log.name <> N'##MS_AgentSigningCertificate##'\n) ORDER BY [Name] ASC",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG1 page=318 lang=text"
-                    },
-                    {
                       "코드블록": "    Name  type_desc  IsDisabled  CreateDate\n1   ##MS_PolicyEventProcessingLogin##  SQL_LOGIN      1  2022-10-08 06:32:02.537\n2   ##MS_PolicyTsqlExecutionLogin##    SQL_LOGIN      1  2022-10-08 06:32:02.543\n3   DESKTOP-GKBIOVI\\LLL                WINDOWS_LOGIN  0  2023-12-04 16:50:25.910\n4   NT AUTHORITY\\SYSTEM                WINDOWS_LOGIN  0  2023-12-04 16:50:25.937\n5   NT Service\\MSSQLSERVER             WINDOWS_LOGIN  0  2023-12-04 16:50:25.930\n6   NT SERVICE\\SQLSERVERAGENT          WINDOWS_LOGIN  0  2023-12-04 16:50:26.543\n7   NT SERVICE\\SQLTELEMETRY            WINDOWS_LOGIN  0  2023-12-04 16:50:27.460\n8   NT SERVICE\\SQLWriter               WINDOWS_LOGIN  0  2023-12-04 16:50:25.920\n9   NT SERVICE\\Winmgmt                 WINDOWS_LOGIN  0  2023-12-04 16:50:25.927\n10  sa                                 SQL_LOGIN      1  2003-04-08 09:10:35.460",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -247,17 +216,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 불필요한 계정 삭제",
                   "내용": [
                     {
                       "본문": "1) SQL Server Management Studio → 새 쿼리\n2) DROP login “로그인 사용자 계정명“"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -283,9 +246,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -324,9 +284,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -351,9 +308,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 확인",
                   "내용": [
@@ -361,21 +315,12 @@
                       "본문": "1) SQL Server Management Studio → 새 쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "EXEC sp_helpsrvrolemember 'sysadmin'",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG3 page=320 lang=text"
-                    },
-                    {
                       "코드블록": "결과\n    ServerRole  MemberName  MemberSID\n1  sysadmin  sa                         0x01\n2  sysadmin  DESKTOP-GKBIOVI\\LLL        0x010500000000000515000000CD2728479C267E7EC42339…\n3  sysadmin  NT SERVICE\\SQLWriter       0x010600000000000550000000732B9753646EF90356745CB…\n4  sysadmin  NT SERVICE\\Winmgmt         0x0106000000000005500000005A048DDFF9C7430AB450D4…\n5  sysadmin  NT Service\\MSSQLSERVER     0x010600000000000550000000E20F4FE7B15874E48E19026…\n6  sysadmin  NT SERVICE\\SQLSERVERAGENT  0x010600000000000550000000DCA88F14B79FD47A992A3D…",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -399,9 +344,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 역할 제거",
                   "내용": [
@@ -409,14 +351,8 @@
                       "본문": "1) SQL Server Management Studio → 새 쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-004 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "EXEC sp_droprolemember '<구성원 이름>', 'sysadmin'",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -442,9 +378,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -483,9 +416,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -510,9 +440,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "sa 패스워드 설정 확인",
                   "내용": [
@@ -528,17 +455,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 변경",
                   "내용": [
                     {
                       "본문": "1) SQL Server Management Studio → 새 쿼리\n2) ALTER LOGIN sa WITH password=’변경할 패스워드‘;"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -564,9 +485,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -605,9 +523,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -632,9 +547,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "데이터베이스에 부여된 Guest 계정 확인",
                   "내용": [
@@ -657,9 +569,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "데이터베이스에 존재하는 Guest 계정 비활성화",
                   "내용": [
@@ -667,14 +576,8 @@
                       "본문": "1) SQL Server Management Studio → 새 쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-005 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "USE [해당 데이터베이스]",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-006 block=remediation language=sql role=command"
                     },
                     {
                       "코드블록": "REVOKE connect FROM guest;",
@@ -695,9 +598,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -736,9 +636,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -763,9 +660,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 프로시저 확인",
                   "내용": [
@@ -773,21 +667,12 @@
                       "본문": "1) SQL Server Management Studio → 새쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT object_name(id) AS sp, user_name(id) AS grantee, user_name(grantor) AS 'Granted by' FROM sysprotects WHERE object_name(id) LIKE '%xp_reg%'",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG6 page=324 lang=text"
-                    },
-                    {
                       "코드블록": "결과\n    sp  grantee  Granted by\n1  xp_regread  NULL  dbo",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -811,9 +696,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 프로시저 제한",
                   "내용": [
@@ -821,21 +703,12 @@
                       "본문": "1) SQL Server Management Studio → 새쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "USE master;",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "REVOKE <권한> ON object :: <시스템 확자 저장 프로시저명> TO public;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -854,9 +727,6 @@
               "단계": 3,
               "제목": "비고",
               "내용": [
-                {
-                  "원본주석": "@block name=table cols=procedure_a,procedure_b,procedure_c id=TB5"
-                },
                 {
                   "표": {
                     "열": [
@@ -897,9 +767,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -937,9 +804,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -964,9 +828,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 프로시저 확인",
                   "내용": [
@@ -974,14 +835,8 @@
                       "본문": "1) SQL Server Management Studio → 새쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT name, value FROM sys.configurations WHERE name = 'xp_cmdshell';",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG8 page=326 lang=text"
                     },
                     {
                       "코드블록": "결과\n    name  value\n1  xp_cmdshell  0",
@@ -989,9 +844,6 @@
                     },
                     {
                       "본문": "> ※ xp_cmdshell 값이 0(false)일 경우 양호"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -1018,9 +870,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 프로시저 확인",
                   "내용": [
@@ -1028,14 +877,8 @@
                       "본문": "1) SQL Server Management Studio → 새쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "EXEC sp_configure 'xp_cmdshell', 0;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM6-2"
                     }
                   ]
                 },
@@ -1070,9 +913,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1111,9 +951,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1138,17 +975,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "개체 탐색기를 통해 확인",
                   "내용": [
                     {
                       "본문": "1) SQL Server Management Studio → 개체 탐색기 → 컴퓨터 이름 → 오른쪽 마우스 → 보안 → 로그인 감사 설정 여부 확인\n2) (실패한 로그인만/성공한 로그인만/실패한 로그인과 성공한 로그인 모두) 이 3가지 중 1가지가 설정되어 있는지 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT7-2"
                     }
                   ]
                 },
@@ -1168,17 +999,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "개체 탐색기를 통해 로그 활성화",
                   "내용": [
                     {
                       "본문": "1) SQL Server Management Studio → 개체 탐색기 → 컴퓨터 이름 → 오른쪽 마우스 → 보안 → 로그인 감사 설정 여부 확인\n2) (실패한 로그인만/성공한 로그인만/실패한 로그인과 성공한 로그인 모두) 이 3가지 중 1가지로 설정"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
                     }
                   ]
                 },
@@ -1204,9 +1029,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1245,9 +1067,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1272,9 +1091,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "새 쿼리를 통해 현재 버전 확인",
                   "내용": [
@@ -1282,14 +1098,8 @@
                       "본문": "1) SQL Server Management Studio → 새 쿼리"
                     },
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT @@VERSION;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG10 page=329 lang=text"
                     },
                     {
                       "코드블록": "결과\n    (열 이름 없음)\n1  Microsoft SQL Server 2022 (RTM) - 16.0.1000.6 (X…",
@@ -1303,9 +1113,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용",
@@ -1333,9 +1140,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

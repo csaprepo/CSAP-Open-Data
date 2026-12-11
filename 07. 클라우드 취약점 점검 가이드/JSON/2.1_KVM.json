@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.1_KVM.md",
   "제목": "2.1 KVM",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.1 KVM",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=HYP_KVM id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 1] KVM 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -115,9 +105,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -155,9 +142,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -182,21 +166,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요한 계정 및 의심스러운 계정 존재 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "grep /bin/bash /etc/passwd | cut -f1 -d:",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -215,9 +190,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "계정 삭제",
@@ -249,9 +221,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -290,9 +259,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -317,21 +283,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "Session Timeout 설정 정보 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/profile | grep TMOUT",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=15 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/# cat /etc/profile | grep TMOUT\nreadonly TMOUT=600;\nexport TMOUT",
@@ -346,28 +303,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "Sesstion Timeout 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-003 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/profile",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-004 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "readonly TMOUT=600;\nexport TMOUT",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -375,9 +320,6 @@
                   "단계": 4,
                   "제목": "설정 적용",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-005 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "source /etc/profile",
                       "언어": "sh"
@@ -397,9 +339,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -438,9 +377,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -465,21 +401,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "iptables 설정 확인(Ubuntu)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "iptables -L -n -v",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -488,14 +415,8 @@
                   "제목": "iptables 설정 확인(CentOS)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "iptables -t nat -L",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT3-3"
                     }
                   ]
                 },
@@ -503,9 +424,6 @@
                   "단계": 4,
                   "제목": "ssh telnet 등 포트 포워딩 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "iptables -L FORWARD",
                       "언어": "sh"
@@ -518,9 +436,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
                 {
                   "단계": 4,
                   "제목": "iptables 기본 정책을 DROP 설정 후, 접근 허용 IP 등록",
@@ -562,9 +477,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -602,9 +514,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -629,21 +538,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 입력하여 Default Bridge 사용 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "virsh net-list",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=17 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/# virsh net-list\n Name      State    Autostart   Persistent\n--------------------------------------------\n br0       active   yes         yes\n default   active   yes         yes",
@@ -658,28 +558,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "Default Bridge 제거 후, 별도 네트워크 브릿지 생성하여 사용",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "virsh net-destroy default",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-014 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "virsh net-undefine default",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-015 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "service libvirtd restart",
@@ -709,9 +597,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -750,9 +635,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -777,9 +659,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "인터뷰를 통해 로그 기록 정책 확인",
                   "내용": [
@@ -794,9 +673,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "로그 기록 및 백업",
@@ -828,9 +704,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -869,9 +742,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -896,56 +766,32 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "KVM 커널 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "libvirtd --version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=19 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/# libvirtd --version\nlibvirtd (libvirt) 6.0.0",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "virsh version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=19 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/# virsh version\nCompiled against library: libvirt 6.0.0\nUsing library: libvirt 6.0.0\nUsing API: QEMU 6.0.0\nRunning hypervisor: QEMU 4.2.1",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "virsh version --daemon",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG5 page=19 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:/# virsh version --daemon\nCompiled against library: libvirt 6.0.0\nUsing library: libvirt 6.0.0\nUsing API: QEMU 6.0.0\nRunning hypervisor: QEMU 4.2.1\nRunning against daemon: 6.0.0",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -953,9 +799,6 @@
                   "단계": 4,
                   "제목": "QEMU 애뮬레이션 버전 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-019 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "kvm --version",
                       "언어": "sh"
@@ -969,16 +812,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM6-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
@@ -1003,9 +839,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

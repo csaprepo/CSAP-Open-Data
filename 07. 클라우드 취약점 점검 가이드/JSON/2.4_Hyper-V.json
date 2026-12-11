@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.4_Hyper-V.md",
   "제목": "2.4 Hyper-V",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.4 Hyper-V",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=HYP_HYPERV id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 4] Hyper-V 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -135,9 +125,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -175,9 +162,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -202,9 +186,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "가상 머신 기본 경로 확인",
                   "내용": [
@@ -223,9 +204,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "가상 머신 기본 경로 변경",
@@ -248,9 +226,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -289,9 +264,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -316,9 +288,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "가상 머신 기본 경로 확인",
                   "내용": [
@@ -337,9 +306,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "가상 머신 기본 경로 변경",
@@ -362,9 +328,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -403,9 +366,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -430,9 +390,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "Hyper-V 설정 파일의 디렉터리 권한 확인",
                   "내용": [
@@ -448,15 +405,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "가상 머신 및 가상 하드디스크 디렉터리 권한에 Administrators 및 생성한 소유자 외의 계정 및 권한 제거",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG page=110 lang=text"
-                    },
                     {
                       "코드블록": "[windows.vhdx 속성] 보안\n개체 이름              C:\\Users\\Public\\Documents\\Hyper-V\\Virtual har\n그룹 또는 사용자 이름  SYSTEM\n  Administrators (WIN-JO4FNA86S9J\\Administrators)\n  Hyper-V Administrators (WIN-JO4FNA86S9J\\Hyper-V Admini…\n  A9159F95-7187-481B-9FE6-9BC8CB0E1A4A\nSYSTEM의 사용 권한  허용  거부\n모든 권한           [v]\n수정                [v]\n읽기 및 실행        [v]\n읽기                [v]\n쓰기                [v]\n특정 권한",
                       "언어": "text"
@@ -485,9 +436,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -526,9 +474,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -553,17 +498,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "Windows 방화벽 내 IP 설정 확인",
                   "내용": [
                     {
                       "본문": "고급 보안이 포함된 windows 방화벽 → 인/아웃바운드 규칙 → Hyper-V WMI(TCP-in) 정책 → 영역→ 원격 IP주소 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=112 lang=text"
                     },
                     {
                       "코드블록": "[고급 보안이 포함된 Windows 방화벽] 인바운드 규칙 › Hyper-V - WMI(TCP-In) 속성 › 영역\n로컬 IP 주소\n(o) 모든 IP 주소\n( ) 다음 IP 주소\n원격 IP 주소\n(o) 모든 IP 주소\n( ) 다음 IP 주소",
@@ -578,15 +517,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "인가된 IP만 접근 가능하도록 IP 주소 설정",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure cols=item,value id=FG2"
-                    },
                     {
                       "표": {
                         "열": [
@@ -620,9 +553,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -661,9 +591,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -688,17 +615,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "서버 내 계정 목록 확인",
                   "내용": [
                     {
                       "본문": "net user → 계정 목록 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=113 lang=text"
                     },
                     {
                       "코드블록": "C:\\Users\\Administrator>net user\n\n에 대한 사용자 계정\n\n-------------------------------------------------------------------------------\nAdministrator            DefaultAccount           Guest\n명령을 잘 실행했습니다.",
@@ -712,9 +633,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "Administrator 계정 외 별도의 Hyper-V 계정을 생성하여 Hyper-V를 관리",
@@ -733,9 +651,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -774,9 +689,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -801,9 +713,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 내 원격 사용 설정 확인",
                   "내용": [
@@ -826,15 +735,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "Root\\CIMV2와 Root\\virtualization의 불필요한 계정 및 RemoteAccess 권한 제거",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=115 lang=text"
-                    },
                     {
                       "코드블록": "[보안 대상: ROOT\\virtualization] 보안\n그룹 또는 사용자 이름  Authenticated Users\n  LOCAL SERVICE\n  NETWORK SERVICE\n  Administrators (WIN-JO4FNA86S9J\\Administrators)\n  Hyper-V Administrators (WIN-JO4FNA86S9J\\Hyper-V Admini…\nAuthenticated Users의 사용 권한  허용  거부\n전체 쓰기                        [ ]   [ ]\n일부 쓰기                        [ ]   [ ]\n공급자 쓰기                      [v]   [ ]\n계정 사용                        [v]   [ ]\n원격으로부터 사용 가능           [ ]   [ ]",
                       "언어": "text"
@@ -854,9 +757,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -895,9 +795,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -922,9 +819,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "가상 OS 내 MAC 주소 스푸핑 사용 기능 확인",
                   "내용": [
@@ -943,9 +837,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "가상 OS 내 MAC 주소 스푸핑 사용 체크 해제",
@@ -968,9 +859,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1009,9 +897,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1036,9 +921,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "가상 OS 내 DHCP 가드 확인",
                   "내용": [
@@ -1057,9 +939,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "가상 OS 내 DHCP 가드 사용",
@@ -1082,9 +961,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1123,9 +999,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1150,9 +1023,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "가상 OS 내 라우터 가드 확인",
                   "내용": [
@@ -1171,9 +1041,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
                 {
                   "단계": 4,
                   "제목": "가상 OS 내 라우터 알람 가드 사용",
@@ -1196,9 +1063,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1237,9 +1101,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1264,9 +1125,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "Hyper-V 패치 버전 확인",
                   "내용": [
@@ -1285,9 +1143,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
                 {
                   "단계": 4,
                   "제목": "알려진 취약점이 조치되어 보안패치가 적용된 버전으로 업그레이드",
@@ -1315,9 +1170,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

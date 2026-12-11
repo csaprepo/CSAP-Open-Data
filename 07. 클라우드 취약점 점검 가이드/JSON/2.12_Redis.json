@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.12_Redis.md",
   "제목": "2.12 Redis",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.12 Redis",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_REDIS id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 12] Redis 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -125,9 +115,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -165,9 +152,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -192,21 +176,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "인증 패스워드 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [redis 디렉터리/redis.conf] | grep -i requirepass",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=332 lang=conf"
                     },
                     {
                       "코드블록": "# command, these will cause require\n#\n# requirepass foobared",
@@ -221,15 +196,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "redis.conf 파일 안의 requirepass 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-005 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/redis/redis.conf",
                       "언어": "sh"
@@ -252,9 +221,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -293,9 +259,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -319,9 +282,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
                 {
                   "단계": 4,
                   "제목": "redis.conf 파일 안의 bind 설정 확인",
@@ -359,15 +319,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "redis.conf 파일 안의 bind 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-007 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [redis 디렉터리/redis.conf]",
                       "언어": "sh"
@@ -390,9 +344,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -431,9 +382,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -458,21 +406,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "redis.conf 파일 내 replica-read-only 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [redis 디렉터리]/redis.conf | grep -i replica-read-only",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=334 lang=conf"
                     },
                     {
                       "코드블록": "# security of read only replicas using 'rename-command' to shadow all the\n# administrative / dangerous commands.\nreplica-read-only yes\n\n# Replication SYNC strategy: disk or socket.\n#\n# New replicas and reconnecting replicas that are not able to continue the",
@@ -490,15 +429,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "redis.conf 파일 내 replica-read-only 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [redis 디렉터리]/redis.conf",
                       "언어": "sh"
@@ -521,9 +454,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -562,9 +492,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -589,21 +516,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "redis.conf 파일 안의 rename-command CONFIG 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [redis 디렉터리]/redis.conf | grep -i rename-command",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=335 lang=conf"
                     },
                     {
                       "코드블록": "#\n# rename-command CONFIG \"\"\n#\n# Please note that changing the name of commands that are lo\n# AOF file or transmitted to replicas may cause problems.",
@@ -618,15 +536,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "redis.conf 파일 안의 rename-command CONFIG 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [redis 디렉터리]/redis.conf",
                       "언어": "sh"
@@ -649,9 +561,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -690,9 +599,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -717,9 +623,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "redis 데이터 디렉터리 접근 권한 확인",
                   "내용": [
@@ -727,14 +630,8 @@
                       "본문": "예시)"
                     },
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -ld [redis 데이터 디렉터리]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=336 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/# ls -ld /etc/redis\ndrwxrws--- 2 redis redis 4096 11월  7 17:50 /etc/redis\nroot@ubuntu:/#",
@@ -749,15 +646,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "redis 데이터 디렉터리 접근 권한 750으로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 750 [redis 데이터 디렉터리]",
                       "언어": "sh"
@@ -777,9 +668,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -818,9 +706,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -845,9 +730,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "redis 디렉터리의 redis.conf 권한 확인",
                   "내용": [
@@ -855,14 +737,8 @@
                       "본문": "예시)"
                     },
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al [redis 디렉터리]/redis.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=337 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/# ls -al /etc/redis/redis.conf\n-rw-r----- 1 redis redis 107579 11월  7 17:37 /etc/redis/redis.conf",
@@ -877,15 +753,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "redis.conf 파일의 권한을 600 이하로 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 600 [redis 데이터디렉터리]/redis.conf",
                       "언어": "sh"
@@ -905,9 +775,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -946,9 +813,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -973,21 +837,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "slow query 로그 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "config get slowlog-log-slower-than",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=338 lang=text"
                     },
                     {
                       "코드블록": "127.0.0.1:6380> config get slowlog-log-slower-than\n1) \"slowlog-log-slower-than\"\n2) \"10000\"\n127.0.0.1:6380>",
@@ -995,9 +850,6 @@
                     },
                     {
                       "본문": "> ※ default 설정 : 10000"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT7-2"
                     }
                   ]
                 },
@@ -1006,14 +858,8 @@
                   "제목": "로그 레벨 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG8 page=338 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:/etc/redis# cat /etc/redis/redis.conf | grep loglevel\nloglevel notice\nroot@ubuntu:/etc/redis#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-015 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "config get slowlog-log-slower-than",
@@ -1028,21 +874,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "slow query 로그 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-016 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "config set slowlog-log-slower-than 100",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
                     }
                   ]
                 },
@@ -1075,9 +912,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1116,9 +950,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1143,35 +974,20 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "redis-cli를 이용한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "redis-cli -h 127.0.0.1 -p 6379",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-019 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "info",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG9 page=339 lang=text"
-                    },
-                    {
                       "코드블록": "# Server\nredis_version:7.2.3\nredis_git_sha1:00000000",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1180,14 +996,8 @@
                   "제목": "redis 디렉터리에서 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "[redis 디렉터리]/redis-cli -v",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG10 page=339 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/etc/redis#\nroot@ubuntu:/etc/redis# redis-cli -v\nredis-cli 7.2.3",
@@ -1201,9 +1011,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -1231,9 +1038,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

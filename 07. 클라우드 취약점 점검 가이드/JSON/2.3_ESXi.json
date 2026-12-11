@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.3_ESXi.md",
   "제목": "2.3 ESXi",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.3 ESXi",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=HYP_ESXI id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 3] ESXi 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -205,9 +195,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -245,9 +232,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -272,9 +256,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "root 계정의 ssh 접속이 제한되어 있는지 확인",
                   "내용": [
@@ -282,14 +263,8 @@
                       "본문": "/etc/ssh/sshd_config 파일에서 “PermitRootLogin no”로 설정되어 있는지 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/ssh/sshd_config | grep PermitRootLogin",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=68 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost:~] cat /etc/ssh/sshd_config | grep PermitRootLogin\nPermitRootLogin no",
@@ -303,9 +278,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "root 계정의 ssh 접속 제한 설정",
@@ -339,9 +311,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -380,9 +349,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -407,17 +373,11 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "설정을 통해 확인",
                   "내용": [
                     {
                       "본문": "1. /etc/pam.d/passwd 파일 내 pam_passwdqc.so 확인\n\n   문자 클래스 3개 또는 4개인 경우, 8자리 이상 적용\n\n   `: retry=3 min=disabled,disabled,disabled,8,8`\n\n   문자 클래스 2개, 10자리 이상 적용\n\n   `: retry=3 min=disabled,10,disabled,disabled,disabled`\n\n   > ※ Default 설정\n\n   - 문자 클래스 3개 또는 4개인 경우, 7자리 이상 적용\n\n   `: retry=3 min=disabled,disabled,disabled,7,7`"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -427,9 +387,6 @@
                   "내용": [
                     {
                       "본문": "인터뷰를 통해 사용 중인 계정의 패스워드의 복잡도를 확인한다. 이때, 패스워드는 복잡도 기준(대/소문자, 숫자, 특수문자 중 2가지 이상 조합 10자리, 3가지 이상 조합 8자리)을 만족해야 한다."
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT2-3"
                     }
                   ]
                 },
@@ -444,9 +401,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "설정 확인",
@@ -464,9 +418,6 @@
                     {
                       "코드블록": "   : retry=3 min=disabled,10,disabled,disabled,disabled",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -476,9 +427,6 @@
                   "내용": [
                     {
                       "본문": "1. 패스워드의 길이는 최소 8자 이상으로 설정\n2. 영문(대문자, 소문자), 숫자, 특수문자를 혼합하여 패스워드 설정\n3. 패스워드는 주기적으로 변경하고, 재사용 금지\n4. 사전에 있는 단어나 누구나 유추 가능한 간단한 패스워드 사용 금지"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM2-3"
                     }
                   ]
                 },
@@ -519,9 +467,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -559,9 +504,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -586,28 +528,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 패스워드 입력 횟수가 제한되어 있는지 해당 설정 파일에서 설정값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/pam.d/system-auth-tally",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG2 page=71 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] cat /etc/pam.d/system-auth-tally\n#%PAM-1.0\nauth     [user_unknown=done default=ignore] /lib/security/$ISA/pam_succeed_if.so uid >= 0  quiet\nauth     sufficient  /lib/security/$ISA/pam_succeed_if.so uid > 10000 quiet\nauth     sufficient  /lib/security/$ISA/pam_succeed_if.so service = login quiet\nauth     sufficient  /lib/security/$ISA/pam_succeed_if.so service = dcui quiet\nauth     sufficient  /lib/security/$ISA/pam_tally2.so silent onerr=fail even_deny_root deny=5 unlock_time=900\nauth     optional    /lib/security/$ISA/pam_vmk_exec.so /usr/lib/vmware/misc/bin/tally_vob.sh\nauth     required    /lib/security/$ISA/pam_deny.so\n\naccount  sufficient  /lib/security/$ISA/pam_succeed_if.so uid > 10000 quiet\naccount  sufficient  /lib/security/$ISA/pam_succeed_if.so service = login quiet\naccount  sufficient  /lib/security/$ISA/pam_succeed_if.so service = dcui quiet\naccount  required    /lib/security/$ISA/pam_tally2.so silent",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-013 block=check_steps language=text role=output"
                     },
                     {
                       "코드블록": "auth sufficient pam_tally2.so silent onerr=fail even_deny_root deny=3 unlock_time=100",
@@ -615,9 +545,6 @@
                     },
                     {
                       "본문": "(생략)\n\naccount required pam_tally2.so silent"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -627,9 +554,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 관리 → 시스템 → 고급설정 → security.AccountLockFailures 및 Security.AccountUnlockTime 검색"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=72 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain - 관리 › 시스템 › 고급 설정\n키                            이름                                     값   기본값  재정의됨\nSecurity.AccountLockFailures  사용자 계정을 잠그기 전 허용되는 최대 …  5    5       False\nSecurity.AccountUnlockTime    허용되는 최대 로그인 시도 실패 횟수를 …  900  900     False",
@@ -647,21 +571,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 해당 설정 파일에 패스워드 입력 횟수를 제한하는 내용 추가 (예. 5회)",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-014 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/pam.d/system-auth-tally",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-015 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "auth sufficient pam_tally2.so silent onerr=fail even_deny_root deny=5 unlock_time=100",
@@ -671,14 +586,8 @@
                       "본문": "(생략)"
                     },
                     {
-                      "원본주석": "@code id=CMD-016 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "account required pam_tally2.so silent",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -704,9 +613,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -745,9 +651,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -772,21 +675,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 사용자 계정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "/etc/passwd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=73 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost:~] cat /etc/passwd\nroot:x:0:0:Administrator:/:/bin/sh\ndaemon:x:2:2:System daemons:/:/sbin/nologin\nnfsnobody:x:65534:65534:Anonymous NFS User:/:/sbin/nologin\ndcui:x:100:100:DCUI User:/:/sbin/nologin\nvpxuser:x:500:100:VMware VirtualCenter administration account:/:/sbin/nologin",
@@ -794,9 +688,6 @@
                     },
                     {
                       "본문": "> ※ 인터뷰를 통해 사용 중인 계정의 용도 확인이 필요함"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -806,9 +697,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 탐색기 → 호스트 → 관리 → 보안 및 사용자"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=73 lang=text"
                     },
                     {
                       "코드블록": "호스트 › 관리 › 보안 및 사용자 › 사용자\n사용자 이름  설명\nroot         Administrator\ntest         ESXi User\nadmin        관리자",
@@ -825,9 +713,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
                 {
                   "단계": 4,
                   "제목": "[vClient] 사용자 계정 권한 설정",
@@ -850,9 +735,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -891,9 +773,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -918,9 +797,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] ESXi Shell 사용 여부 확인",
                   "내용": [
@@ -928,21 +804,12 @@
                       "본문": "`/etc/init.d/ESXShell status` 입력 후 ESXi Shell 활성화 여부 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "/etc/init.d/ESXShell status",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG6 page=75 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] /etc/init.d/ESXShell status\nESX shell login is enabled",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -952,9 +819,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → ESXi 호스트 → 관리 → 서비스 → TSM과 TSM-SSH 항목의 상태 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=75 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain - 관리 › 서비스\n이름            설명              상태     소스         방화벽 규칙\nntpd            NTP 데몬          중지됨   기준 시스템  ntpClient\npcscd           PC/SC 스마트 카…  중지됨   기준 시스템  없음\nsfcbd-watchdog  CIM 서버          중지됨   기준 시스템  CIMHttpServer, C…\nsnmpd           SNMP 서버         중지됨   기준 시스템  snmp\nTSM             ESXi Shell        중지됨   기준 시스템  없음\nTSM-SSH         SSH               실행 중  기준 시스템  없음\nvmsyslogd       Syslog 서버       실행 중  기준 시스템  없음\nvpxa            VMware vCenter …  실행 중  기준 시스템  vpxHeartbeats\nxorg            X.Org 서버        중지됨   esx-xserver  없음",
@@ -969,9 +833,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] ESXi Shell 사용하지 않을 경우, 사용 제한 설정",
                   "내용": [
@@ -979,14 +840,8 @@
                       "본문": "`/etc/init.d/ESXShell ESXi Shell` 비활성화"
                     },
                     {
-                      "원본주석": "@code id=CMD-019 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "/etc/init.d/ESXShell ESXi Shell",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -1012,9 +867,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -1053,9 +905,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1080,9 +929,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] ESXi Shell 시간 초과 설정 확인",
                   "내용": [
@@ -1090,21 +936,12 @@
                       "본문": "`esxcli system settings advanced list -o \"/UserVars/ESXiShellTimeOut\"` 입력 후 Int Value 값 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli system settings advanced list -o \"/UserVars/ESXiShellTimeOut\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG8 page=77 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli system settings advanced list -o \"/UserVars/ESXiShellTimeOut\"\n   Path: /UserVars/ESXiShellTimeOut\n   Type: integer\n   Int Value: 0\n   Default Int Value: 0\n   Min Value: 0\n   Max Value: 86400\n   String Value:\n   Default String Value:\n   Valid Characters:\n   Description: Time before automatically disabling local and remote shell access (in seconds, 0 disables).  Takes effect after the services are restarted.",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -1114,9 +951,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 관리 → 시스템 → 고급설정 → UserVars.ESXiShellTimeOut에서 시간 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG9 page=77 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain - 관리 › 시스템 › 고급 설정\n키                         이름                          값  기본값  재정…\nUserVars.ESXiShellTimeOut  로컬 및 원격 셸 액세스를 자…  10  0       True\n설명                       로컬 및 원격 셸 액세스를 자동으로 사용하지 않도록 설정하기 전 대기 시간(초, 0으로 설정하면 사용 안 함). 서비스가 다시 시작된 후 적용됩니다.\n범위                       0 ≤ x ≤ 86400",
@@ -1131,15 +965,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] ESXi Shell 시간 초과 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-021 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "esxcli system settings advanced set -o /UserVars/ESXiShellTimeOut -i <원하는_대기시간_분 단위>",
                       "언어": "sh"
@@ -1148,14 +976,8 @@
                       "본문": "변경된 설정이 적용되도록 ESXi 호스트를 다시 부팅하거나, 변경된 설정을 즉시 적용하려면 다음 명령어 사용"
                     },
                     {
-                      "원본주석": "@code id=CMD-022 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli hardware reboot",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM6-2"
                     }
                   ]
                 },
@@ -1181,9 +1003,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1222,9 +1041,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1249,9 +1065,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 세션 타임아웃 설정 확인",
                   "내용": [
@@ -1259,21 +1072,12 @@
                       "본문": "`esxcli system settings advanced list -o \"/UserVars/ESXiShellInteractiveTimeOut\"` 입력 후 Int Value 값 확인 (초 단위)"
                     },
                     {
-                      "원본주석": "@code id=CMD-023 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli system settings advanced list -o \"/UserVars/ESXiShellInteractiveTimeOut\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG10 page=79 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli system settings advanced list -o \"/UserVars/ESXiShellInteractiveTimeOut\"\n   Path: /UserVars/ESXiShellInteractiveTimeOut\n   Type: integer\n   Int Value: 0\n   Default Int Value: 0\n   Min Value: 0\n   Max Value: 86400\n   String Value:\n   Default String Value:\n   Valid Characters:\n   Description: Idle time before an interactive shell is automatically logged out (in seconds, 0 disables).  Takes effect only for newly logged in sessions.",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT7-2"
                     }
                   ]
                 },
@@ -1283,9 +1087,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 관리 → 시스템 → 고급설정 → UserVars.ESXiShellInteractiveTimeOut에서 시간 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG11 page=79 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain - 관리 › 시스템 › 고급 설정\n키                                  이름                          값  기본값  재정…\nUserVars.ESXiShellInteractiveTime…  대화형 셸이 자동으로 로그아…  0   0       False\n설명                                대화형 셸이 자동으로 로그아웃되기 전 유휴 시간(초, 0으로 설정하면 사용 안 함). 새로 로그인된 세션에 대해서만 적용됩니다.\n값                                  0\n기본값                              0\n읽기 전용                           아니요\n범위                                0 ≤ x ≤ 86400",
@@ -1303,17 +1104,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 세션 타임아웃 설정",
                   "내용": [
                     {
                       "본문": "`esxcli system settings advanced set -o \"/UserVars/ESXiShellInteractiveTimeOut\" -i 600` (초 단위) 입력"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-024 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "esxcli system settings advanced set -o \"/UserVars/ESXiShellInteractiveTimeOut\" -i 600",
@@ -1323,14 +1118,8 @@
                       "본문": "변경된 설정이 적용되도록 ESXi 호스트를 다시 부팅하거나, 변경된 설정을 즉시 적용하려면 다음 명령어를 사용함"
                     },
                     {
-                      "원본주석": "@code id=CMD-025 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli hardware reboot",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
                     }
                   ]
                 },
@@ -1356,9 +1145,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1397,9 +1183,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1424,9 +1207,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 가상스위치 MAC 주소 변경정책 확인",
                   "내용": [
@@ -1434,21 +1214,12 @@
                       "본문": "`esxcli network vswitch standard policy security get -v` \"vSwitch0“(가상스위치 이름) 입력 후 MAC Address Change 값 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-026 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network vswitch standard policy security get -v",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG12 page=81 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli network vswitch standard policy security get -v \"vSwitch0\"\n   Allow Promiscuous: false\n   Allow MAC Address Change: true\n   Allow Forged Transmits: true",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1458,9 +1229,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 네트워킹 → vSwitch0 → 보안 정책 → MAC 변경 허용 값 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG13 page=81 lang=text"
                     },
                     {
                       "코드블록": "네트워킹 › vSwitch0 › 보안 정책\n비규칙 모드 허용  아니요\n위조 전송 허용    예\nMAC 변경 허용     예",
@@ -1475,9 +1243,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 가상스위치 MAC 주소 변경정책 설정",
                   "내용": [
@@ -1485,14 +1250,8 @@
                       "본문": "`esxcli network vswitch standard policy security set -v` vSwitch0(가상스위치 이름) -m false 입력"
                     },
                     {
-                      "원본주석": "@code id=CMD-027 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network vswitch standard policy security set -v",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM8-2"
                     }
                   ]
                 },
@@ -1518,9 +1277,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1559,9 +1315,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1586,9 +1339,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 가상스위치 Promiscuous 모드 정책 확인",
                   "내용": [
@@ -1596,21 +1346,12 @@
                       "본문": "`esxcli network vswitch standard policy security get -v` \"vSwitch0(가상스위치 이름)“ 입력 후 Promiscuous Mode 속성 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-028 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network vswitch standard policy security get -v",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG14 page=83 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli network vswitch standard policy security get -v \"vSwitch0\"\n   Allow Promiscuous: false\n   Allow MAC Address Change: false\n   Allow Forged Transmits: true",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT9-2"
                     }
                   ]
                 },
@@ -1620,9 +1361,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 네트워킹 → vSwitch0 → 보안 정책 → ”비규칙 모드 허용“ 값 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG15 page=83 lang=text"
                     },
                     {
                       "코드블록": "vSwitch0 › 보안 정책\n비규칙 모드 허용  아니요\n위조 전송 허용    예\nMAC 변경 허용     아니요",
@@ -1637,9 +1375,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 가상스위치 Promiscuous 모드 정책 변경",
                   "내용": [
@@ -1647,14 +1382,8 @@
                       "본문": "`esxcli network vswitch standard policy security set -v \"vSwitch0(가상스위치 이름)\" -p false` 입력"
                     },
                     {
-                      "원본주석": "@code id=CMD-029 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network vswitch standard policy security set -v \"vSwitch0(가상스위치 이름)\" -p false",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM9-2"
                     }
                   ]
                 },
@@ -1680,9 +1409,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1721,9 +1447,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1748,9 +1471,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 가상스위치 Forged Transmits 모드 정책 확인",
                   "내용": [
@@ -1758,21 +1478,12 @@
                       "본문": "`esxcli network vswitch standard policy security get -v` \"vSwitch0“(가상스위치 이름) 입력 후 Forged Transmits 값 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-030 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network vswitch standard policy security get -v",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG16 page=85 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli network vswitch standard policy security get -v \"vSwitch0\"\n   Allow Promiscuous: false\n   Allow MAC Address Change: false\n   Allow Forged Transmits: true",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT10-2"
                     }
                   ]
                 },
@@ -1782,9 +1493,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 네트워킹 → vSwitch0 → 보안 정책 → ”위조 전송 허용“ 값 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG17 page=85 lang=text"
                     },
                     {
                       "코드블록": "vSwitch0 › 보안 정책\n비규칙 모드 허용  아니요\n위조 전송 허용    예\nMAC 변경 허용     아니요",
@@ -1799,9 +1507,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 가상스위치 Forged Transmits 모드 정책 변경",
                   "내용": [
@@ -1809,14 +1514,8 @@
                       "본문": "`esxcli network vswitch standard policy security set -v \"vSwitch0(가상스위치 이름)\" -f false` 입력"
                     },
                     {
-                      "원본주석": "@code id=CMD-031 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network vswitch standard policy security set -v \"vSwitch0(가상스위치 이름)\" -f false",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM10-2"
                     }
                   ]
                 },
@@ -1842,9 +1541,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1883,9 +1579,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1910,9 +1603,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
-                {
                   "단계": 4,
                   "제목": "ssh 빈 암호 인증 허용 사용 여부 확인 (ESXi 6.x 기준)",
                   "내용": [
@@ -1920,14 +1610,8 @@
                       "본문": "`cat /etc/ssh/sshd_config | grep PermitEmptyPasswords` 입력 후 PermitEmptyPasswords 값 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/ssh/sshd_config | grep PermitEmptyPasswords",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG18 page=87 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost:~] cat /etc/ssh/sshd_config | grep PermitEmptyPasswords\nPermitEmptyPasswords yes",
@@ -1941,9 +1625,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
                 {
                   "단계": 4,
                   "제목": "ssh 빈 암호 인증 허용 사용 제한 설정",
@@ -1977,9 +1658,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -2018,9 +1696,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2045,9 +1720,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] SNMP 활성화 여부 확인",
                   "내용": [
@@ -2055,21 +1727,12 @@
                       "본문": "`esxcli system snmp get | grep Enable` 입력 후 Enable 값 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli system snmp get | grep Enable",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG19 page=88 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli system snmp get | grep Enable\n   Enable: false",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT12-2"
                     }
                   ]
                 },
@@ -2079,9 +1742,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 관리 → 서비스 → SNMP 검색 (ESXi 6.x 기준)"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG20 page=88 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain › 서비스\n이름   설명       상태    소스         방화벽 규칙\nsnmpd  SNMP 서버  중지됨  기준 시스템  snmp",
@@ -2096,9 +1756,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] SNMP 비활성화 설정",
                   "내용": [
@@ -2106,14 +1763,8 @@
                       "본문": "`esxcli system snmp set -e no` 입력"
                     },
                     {
-                      "원본주석": "@code id=CMD-034 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli system snmp set -e no",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM12-2"
                     }
                   ]
                 },
@@ -2139,9 +1790,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK13"
-                },
                 {
                   "표": {
                     "열": [
@@ -2180,9 +1828,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR13"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2207,9 +1852,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT13"
-                },
-                {
                   "단계": 4,
                   "제목": "Community String 값 확인",
                   "내용": [
@@ -2217,14 +1859,8 @@
                       "본문": "`esxcli system snmp get | grep Communities` 입력 후 Communities 값 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli system snmp get | grep Communities",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG21 page=90 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost:~] esxcli system snmp get | grep Communities\n   Communities:",
@@ -2239,17 +1875,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM13"
-                },
-                {
                   "단계": 4,
                   "제목": "Community String 값 변경",
                   "내용": [
                     {
                       "본문": "`esxcli system snmp set -c “수정할 Community String 값”` 입력"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-035 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "esxcli system snmp set -c \"수정할 Community String 값\"",
@@ -2270,9 +1900,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK14"
-                },
                 {
                   "표": {
                     "열": [
@@ -2311,9 +1938,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR14"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2338,9 +1962,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT14"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] firewall 설정 확인",
                   "내용": [
@@ -2348,21 +1969,12 @@
                       "본문": "`esxcli network firewall ruleset allowedip list` 입력 후 IP 제한 설정 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-036 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network firewall ruleset allowedip list",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG22 page=91 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli network firewall ruleset allowedip list\nRuleset                 Allowed IP Addresses\n----------------------  --------------------\nsshServer               All\nsshClient               All\nnfsClient               All\nnfs41Client             All\ndhcp                    All\ndns                     All\nsnmp                    All\nntpClient               All\nCIMHttpServer           All\nCIMHttpsServer          All\nCIMSLP                  All\niSCSI                   All\nvpxHeartbeats           All\nupdateManager           All\nfaultTolerance          All\nwebAccess               All\nvMotion                 All\nvSphereClient           All\nactiveDirectoryAll      All",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT14-2"
                     }
                   ]
                 },
@@ -2372,9 +1984,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 네트워킹 → 방화벽 규칙 → 서비스별 IP 제한 설정 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG23 page=91 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain - 네트워킹 › 방화벽 규칙\n이름            키          수신 …     송신 …     프로토콜  서비스  데몬\n네트워크…       remoteS…    1024, 23   0          TCP       없음    없음\n소프트웨어 i…   iSCSI       3260       TCP        없음      없음\nActive Direct…  activeDir…  2020       123, 137…  UDP, TCP  없음    없음\nCIM 보안 서버   CIMHttp…    5989       TCP        sfcbd-w…  중지됨\nCIM 서버        CIMHttp…    5988       TCP        sfcbd-w…  중지됨\nCIM SLP         CIMSLP      427        427        UDP, TCP  없음    없음\nDHCP 클라…      dhcp        68         68         UDP       없음    없음\nDHCPv6          DHCPv6      546        547        TCP, UDP  없음    없음\nDNS 클라이…     dns         53         UDP, TCP   없음      없음\nDVFilter        DVFilter    2222       TCP        없음      없음\nDVSSync         DVSSync     8301, 83…  8301, 83…  UDP       없음    없음\nesxupdate       esxupdate   443        TCP        없음      없음\nFault Tolera…   faultTole…  8300       80, 8300   TCP       없음    없음",
@@ -2388,9 +1997,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM14"
-                },
                 {
                   "단계": 4,
                   "제목": "[CLI] 서비스별 허용할 IP 설정",
@@ -2411,9 +2017,6 @@
                     },
                     {
                       "본문": "[vClient]]"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM14-2"
                     }
                   ]
                 },
@@ -2439,9 +2042,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK15"
-                },
                 {
                   "표": {
                     "열": [
@@ -2480,9 +2080,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR15"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2507,9 +2104,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT15"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] FTP 구동 여부 확인",
                   "내용": [
@@ -2517,14 +2111,8 @@
                       "본문": "`esxcli network ip connection` list에서 21 port의 proftpd 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-039 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network ip connection",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG24 page=93 lang=text"
                     },
                     {
                       "코드블록": "[tester@localhost:/etc] esxcli network ip connection list\nProto  Recv Q  Send Q  Local Address          Foreign Address        State        World ID  CC Algo  World Name\n-----  ------  ------  ---------------------  ---------------------  -----------  --------  -------  ---------------\ntcp         0       0  127.0.0.1:55635        127.0.0.1:80           TIME_WAIT           0\ntcp         0       0  127.0.0.1:8307         127.0.0.1:50446        CLOSE_WAIT      71788  newreno  hostd-worker\ntcp         0       0  127.0.0.1:50446        127.0.0.1:8307         FIN_WAIT_2      72205  newreno  rhttpproxy-work\ntcp         0       0  127.0.0.1:53840        127.0.0.1:80           TIME_WAIT           0\ntcp         0       0  192.168.163.128:22     192.168.163.1:52090    ESTABLISHED     66354  newreno  busybox\ntcp         0       0  127.0.0.1:8307         127.0.0.1:35627        ESTABLISHED     71786  newreno  hostd-worker\ntcp         0       0  127.0.0.1:35627        127.0.0.1:8307         ESTABLISHED     72197  newreno  rhttpproxy-work\ntcp         0       0  192.168.163.128:443    192.168.163.1:51145    ESTABLISHED     67118  newreno  rhttpproxy-IO\ntcp         0       0  0.0.0.0:21             0.0.0.0:0              LISTEN         756348  newreno  proftpd\ntcp         0       0  127.0.0.1:8307         127.0.0.1:26746        CLOSED          71776  newreno  hostd-worker\ntcp         0       0  127.0.0.1:12001        0.0.0.0:0              LISTEN          71567  newreno  hostd-worker",
@@ -2542,15 +2130,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM15"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] FTP 구동 중지",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-040 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "/etc/init.d/proftpd stop",
                       "언어": "sh"
@@ -2570,9 +2152,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK16"
-                },
                 {
                   "표": {
                     "열": [
@@ -2611,9 +2190,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR16"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2638,9 +2214,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT16"
-                },
-                {
                   "단계": 4,
                   "제목": "FTP root 접속 설정 확인",
                   "내용": [
@@ -2648,14 +2221,8 @@
                       "본문": "`cat` /etc/proftpd.conf에서 RootLogin확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-041 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG25 page=94 lang=text"
                     },
                     {
                       "코드블록": "[tester@localhost:/etc] cat proftpd.conf\n# Run the daemon as root and allow root login:\nRootLogin off",
@@ -2669,9 +2236,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM16"
-                },
                 {
                   "단계": 4,
                   "제목": "FTP root 접속 제한 설정",
@@ -2705,9 +2269,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK17"
-                },
                 {
                   "표": {
                     "열": [
@@ -2746,9 +2307,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR17"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2773,9 +2331,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT17"
-                },
-                {
                   "단계": 4,
                   "제목": "FTP root 접속 설정 확인",
                   "내용": [
@@ -2783,14 +2338,8 @@
                       "본문": "`cat` /etc/proftpd.conf에서 DefaultRoot확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-044 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG26 page=95 lang=text"
                     },
                     {
                       "코드블록": "[tester@localhost:/etc] cat proftpd.conf\n# Set the default directory and allow files to be overwritten:\nDefaultRoot /",
@@ -2804,9 +2353,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM17"
-                },
                 {
                   "단계": 4,
                   "제목": "FTP root 접속 제한 설정",
@@ -2836,9 +2382,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK18"
-                },
                 {
                   "표": {
                     "열": [
@@ -2877,9 +2420,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR18"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2904,9 +2444,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT18"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] NTP 활성화 여부 확인",
                   "내용": [
@@ -2914,21 +2451,12 @@
                       "본문": "`esxcli network ip connection list | grep ntpd` 입력 후 ntp 목록 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network ip connection list | grep ntpd",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG27 page=96 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli network ip connection list | grep ntpd\nudp   0   0  [fe80:2::20c:29ff:fefb:d3d5]:123  [::]:0      2151703   ntpd\nudp   0   0  [fe80:1::1]:123                   [::]:0      2151703   ntpd\nudp   0   0  [::1]:123                         [::]:0      2151703   ntpd\nudp   0   0  172.16.100.145:123                0.0.0.0:0   2151703   ntpd\nudp   0   0  127.0.0.1:123                     0.0.0.0:0   2151703   ntpd\nudp   0   0  0.0.0.0:123                       0.0.0.0:0   2151703   ntpd\nudp   0   0  [::]:123                          [::]:0      2151703   ntpd",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT18-2"
                     }
                   ]
                 },
@@ -2938,9 +2466,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 호스트 → 관리 → 서비스 → ntpd 활성화 여부 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG28 page=96 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain - 관리 › 서비스\n이름            설명                상태     소스         방화벽 규칙\nDCUI            직접 콘솔 UI        실행 중  기준 시스템  없음\nlbtd            로드 기반 팀 구…    중지됨   기준 시스템  없음\nlwsmd           Active Directory …  중지됨   기준 시스템  없음\nntpd            NTP 데몬            중지됨   기준 시스템  ntpClient\npcscd           PC/SC 스마트 카…    중지됨   기준 시스템  없음\nsfcbd-watchdog  CIM 서버            중지됨   기준 시스템  CIMHttpServer, …\nsnmpd           SNMP 서버           중지됨   기준 시스템  snmp",
@@ -2955,17 +2480,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM18"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] NTP 활성화",
                   "내용": [
                     {
                       "본문": "vi 편집기를 이용하여 /etc/ntp.conf 파일에서 server time.bora.net(ntp 서버) 설정"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-046 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/ntp.conf",
@@ -2977,9 +2496,6 @@
                     {
                       "코드블록": "   /etc/init.d/ntpd start",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM18-2"
                     }
                   ]
                 },
@@ -3005,9 +2521,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK19"
-                },
                 {
                   "표": {
                     "열": [
@@ -3046,9 +2559,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR19"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3073,9 +2583,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT19"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL 시간 초과 설정 확인 (ESXi 6.5 이상)",
                   "내용": [
@@ -3095,17 +2602,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM19"
-                },
-                {
                   "단계": 4,
                   "제목": "SSL 시간 초과 설정 방법 (ESXi 6.5 이상)",
                   "내용": [
                     {
                       "본문": "vi 편집기를 이용하여 /etc/vmvare/rhttpproxy/config.xml파일에서 readTimeoutMS, handShakeTimeoutMS 설정"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-049 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "<vmacore>\n...\n<handshakeTimeoutMs>20000</handshakeTimeoutMs>\n...\n</ssl>\n...\n</vmacore>",
@@ -3142,9 +2643,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK20"
-                },
                 {
                   "표": {
                     "열": [
@@ -3183,9 +2681,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR20"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3210,9 +2705,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT20"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 승인 레벨 확인",
                   "내용": [
@@ -3220,21 +2712,12 @@
                       "본문": "`esxcli software acceptance get` 입력 후 승인 레벨 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-051 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli software acceptance get",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG29 page=99 lang=text"
-                    },
-                    {
                       "코드블록": "[root@localhost:~] esxcli software acceptance get\nPartnerSupported",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT20-2"
                     }
                   ]
                 },
@@ -3244,9 +2727,6 @@
                   "내용": [
                     {
                       "본문": "vClient 실행 → 구성 → 보안 프로파일 → 호스트 이미지 프로파일 수락 수준에서 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG30 page=99 lang=text"
                     },
                     {
                       "코드블록": "localhost.localdomain - 관리 › 보안 및 사용자 › 수락 수준\n수락 수준  파트너",
@@ -3261,9 +2741,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM20"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] 승인 레벨 변경",
                   "내용": [
@@ -3271,14 +2748,8 @@
                       "본문": "`esxcli software acceptance set --level PartnerSupported` 입력"
                     },
                     {
-                      "원본주석": "@code id=CMD-052 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli software acceptance set --level PartnerSupported",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM20-2"
                     }
                   ]
                 },
@@ -3313,9 +2784,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK21"
-                },
                 {
                   "표": {
                     "열": [
@@ -3354,9 +2822,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR21"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3381,9 +2846,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT21"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] MOB 활성화 여부 확인",
                   "내용": [
@@ -3391,14 +2853,8 @@
                       "본문": "`vim-cmd proxysvc/service_list` 입력 후 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-053 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "vim-cmd proxysvc/service_list",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG31 page=101 lang=text"
                     },
                     {
                       "코드블록": "   (vim.ProxyService.LocalServiceSpec) {\n      dynamicType = <unset>,\n      serverNamespace = \"/guestFile\",\n      accessMode = \"httpsWithRedirect\",\n      port = 8309,\n   },\n   (vim.ProxyService.LocalServiceSpec) {\n      dynamicType = <unset>,\n      serverNamespace = \"/ha-nfc\",\n      accessMode = \"httpAndHttps\",\n      port = 12001,\n   },\n   (vim.ProxyService.LocalServiceSpec) {\n      dynamicType = <unset>,\n      serverNamespace = \"/host\",\n      accessMode = \"httpsWithRedirect\",\n      port = 8309,\n   },\n   (vim.ProxyService.NamedPipeServiceSpec) {\n      dynamicType = <unset>,\n      serverNamespace = \"/mob\",\n      accessMode = \"httpsWithRedirect\",\n      pipeName = \"/var/run/vmware/proxy-mob\",",
@@ -3413,17 +2869,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM21"
-                },
-                {
                   "단계": 4,
                   "제목": "[CLI] MOB 비활성화",
                   "내용": [
                     {
                       "본문": "`vim-cmd proxysvc/remove_service \"/mob\" \"httpsWithRedirect\"` 입력"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-054 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vim-cmd proxysvc/remove_service \"/mob\" \"httpsWithRedirect\"",
@@ -3444,9 +2894,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK22"
-                },
                 {
                   "표": {
                     "열": [
@@ -3485,9 +2932,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR22"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3512,21 +2956,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT22"
-                },
-                {
                   "단계": 4,
                   "제목": "오픈된 서비스 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-055 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli network ip connection list",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG32 page=102 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost:~] vi /etc/vmware/rhttpproxy/config.xml\ntcp   0   0  172.16.100.145:427              0.0.0.0:0   LISTEN   2098852  newreno\ntcp   0   0  127.0.0.1:427                   0.0.0.0:0   LISTEN   2098852  newreno\ntcp   0   0  127.0.0.1:549                   0.0.0.0:0   LISTEN   2098491  newreno  rhttpproxy\ntcp   0   0  0.0.0.0:443                     0.0.0.0:0   LISTEN   2098491  newreno  rhttpproxy\ntcp   0   0  [::]:443                        [::]:0      LISTEN   2098491  newreno  rhttpproxy\ntcp   0   0  0.0.0.0:80                      0.0.0.0:0   LISTEN   2098491  newreno  rhttpproxy\ntcp   0   0  [::]:80                         [::]:0      LISTEN   2098491  newreno  rhttpproxy\ntcp   0   0  127.0.0.1:8303                  0.0.0.0:0   LISTEN   2098414  newreno  hostdCgiServer\ntcp   0   0  [::]:9080                       [::]:0      LISTEN   2098257  newreno  ioFilterVPServer\ntcp   0   0  [::]:8000                       [::]:0      LISTEN   2098071  newreno\ntcp   0   0  [::]:902                        [::]:0      LISTEN   2098055  newreno  busybox\ntcp   0   0  0.0.0.0:902                     0.0.0.0:0   LISTEN   2098055  newreno  busybox\ntcp   0   0  [::]:8300                       [::]:0      LISTEN   2098043  newreno\nudp   0   0  [fe80:2::20c:29ff:fefb:d3d5]:123  [::]:0            2151703           ntpd\nudp   0   0  [fe80:1::1]:123                 [::]:0              2151703           ntpd\nudp   0   0  [::1]:123                       [::]:0              2151703           ntpd",
@@ -3543,9 +2978,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM22"
-                },
                 {
                   "단계": 4,
                   "제목": "서비스 사용 여부 확인 후 비활성화 또는 최신 보안 패치",
@@ -3568,9 +3000,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK23"
-                },
                 {
                   "표": {
                     "열": [
@@ -3609,9 +3038,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR23"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3636,21 +3062,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT23"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어를 통해 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-056 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "esxcli system version get",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG33 page=103 lang=text"
                     },
                     {
                       "코드블록": "[root@localhost:~] esxcli system version get\n   Product: VMware ESXi\n   Version: 6.7.0\n   Build: Releasebuild-14320388\n   Update: 3\n   Patch: 73",
@@ -3667,9 +3084,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM23"
-                },
                 {
                   "단계": 4,
                   "제목": "설정 기준 권고 (또는 정책 기준)",
@@ -3701,9 +3115,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK24"
-                },
                 {
                   "표": {
                     "열": [
@@ -3742,9 +3153,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR24"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -3769,9 +3177,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT24"
-                },
-                {
                   "단계": 4,
                   "제목": "인터뷰를 통해 정기적인 로그 분석에 대한 결과물 확인",
                   "내용": [
@@ -3786,9 +3191,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM24"
-                },
                 {
                   "단계": 4,
                   "제목": "로그 파일에는 해킹의 흔적들이 남겨져 있을 수 있으므로, 다음과 같이 로그 파일의 백업에 대한 검토 필요",
@@ -3807,9 +3209,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

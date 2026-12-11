@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.8_PC(MAC).md",
   "제목": "2.8 PC(MAC)",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.8 PC(MAC)",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=PC_MAC id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 8] PC(MAC) 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -160,9 +150,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -200,9 +187,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -227,9 +211,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "명령 프롬프트에서 확인",
                   "내용": [
@@ -251,9 +232,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "터미널에서 최대 암호 사용 기간 설정",
@@ -287,9 +265,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -328,9 +303,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -354,9 +326,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
                 {
                   "단계": 4,
                   "제목": "터미널에서 최소 암호 길이 확인",
@@ -383,9 +352,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "터미널에서 최소 암호 길이 설정",
@@ -429,9 +395,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -469,9 +432,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -495,9 +455,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
                 {
                   "단계": 4,
                   "제목": "터미널에서 Guest 계정 허용 설정 확인",
@@ -532,9 +489,6 @@
                     },
                     {
                       "본문": "- 출력값이 ‘0’인 경우 양호"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -558,9 +512,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 Guest 계정 비활성화 설정",
                   "내용": [
@@ -577,9 +528,6 @@
                     {
                       "코드블록": "   sudo defaults write /Library/Preferences/com.apple.AppleFileServer.plist guestAccess -bool false",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -605,9 +553,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -646,9 +591,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -673,9 +615,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 자동 로그인이 설정된 계정 확인",
                   "내용": [
@@ -695,9 +634,6 @@
                     },
                     {
                       "본문": "- 자동 로그인이 설정된 계정(KSJ)을 확인할 수 있음"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -724,17 +660,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 자동 로그인 비활성화 설정",
                   "내용": [
                     {
                       "본문": "- autoLoginUser가 삭제됨을 알 수 있음"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM4-2"
                     }
                   ]
                 },
@@ -760,9 +690,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -801,9 +728,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -828,9 +752,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 파일 공유 활성화 확인",
                   "내용": [
@@ -850,9 +771,6 @@
                     },
                     {
                       "본문": "- “com.apple.smbd” 설정이 false인 경우, 파일 공유 활성화 상태"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -876,9 +794,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 파일 공유 중지",
                   "내용": [
@@ -895,9 +810,6 @@
                     {
                       "코드블록": "   sudo launchctl unload -w /System/Library/LaunchDaemons/com.apple.AppleFileServer.plist",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -907,9 +819,6 @@
                   "내용": [
                     {
                       "본문": "1) 시스템 환경설정 → 공유 → 파일 공유 체크박스 해제"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM5-3"
                     }
                   ]
                 },
@@ -935,9 +844,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -976,9 +882,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1003,9 +906,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 확인",
                   "내용": [
@@ -1015,9 +915,6 @@
                     {
                       "코드블록": "   KOs-MacBook-Pro:~ KSJ$\n   KOs-MacBook-Pro:~ KSJ$ ls /Applications\n   App Store.app             Karabiner-EventViewer.app   Preview.app\n   KakaoTalk.app             Photo Booth.app             iTunes.app\n   Karabiner-Elements.app    Photos.app                  zoom.us.app\n   KOs-MacBook-Pro:~ KSJ$",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -1044,9 +941,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "Finder에서 제거",
                   "내용": [
@@ -1068,9 +962,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1109,9 +1000,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1136,9 +1024,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "최신 패치 여부 확인",
                   "내용": [
@@ -1157,9 +1042,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 패치 적용 및 자동 설정",
@@ -1182,9 +1064,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1223,9 +1102,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1250,9 +1126,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 확인",
                   "내용": [
@@ -1272,9 +1145,6 @@
                     },
                     {
                       "본문": "- 출력값 0 (취약)"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1301,9 +1171,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "명령어에서 방화벽 활성화",
                   "내용": [
@@ -1313,9 +1180,6 @@
                     {
                       "코드블록": "   defaults write /Library/Preferences/com.apple.alf globalstate -bool true",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM8-2"
                     }
                   ]
                 },
@@ -1341,9 +1205,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1382,9 +1243,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1408,9 +1266,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
                 {
                   "단계": 4,
                   "제목": "시스템 환경설정에서 화면 보호기 및 암호 보호 설정 확인",
@@ -1441,9 +1296,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
-                {
                   "단계": 4,
                   "제목": "화면보호기 설정이 되어 있는지 확인",
                   "내용": [
@@ -1465,9 +1317,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK10"
-                },
                 {
                   "표": {
                     "열": [
@@ -1506,9 +1355,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR10"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1533,9 +1379,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT10"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 관리자 암호 요구 설정 확인",
                   "내용": [
@@ -1555,9 +1398,6 @@
                     },
                     {
                       "본문": "- shared: true(취약)"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT10-2"
                     }
                   ]
                 },
@@ -1584,17 +1424,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM10"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템 환경설정에서 관리자 암호 요구 설정",
                   "내용": [
                     {
                       "본문": "1) 시스템 환경설정 → 보안 및 개인 정보 보호 → [일반] 탭에서 고급 버튼 클릭\n2) ”시스템 수준의 환경설정에서 접근 시 관리자 암호 요구“ 체크 후 승인 클릭\n\n   > ※ 위 암호 요구 설정 체크(활성화)시 아래와 같이 shared 설정값이 false로 바뀜"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG"
                     },
                     {
                       "코드블록": "KOs-MacBook-Pro:~ KSJ$\nKOs-MacBook-Pro:~ KSJ$ security authorizationdb read system.preferences |  grep -A 1 shared\n        <key>shared</key>\n        <false/>\nYES (0)\nKOs-MacBook-Pro:~ KSJ$",
@@ -1615,9 +1449,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK11"
-                },
                 {
                   "표": {
                     "열": [
@@ -1656,9 +1487,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR11"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1682,9 +1510,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT11"
-                },
                 {
                   "단계": 4,
                   "제목": "터미널에서 앱 보안 설정 확인",
@@ -1719,9 +1544,6 @@
                     },
                     {
                       "본문": "- LSQuarantine: 0 (GateKeeper 비활성화)"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT11-2"
                     }
                   ]
                 },
@@ -1748,9 +1570,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM11"
-                },
-                {
                   "단계": 4,
                   "제목": "터미널에서 앱 보안 설정 확인",
                   "내용": [
@@ -1770,9 +1589,6 @@
                     },
                     {
                       "본문": "- LSQuarantine 설정값이 존재하지 않으므로 GateKeeper가 활성화됨을 알 수 있음"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM11-2"
                     }
                   ]
                 },
@@ -1807,9 +1623,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK12"
-                },
                 {
                   "표": {
                     "열": [
@@ -1848,9 +1661,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR12"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1875,9 +1685,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT12"
-                },
-                {
                   "단계": 4,
                   "제목": "무선 랜 사용 여부 확인",
                   "내용": [
@@ -1887,9 +1694,6 @@
                     {
                       "코드블록": "   네트워크\n   위치: 자동\n   Wi-Fi             연결됨\n   Bluetooth PAN     연결 안 됨\n   Thunde…lt 브리지  연결 안 됨\n   Unicorn HTTPS     연결 안 됨\n   상태: 연결됨      Wi-Fi이(가) sjko12에 연결되었고 IP 주소는 172.20.10.2입니다.\n   네트워크 이름: sjko12\n   [v] 자동으로 이 네트워크에 연결\n   [ ] 새로운 네트워크 연결 요청\n   [v] 메뉴 막대에서 Wi-Fi 상태 보기",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT12-2"
                     }
                   ]
                 },
@@ -1899,9 +1703,6 @@
                   "내용": [
                     {
                       "본문": "1) 벤더 전용 프로그램에서 비인가 무선랜 접속 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT12-3"
                     }
                   ]
                 },
@@ -1921,17 +1722,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM12"
-                },
-                {
                   "단계": 4,
                   "제목": "무선 랜 비활성화 적용",
                   "내용": [
                     {
                       "본문": "-“WI-FI” 클릭 후 서비스 비활성화 클릭\n\n-“WI-FI”를 클릭 후 “-“을 클릭하여 제거"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM12-2"
                     }
                   ]
                 },
@@ -1953,9 +1748,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK13"
-                },
                 {
                   "표": {
                     "열": [
@@ -1994,9 +1786,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR13"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2021,9 +1810,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT13"
-                },
-                {
                   "단계": 4,
                   "제목": "백신 설치 여부 및 최신 업데이트",
                   "내용": [
@@ -2038,9 +1824,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM13"
-                },
                 {
                   "단계": 4,
                   "제목": "바이러스 백신 설치 후 최신 업데이트 적용",
@@ -2063,9 +1846,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK14"
-                },
                 {
                   "표": {
                     "열": [
@@ -2104,9 +1884,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR14"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2131,9 +1908,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT14"
-                },
-                {
                   "단계": 4,
                   "제목": "백신의 실시간 감시 기능 활성화 여부",
                   "내용": [
@@ -2152,9 +1926,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM14"
-                },
                 {
                   "단계": 4,
                   "제목": "백신의 실시간 감시 기능 활성화 (예시)",
@@ -2177,9 +1948,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK15"
-                },
                 {
                   "표": {
                     "열": [
@@ -2218,9 +1986,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR15"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -2245,9 +2010,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT15"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템 환경설정에서 원격 기능 활성화 여부 확인",
                   "내용": [
@@ -2267,9 +2029,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM15"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템 환경설정에서 원격 기능 비활성화",
                   "내용": [
@@ -2287,9 +2046,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

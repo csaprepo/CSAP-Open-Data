@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.25_Tomcat.md",
   "제목": "2.25 Tomcat",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.25 Tomcat",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=WAS_TOMCAT id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 25] Tomcat 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -130,9 +120,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -170,9 +157,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -197,28 +181,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 사용 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat [Tomcat 설치 디렉터리]/tomcat-users.xml | grep \"<user username=\"",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG1 page=500 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:/usr/share/tomcat9/etc# cat tomcat-users.xml | grep \"<user username=\"\n  <user username=\"admin\" password=\"<must-be-changed>\" roles=\"manager-gui\"/>\n  <user username=\"robot\" password=\"<must-be-changed>\" roles=\"manager-script\"/>\n  <user username=\"tomcat\" password=\"<must-be-changed>\" roles=\"tomcat\"/>\n  <user username=\"both\" password=\"<must-be-changed>\" roles=\"tomcat,role1\"/>\n  <user username=\"role1\" password=\"<must-be-changed>\" roles=\"role1\"/>\nroot@ubuntu:/usr/share/tomcat9/etc#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -227,14 +199,8 @@
                   "제목": "관리자 페이지 활성화 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [Tomcat 설치 디렉터리]/tomcat-users.xml | grep \"roles=\"",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=500 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/usr/share/tomcat9/etc# cat tomcat-users.xml | grep \"roles=\"\n  <user username=\"admin\" password=\"<must-be-changed>\" roles=\"manager-gui\"/>\n  <user username=\"robot\" password=\"<must-be-changed>\" roles=\"manager-script\"/>\n  <user username=\"tomcat\" password=\"<must-be-changed>\" roles=\"tomcat\"/>\n  <user username=\"both\" password=\"<must-be-changed>\" roles=\"tomcat,role1\"/>\n  <user username=\"role1\" password=\"<must-be-changed>\" roles=\"role1\"/>",
@@ -252,24 +218,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "default 계정명 변경 (admin tomcat 등)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-007 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Tomcat 설치 디렉터리]/tomcat-users.xml",
                       "언어": "sh"
                     },
                     {
                       "본문": "2) default 계정명 변경 또는\n3) 해당 계정 주석 처리"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -312,9 +269,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -352,9 +306,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -379,15 +330,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "계정 패스워드 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "[Tomcat 설치 디렉터리]/tomcat-users.xml | grep \"<user username=\"",
                       "언어": "sh"
@@ -410,9 +355,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "패스워드 변경",
@@ -452,9 +394,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -492,9 +431,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -519,21 +455,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 파일 권한 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls [Tomcat 설치 디렉터리 ] -l",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=502 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/usr/share/tomcat9/etc# ls -l\n합계 204\n-rw-r--r-- 1 root root   7276  1월 15  2022 catalina.properties\n-rw-r--r-- 1 root root   1400  1월 15  2022 context.xml\n-rw-r--r-- 1 root root   1149  1월 15  2022 jaspic-providers.xml\n-rw-r--r-- 1 root root   2799  7월 20  2022 logging.properties\n-rw-r--r-- 1 root root   7578  7월 21  2022 server.xml\n-rw-r--r-- 1 root root   2756  1월 15  2022 tomcat-users.xml\n-rw-r--r-- 1 root root 172359  1월 15  2022 web.xml",
@@ -548,15 +475,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 파일 권한 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 600 [Tomcat 설치 디렉터리]/tomcat-users.xml",
                       "언어": "sh"
@@ -579,9 +500,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -620,9 +538,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -647,9 +562,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "홈 디렉터리 접근 권한 확인",
                   "내용": [
@@ -668,14 +580,8 @@
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-012 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al [Tomcat 설치 디렉터리]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=503 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/var/lib/tomcat9# ls -al\n합계 20\ndrwxr-xr-x.  5 root   root   4096  1월 26 10:08 .\ndrwxr-xr-x. 90 root   root   4096  1월  5 14:34 ..\nlrwxrwxrwx.  1 root   root     12  7월 21  2022 conf -> /etc/tomcat9\ndrwxr-xr-x.  2 tomcat tomcat 4096  7월 21  2022 lib\nlrwxrwxrwx.  1 root   root     17  7월 21  2022 logs -> ../../log/tomcat9\ndrwxr-xr-x.  2 root   root   4096  1월 26 10:08 policy\ndrwxr-xr-x.  3 tomcat tomcat 4096 12월  7 10:56 webapps\nlrwxrwxrwx.  1 root   root     19  7월 21  2022 work -> ../../cache/tomcat9\nroot@ubuntu:/var/lib/tomcat9#",
@@ -690,15 +596,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "홈 디렉터리 접근 권한 변경 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 755 [Tomcat 설치 디렉터리]/webapps",
                       "언어": "sh"
@@ -721,9 +621,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -762,9 +659,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -789,28 +683,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "설정 파일 및 소스 파일 접근 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al [Tomcat 설치 디렉터리]",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG8 page=504 lang=text"
-                    },
-                    {
                       "코드블록": "root@ubuntu:/var/lib/tomcat9/policy# ls -al\n합계 24\ndrwxr-xr-x 2 root root  4096 12월  7 10:56 .\ndrwxr-xr-x 5 root root  4096 12월  7 10:56 ..\n-rw-r--r-- 1 root root 13286 12월  7 10:56 catalina.policy",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=504 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/usr/share/tomcat9/etc# ls -al\n합계 212\ndrwxr-xr-x 2 root root   4096 12월  7 11:57 .\ndrwxr-xr-x 5 root root   4096 12월  7 10:56 ..\n-rw-r--r-- 1 root root   7276  1월 15  2022 catalina.properties\n-rw-r--r-- 1 root root   1400  1월 15  2022 context.xml\n-rw-r--r-- 1 root root   1149  1월 15  2022 jaspic-providers.xml\n-rw-r--r-- 1 root root   2799  7월 20  2022 logging.properties\n-rw-r--r-- 1 root root   7578  7월 21  2022 server.xml\n-rw-r--r-- 1 root root   2756  1월 15  2022 tomcat-users.xml\n-rw-r--r-- 1 root root 172359  1월 15  2022 web.xml\nroot@ubuntu:/usr/share/tomcat9/etc#",
@@ -849,9 +731,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "파일 권한 변경",
                   "내용": [
@@ -884,9 +763,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -925,9 +801,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -952,15 +825,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "디렉터리 리스팅 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "[Tomcat 설치 디렉터리]/web.xml",
                       "언어": "sh"
@@ -977,15 +844,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "디렉터리 리스팅 비활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-018 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Tomcat 설치 디렉터리]/web.xml",
                       "언어": "sh"
@@ -1005,9 +866,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1046,9 +904,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1072,9 +927,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
                 {
                   "단계": 4,
                   "제목": "에러 페이지 확인",
@@ -1102,9 +954,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "에러 코드 설정 파일 수정",
                   "내용": [
@@ -1126,9 +975,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1167,9 +1013,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1194,9 +1037,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "시스템 담당자와 인터뷰",
                   "내용": [
@@ -1211,9 +1051,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "로그 파일 관리 및 주기적 백업",
@@ -1236,9 +1073,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1277,9 +1111,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1304,9 +1135,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "현재 버전 확인",
                   "내용": [
@@ -1316,9 +1144,6 @@
                     {
                       "코드블록": "   [Tomcat 설치 디렉터리]/bin/version.sh",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "rpm -qa | grep webapps",
@@ -1332,9 +1157,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -1362,9 +1184,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

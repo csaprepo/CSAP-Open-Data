@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.20_InfluxDB.md",
   "제목": "2.20 InfluxDB",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.20 InfluxDB",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_INFLUX id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 20] InfluxDB 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -125,9 +115,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -165,9 +152,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -192,28 +176,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] influxdb.conf 파일 내 auth-enabled 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG1 page=436 lang=conf"
-                    },
                     {
                       "코드블록": "  # Determines whether user auth\n  # auth-enabled = false",
                       "언어": "conf"
                     },
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/influxdb/influxdb.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT-2"
                     }
                   ]
                 },
@@ -229,21 +201,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] influxdb.conf 파일 내 auth-enabled 설정 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-004 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/influxdb/influxdb.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-005 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "auth-enabled = true",
@@ -264,9 +227,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -305,9 +265,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -332,21 +289,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] 활성화 계정 및 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "show users;\nshow grants for [계정명];",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -354,9 +302,6 @@
                   "단계": 4,
                   "제목": "[InfluxDB v2] 활성화 계정 및 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "influx user list",
                       "언어": "sh"
@@ -370,21 +315,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] 활성화 계정 중 불필요한 계정 삭제",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "DROP USER 'username';",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -393,14 +329,8 @@
                   "제목": "불필요한 권한 삭제 및 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sql role=command"
-                    },
-                    {
                       "코드블록": "REVOKE [READ,WRITE,ALL] ON <database_name> FROM <username>",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=3 form=list id=RM2-3"
                     }
                   ]
                 },
@@ -431,9 +361,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -472,9 +399,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -499,28 +423,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] influxdb.conf 파일 내 https-enabled 설정 확인",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=438 lang=conf"
-                    },
                     {
                       "코드블록": "  # Determines whether HTTP\n  # https-enabled = false",
                       "언어": "conf"
                     },
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/influxdb/influxdb.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT3-2"
                     }
                   ]
                 },
@@ -529,9 +441,6 @@
                   "제목": "[InfluxDB v2] config 파일 및 실행 데몬 옵션값 tls-key, tls-cert 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-011 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/influxdb/config.toml",
                       "언어": "sh"
                     },
@@ -539,14 +448,8 @@
                       "본문": "- tls-key, tls-cert 값 확인"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG3 page=438 lang=text"
-                    },
-                    {
                       "코드블록": "ubuntu@server:~$ ps -ef | grep influx | grep -v grep\nroot      1949  1932  0 01:43 tty1     00:00:00 systemctl status influxd\nroot     16548  2129  0 03:54 pts/0    00:00:00 vi /etc/influxdb/config.toml\nroot     19491  2129  0 06:16 pts/0    00:00:00 influxd --tls-key /etc/ssl/influxdb.key --tls-cert /etc/ssl/influxdb.crt",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "ps -ef | grep influxd",
@@ -561,28 +464,16 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] HTTPS 프로토콜 활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-012 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/influxdb/influxdb.conf",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-013 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "https-enabled = true",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -591,17 +482,11 @@
                   "제목": "[InfluxDB v2] SSL 프로토콜 활성화",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-014 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/influxdb/config.toml",
                       "언어": "sh"
                     },
                     {
                       "본문": "tls-key = “key 파일 경로”\n\ntls-cert = “crt 파일 경로”"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-015 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "influxd --tls-key \"key 파일 경로\" --tls-cert \"crt 파일 경로\"",
@@ -622,9 +507,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -663,9 +545,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -690,9 +569,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "IP 접근제어 확인",
                   "내용": [
@@ -700,17 +576,11 @@
                       "본문": "- iptables 설정 확인"
                     },
                     {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "iptables -L",
                       "언어": "sh"
                     },
                     {
                       "본문": "- /etc/hosts.deny , allow 설정 확인"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-017 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "cat /etc/hosts.allow\ncat /etc/hosts.deny",
@@ -725,30 +595,17 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "iptables 설정",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM4-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
                   "제목": "/etc/hosts.deny, allow 설정",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-018 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/hosts.deny",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-019 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "vi /etc/hosts.allow",
@@ -778,9 +635,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -819,9 +673,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -846,28 +697,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] ‘meta.db’ 파일 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -l meta.db",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG4 page=440 lang=text"
-                    },
-                    {
                       "코드블록": "ubuntu@server:~$ ls -l /var/lib/influxdb/meta/meta.db\n-rw-r--r-- 1 influxdb influxdb 378 Nov 13 23:54 /var/lib/influxdb/meta/meta.db",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT5-2"
                     }
                   ]
                 },
@@ -876,14 +715,8 @@
                   "제목": "[InfluxDB v2] ‘influxd.bolt’ 파일 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-021 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -aln influxd.bolt",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=440 lang=text"
                     },
                     {
                       "코드블록": "root@server:/var/lib/influxdb# ls -aln influxd.bolt\n-rw------- 1 998 998 262144 Nov 17 06:05 influxd.bolt\nroot@server:/var/lib/influxdb#",
@@ -898,21 +731,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "패스워드 파일 권한 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-022 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 640 [패스워드 파일]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM5-2"
                     }
                   ]
                 },
@@ -920,9 +744,6 @@
                   "단계": 4,
                   "제목": "패스워드 파일 소유자 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-023 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown influxdb [패스워드 파일]",
                       "언어": "sh"
@@ -942,9 +763,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -983,9 +801,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1010,21 +825,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] \"influxdb.cnf\" 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-024 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -alL /etc/influxdb/influxdb.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -1032,9 +838,6 @@
                   "단계": 4,
                   "제목": "[InfluxDB v2] \"config.toml\" 파일 접근 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-025 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -alL /etc/influxdb/config.toml",
                       "언어": "sh"
@@ -1048,21 +851,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "환경설정 파일 권한 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-026 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 640 [환경설정 파일]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM6-2"
                     }
                   ]
                 },
@@ -1070,9 +864,6 @@
                   "단계": 4,
                   "제목": "환경설정 파일 소유자 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-027 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown influxdb [환경설정 파일]",
                       "언어": "sh"
@@ -1092,9 +883,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1133,9 +921,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1160,24 +945,15 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] ‘influxdb.conf’ 파일 내 설정값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-028 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/influxdb/influxdb.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "- query log 설정 확인"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=442 lang=conf"
                     },
                     {
                       "코드블록": "  # query-log-enabled = true",
@@ -1187,9 +963,6 @@
                       "본문": "- Slow Query 설정 확인"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG7 page=442 lang=conf"
-                    },
-                    {
                       "코드블록": "  # log-queries-after = \"0s\"",
                       "언어": "conf"
                     },
@@ -1197,21 +970,12 @@
                       "본문": "- HTTP 요청 트래픽 로그 설정 확인"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG9 page=442 lang=conf"
-                    },
-                    {
                       "코드블록": "  # access-log-path = \"\"",
                       "언어": "conf"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG8 page=442 lang=conf"
-                    },
-                    {
                       "코드블록": "  # Determines whether HTTP request l\n  # log-enabled = true",
                       "언어": "conf"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT7-2"
                     }
                   ]
                 },
@@ -1220,21 +984,12 @@
                   "제목": "[InfluxDB v2] ps 명령어를 이용한 옵션값 확인",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG10 page=442 lang=text"
-                    },
-                    {
                       "코드블록": "ubuntu@server:~$ ps -ef | grep influx | grep -v grep\nroot      1949  1932  0 01:43 tty1     00:00:00 systemctl status influxd\nroot     16548  2129  0 03:54 pts/0    00:00:00 vi /etc/influxdb/config.toml\nroot     19763  2129  3 06:46 pts/0    00:00:00 influxd --flux-log-enabled",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | grep influxd",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=3 form=list id=MT7-3"
                     }
                   ]
                 },
@@ -1243,14 +998,8 @@
                   "제목": "influx CLI를 이용한 설정값 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-029 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "influx server-config",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG11 page=443 lang=text"
                     },
                     {
                       "코드블록": "rver:/home/ubuntu# influx server-config | grep lo\n  \"flux-log-enabled\": true,\n  \"log-level\": \"info\",\n  \"storage-max-index-log-file-size\": 1048576,",
@@ -1258,9 +1007,6 @@
                     },
                     {
                       "본문": "- flux-log-enabled 값 확인\n- log-level 값 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=4 form=list id=MT7-4"
                     }
                   ]
                 },
@@ -1268,9 +1014,6 @@
                   "단계": 4,
                   "제목": "‘config.toml’ 파일 내 설정값 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-030 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat /etc/influxdb/config.toml",
                       "언어": "sh"
@@ -1287,24 +1030,15 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] 로그 기능 활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-031 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/influxdb/influxdb.conf",
                       "언어": "sh"
                     },
                     {
                       "본문": "- query log 설정 변경"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-032 block=remediation language=text role=file_content"
                     },
                     {
                       "코드블록": "query-log-enabled = true",
@@ -1314,17 +1048,11 @@
                       "본문": "- Slow Query 설정\n\nlog-queries-after 값 설정\n\n- HTTP 요청 트래픽 로그 설정 확인\n\n**[Http]**"
                     },
                     {
-                      "원본주석": "@code id=CMD-033 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "log-enabled = true",
                       "언어": "text"
                     },
                     {
                       "본문": "access-log-path 경로 설정"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
                     }
                   ]
                 },
@@ -1333,21 +1061,12 @@
                   "제목": "[InfluxDB v2] 로그 기능 활성화",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-034 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "vi /etc/influxdb/config.toml",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-035 block=remediation language=text role=file_content"
-                    },
-                    {
                       "코드블록": "flux-log-enabled = true\nlog-level = info",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-036 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "influxd --flux-log-enabled",
@@ -1368,9 +1087,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1409,9 +1125,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1436,28 +1149,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "[InfluxDB v1] InfulxDB 버전 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-037 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "influx -version",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG12 page=444 lang=text"
-                    },
-                    {
                       "코드블록": "ubuntu@server:~$ influx -version\nInfluxDB shell version: 1.6.7~rc0\nubuntu@server:~$",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1466,14 +1167,8 @@
                   "제목": "[InfluxDB v2] InfulxDB 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-038 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "influxd version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG13 page=444 lang=text"
                     },
                     {
                       "코드블록": "root@server:/home/ubuntu# influxd version\nInfluxDB v2.7.4 (git: 19e5c0e1b7) build_dat",
@@ -1487,9 +1182,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용",
@@ -1513,9 +1205,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

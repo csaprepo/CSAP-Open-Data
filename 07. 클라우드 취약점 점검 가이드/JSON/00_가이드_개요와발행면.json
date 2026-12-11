@@ -1,10 +1,6 @@
 {
-  "원본파일": "00_가이드_개요와발행면.md",
   "제목": "클라우드 취약점 점검 가이드 개요",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide_frontmatter"
-    },
     {
       "단계": 1,
       "제목": "클라우드 취약점 점검 가이드 개요",
@@ -41,9 +37,6 @@
           "제목": "발행 정보",
           "내용": [
             {
-              "원본주석": "@block name=publication keys=title,published_date id=PB"
-            },
-            {
               "표": {
                 "열": [
                   "항목",
@@ -67,9 +60,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

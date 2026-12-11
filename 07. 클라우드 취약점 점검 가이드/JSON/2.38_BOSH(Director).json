@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.38_BOSH(Director).md",
   "제목": "2.38 BOSH(Director)",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.38 BOSH(Director)",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=BOSH_DIRECTOR id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 38] BOSH(Director) 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -110,9 +100,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -150,9 +137,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -177,9 +161,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "사전 구성 (Preconfigured Users)",
                   "내용": [
@@ -199,21 +180,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "기본 구성 (사용자 계정 생성 방법)",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG"
-                    },
-                    {
                       "코드블록": "bosh create user some-operator\n # 새 비밀번호 입력 : ********\n# 새 비밀번호 확인 : ********\n#`some-operator '사용자가 생성되었습니다.",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -248,9 +220,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -289,9 +258,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -316,15 +282,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "계정별 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "uaac users",
                       "언어": "sh"
@@ -338,15 +298,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "불필요한 권한 제거 또는 불필요한 계정 제거",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-002 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "uaac user delete [불필요한 계정명]",
                       "언어": "sh"
@@ -375,9 +329,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -416,9 +367,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -443,15 +391,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "Director 배포 매니페스트 파일 확인",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=754 lang=yaml"
-                    },
                     {
                       "코드블록": "...\njobs:\n- name: bosh\n  properties:\n    director:\n      ssl:\n        key: |\n          -----BEGIN RSA PRIVATE KEY-----\n          MII...\n          -----END RSA PRIVATE KEY-----\n        cert: |\n          -----BEGIN CERTIFICATE-----\n          MII...\n          -----END CERTIFICATE-----\n...",
                       "언어": "yaml"
@@ -464,9 +406,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
                 {
                   "단계": 4,
                   "제목": "SSL 인증서를 생성하고 해당 인증서를 사용하도록 Director 구성",
@@ -485,9 +424,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -526,9 +462,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -553,21 +486,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "이벤트 로그 활성화 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG3 page=755 lang=yaml"
-                    },
-                    {
                       "코드블록": "properties:\n  director:\n    events:\n      record_events: true",
                       "언어": "yaml"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT4-2"
                     }
                   ]
                 },
@@ -575,9 +499,6 @@
                   "단계": 4,
                   "제목": "API접근 로그 활성화 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=755 lang=yaml"
-                    },
                     {
                       "코드블록": "properties:\n  director:\n    log_access_events_to_syslog: true",
                       "언어": "yaml"
@@ -594,17 +515,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "이벤트 로그 활성화 여부 확인",
                   "내용": [
                     {
                       "본문": "1) director.events.record_events를 true로 설정"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM4-2"
                     }
                   ]
                 },
@@ -639,9 +554,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -680,9 +592,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -707,15 +616,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "BOSH 버전 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "bosh env",
                       "언어": "sh"
@@ -728,9 +631,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용 시 시스템 영향도를 파악하여 충분한 테스트 후 적용 권고",
@@ -749,9 +649,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

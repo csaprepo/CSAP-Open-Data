@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.34_Hadoop.md",
   "제목": "2.34 Hadoop",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.34 Hadoop",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=OSS_HADOOP id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 34] Hadoop 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -130,9 +120,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -170,9 +157,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -197,21 +181,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "로컬 파일 시스템/HDFS 디렉토리 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "hdfs dfs -ls [PATH]",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=688 lang=text"
                     },
                     {
                       "코드블록": "[hadoop@localhost ~]$ hdfs dfs -ls /data/dfs\n2020-09-14 01:57:01,144 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable\nFound 1 items\ndrwxr-xr-x   - hadoop supergroup          0 2020-09-14 01:46 /data/dfs/name",
@@ -219,9 +194,6 @@
                     },
                     {
                       "본문": "또는"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
                     },
                     {
                       "코드블록": "./bin/hadoop fs -ls [파일명]",
@@ -236,9 +208,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "로컬 파일 시스템 (예시)",
                   "내용": [
@@ -246,105 +215,60 @@
                       "본문": "`// dfs.namenode.name.dir = hdfs:hadoop (700)`"
                     },
                     {
-                      "원본주석": "@code id=CMD-005 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown -R hdfs:hadoop /home/hadoop/data/dfs/name",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-006 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 700 /home/hadoop/data/dfs/name",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-007 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "// dfs.namenode.data.dir = hdfs:hadoop (700)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-008 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown -R hdfs:hadoop /home/hadoop/data/dfs/data",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-009 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 700 /home/hadoop/data/dfs/data",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-010 block=remediation language=text role=output"
                     },
                     {
                       "코드블록": "// dfs.journalnode.edits.dir = hdfs:hadoop (700)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-011 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown -R hdfs:hadoop /home/hadoop/data/dfs/journalnode",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-012 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chmod 700 /home/hadoop/data/dfs/journalnode",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-013 block=remediation language=text role=output"
-                    },
-                    {
                       "코드블록": "// $HADOOP_LOG_DIR = hdfs:hadoop (775)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-014 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "chown -R hdfs:hadoop /home/hadoop/logs",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-015 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 775 /home/hadoop/logs",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-016 block=remediation language=text role=output"
                     },
                     {
                       "코드블록": "// yarn.nodemanager.local-dirs = yarn:hadoop (755)",
                       "언어": "text"
                     },
                     {
-                      "원본주석": "@code id=CMD-017 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chown -R yarn:hadoop /home/hadoop/data/yarn/nm-local-dir",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@code id=CMD-018 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 755 /home/hadoop/data/yarn/nm-local-dir",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM-2"
                     }
                   ]
                 },
@@ -356,14 +280,8 @@
                       "본문": "1) `/ = hdfs:hadoop (775)`"
                     },
                     {
-                      "원본주석": "@code id=CMD-019 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "/home/hadoop/bin/hdfs dfs -chown hdfs:hadoop /",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-020 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "/home/hadoop/bin/hdfs dfs -chmod 755 /",
@@ -373,14 +291,8 @@
                       "본문": "4) `/user = hdfs:hadoop (755)`"
                     },
                     {
-                      "원본주석": "@code id=CMD-021 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "/home/hadoop/bin/hdfs dfs -chown hdfs:hadoop /user",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-022 block=remediation language=sh role=command"
                     },
                     {
                       "코드블록": "/home/hadoop/bin/hdfs dfs -chmod 755 /user",
@@ -401,9 +313,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -442,9 +351,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -469,15 +375,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "수동점검을 통해 직접 hadoop 안에 커버로스 관련 키 테이블이 존재하는지 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -al [hadoop config 디렉토리] | grep *.keytab",
                       "언어": "sh"
@@ -491,15 +391,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": "root 외의 소유자로 지정, 권한은 400 이하로 설정 (예시)",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-023 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chown hdfs:hadoop hdfs.keytab\nchmod 400 hdfs.keytab\nchown yarn:hadoop yarn.keytab\nchmod 400 yarn.keytab\nchown mapred:hadoop mapred.keytab\nchmod 400 mapred.keytab",
                       "언어": "sh"
@@ -519,9 +413,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -560,9 +451,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -587,21 +475,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "core-site.xml에 kerberos 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-024 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat core-site.xml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=691 lang=text"
                     },
                     {
                       "코드블록": "hadoop@ubuntu:/usr/share/doc/util-linux/examples/hadoop-3.3.6/etc/hadoop$ cat core-site.xml\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"configuration.xsl\"?>\n<!--\n  Licensed under the Apache License, Version 2.0 (the \"License\");\n-->\n\n<!-- Put site-specific property overrides in this file. -->\n\n<configuration>\n</configuration>",
@@ -616,9 +495,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "core-site.xml에 kerberos 설정",
                   "내용": [
@@ -628,9 +504,6 @@
                     {
                       "코드블록": "   vi core-site.xml",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG"
                     },
                     {
                       "코드블록": "<property>\n        <name>hadoop.security.authentication</name>\n        <value>keberos</value>\n</property>\n<property>\n        <name>hadoop.security.authentication</name>\n        <value>true</value>\n</property>",
@@ -651,9 +524,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -692,9 +562,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -719,21 +586,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "hadoop-policy.xml ACL 설정 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat hadoop-policy.xml | grep datanode.protocol.acl",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=692 lang=xml"
                     },
                     {
                       "코드블록": "<property>\n  <name>security.client.datanode.protocol.acl</name>\n  <value>*</value>\n  <description>ACL for ClientDatanodeProtocol, the client-to-datanode protocol\n  for block recovery.\n  The ACL is a comma-separated list of user and group names. The user and\n  group list is separated by a blank. For e.g. \"alice,bob users,wheel\".\n  A special value of \"*\" means all users are allowed.</description>\n</property>",
@@ -751,15 +609,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "hadoop-policy.xml ACL 설정 적용",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-026 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi hadoop-policy.xml",
                       "언어": "sh"
@@ -782,9 +634,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -823,9 +672,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -850,15 +696,9 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "hdfs-site.xml에서 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-027 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat hdfs-site.xml",
                       "언어": "sh"
@@ -872,15 +712,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "WebHDFS를 사용하지 않는 경우 hdfs-site.xml에서 설정",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-028 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi hdfs-site.xml",
                       "언어": "sh"
@@ -909,9 +743,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -950,9 +781,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -976,9 +804,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
                 {
                   "단계": 4,
                   "제목": "core-site.xml 파일을 통해 암호화 설정 여부 확인",
@@ -1006,17 +831,11 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "core-site.xml 파일 rpc 암호화 설정",
                   "내용": [
                     {
                       "본문": "1) 아래와 같은 설정 사항 추가"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2"
                     },
                     {
                       "코드블록": "<property>\n        <name>hadoop.rpc.protection</name>\n        <value>privacy</value>\n</property>",
@@ -1046,9 +865,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -1087,9 +903,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1114,24 +927,14 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "hdfs-site.xml 파일에서 데이터 전송 암호화 활성화 확인",
-                  "내용": [
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT7-2"
-                    }
-                  ]
+                  "내용": []
                 },
                 {
                   "단계": 4,
                   "제목": "hdfs-site.xml 파일에서 암호화 알고리즘 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-030 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cat hdfs-site.xml",
                       "언어": "sh"
@@ -1145,9 +948,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
-                {
                   "단계": 4,
                   "제목": "hdfs-site.xml 파일에서 암호화 설정 활성화",
                   "내용": [
@@ -1155,14 +955,8 @@
                       "본문": "1) 아래와 같은 설정 사항 추가"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG3"
-                    },
-                    {
                       "코드블록": "<property>\n        <name>dfs.encrypt.data.transfer</name>\n        <value>true</value>\n</property>",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM7-2"
                     }
                   ]
                 },
@@ -1188,9 +982,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1229,9 +1020,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1256,9 +1044,6 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "각 구성 요소의 설정 파일에서 로그 파일 경로 확인",
                   "내용": [
@@ -1271,9 +1056,6 @@
                     },
                     {
                       "본문": "2) core-site.xml에서 로그 파일 경로 확인\n3) yarn-site.xml에서로그 파일 경로 확인\n4) mapred-site.xml에서 로그 파일 경로 확인"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT8-2"
                     }
                   ]
                 },
@@ -1288,9 +1070,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
                 {
                   "단계": 4,
                   "제목": "각 파일에 로그 파일 저장 경로를 지정하여 로그를 기록 및 검토",
@@ -1313,9 +1092,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1354,9 +1130,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1381,21 +1154,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "Hadoop 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-031 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "hadoop version",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG9 page=697 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:/usr/share/doc/util-linux/examples/hadoop-3.3.6/bin# ./hadoop version\nHadoop 3.3.6\nSource code repository https://github.com/apache/hadoop.git -r 1be78238728da9266a4f88195058f08fd012bf9c\nCompiled by ubuntu on 2023-06-18T08:22Z\nCompiled on platform linux-x86_64\nCompiled with protoc 3.7.1\nFrom source with checksum 5652179ad55f76cb287d9c633bb53bbd\nThis command was run using /usr/share/doc/util-linux/examples/hadoop-3.3.6/share/hadoop/common/hadoop-common-3.3.6.jar",
@@ -1409,9 +1173,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -1439,9 +1200,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

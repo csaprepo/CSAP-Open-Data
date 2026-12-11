@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.16_Cubrid.md",
   "제목": "2.16 Cubrid",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.16 Cubrid",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=DB_CUBRID id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 16] Cubrid 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -130,9 +120,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -170,9 +157,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -197,21 +181,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
-                {
                   "단계": 4,
                   "제목": "데이터베이스 사용자 계정 목록 확인",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG1 page=384 lang=text"
-                    },
-                    {
                       "코드블록": "csql> SELECT name, password FROM db_user;\n\n=== <Result of SELECT Command in Line 3> ===\n\n  name                  password\n============================================\n  'DBA'                 NULL\n  'PUBLIC'              NULL\n  'TESTER'              db_password\n  'WORK_TEST'           NULL\n\n4 rows selected. (0.007908 sec) Committed. (0.000439 sec)\n\n1 command(s) successfully processed.",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sql role=command"
                     },
                     {
                       "코드블록": "SELECT name, password FROM db_user;",
@@ -225,9 +200,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
                 {
                   "단계": 4,
                   "제목": "불필요한 계정 제거",
@@ -254,9 +226,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -295,9 +264,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -322,28 +288,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "사용자 계정 패스워드 사용 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-007 block=check_steps language=sql role=command"
-                    },
                     {
                       "코드블록": "SELECT name, password FROM db_user;",
                       "언어": "sql"
                     },
                     {
-                      "원본주석": "@code id=CMD-008 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT * FROM db_password;",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG2 page=385 lang=text"
                     },
                     {
                       "코드블록": "csql> SELECT * FROM db_password;\n\n=== <Result of SELECT Command in Line 2> ===\n\n  password\n======================\n  'D404559F602EAB6FD602AC7680DACBFAADD13630335E951F097AF3900E9DE176B6DB28512F2E000B9D04FBA5133E8B1C6E8DF59DB3A8AB9D60BE4B97CC9E81DB'\n\n1 row selected. (0.008147 sec) Committed. (0.000012 sec)\n\n1 command(s) successfully processed.",
@@ -357,9 +311,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
                 {
                   "단계": 4,
                   "제목": "사용자 계정 패스워드 변경",
@@ -389,9 +340,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -430,9 +378,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -457,21 +402,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "grant_priv 권한을 부여받은 사용자 계정 조회",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-010 block=check_steps language=sql role=command"
-                    },
-                    {
                       "코드블록": "SELECT * FROM db_auth WHERE is_grantable='YES';",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=386 lang=text"
                     },
                     {
                       "코드블록": "csql> SELECT * FROM db_auth WHERE is_grantable='YES';\n\n=== <Result of SELECT Command in Line 4> ===\n\nThere are no results.\n0 row selected. (0.039999 sec) Committed. (0.000367 sec)\n\n1 command(s) successfully processed.",
@@ -486,9 +422,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "권한 부여 해제",
                   "내용": [
@@ -498,9 +431,6 @@
                     {
                       "코드블록": "   REVOKE",
                       "언어": "sql"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM3-2"
                     }
                   ]
                 },
@@ -530,9 +460,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -571,9 +498,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -598,21 +522,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "실행 중인 프로세스 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-001 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ps -ef | egrep 'cub_master|cub_broker|cub_manager' | egrep -v egrep",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=387 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:~# ps -ef | egrep 'cub_master|cub_broker|cub_manager' | egrep -v egrep\n          2478     1  0 11:22 pts/0    00:00:00 cub_master\n          2715     1  0 11:22 ?        00:00:14 cub_broker\n          2726     1  0 11:22 ?        00:00:14 cub_broker\n          2741     1  0 11:22 ?        00:00:01 cub_manager start\nroot     13042 13008  0 13:22 pts/0    00:00:00 grep -E --color=auto cub_master|cub_broker|cub_manager",
@@ -629,9 +544,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
                 {
                   "단계": 4,
                   "제목": "사용자 계정으로 데몬 실행",
@@ -654,9 +566,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -695,9 +604,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -722,21 +628,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "환경 설정 파일 접근 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-002 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -al | egrep 'cm.conf|cm.pass|cmdb.pass|cubrid.conf|cubrid_broker.conf|cubrid_ha.conf'",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=388 lang=text"
                     },
                     {
                       "코드블록": "root@ubuntu:test/CUBRID-11.3.0.1089-bd31bd5-Linux.x86_64/conf# ls -al | egrep 'cm.conf|cm.pass|cmdb.pass|cubrid.conf|cubrid_broker.conf|cubrid_\n-rw-r--r--  1583  9월 26 17:57 cm.conf\n-rw-r--r--    39  9월 26 17:57 cm.pass\n-rw-r--r--    48  9월 26 17:57 cmdb.pass\n-rw-r--r--  2889 12월  4 10:42 cubrid.conf\n-rw-r--r--  1484 11월 10  2022 cubrid.conf.large\n-rw-r--r--  1461 11월 10  2022 cubrid.conf.small\n-rw-r--r--  1562 11월 10  2022 cubrid_broker.conf\n-rw-r--r--  1423 11월 10  2022 cubrid_broker.conf.shard\n-rw-r--r--   959 11월 10  2022 cubrid_ha.conf",
@@ -754,15 +651,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
-                {
                   "단계": 4,
                   "제목": "환경 설정 파일 접근 권한 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-013 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod 640 [환경 설정 파일]",
                       "언어": "sh"
@@ -782,9 +673,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
                 {
                   "표": {
                     "열": [
@@ -823,9 +711,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -850,28 +735,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "demodb 운영 여부 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-014 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "cub_common -P",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG6 page=389 lang=text"
-                    },
-                    {
                       "코드블록": "@ubuntu:~$ cub_commdb -P\n Server testdb (rel 11.3, pid 2481)",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT6-2"
                     }
                   ]
                 },
@@ -880,14 +753,8 @@
                   "제목": "demodb 존재 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-003 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [Cubrid 설치 디렉터리]/databases.txt | grep demodb",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=389 lang=text"
                     },
                     {
                       "코드블록": "@ubuntu:~/test/CUBRID-11.3.0.1089-bd31bd5-Linux.x86_64/databases$ cat databases.txt | grep demodb\n@ubuntu:~/test/CUBRID-11.3.0.1089-bd31bd5-Linux.x86_64/databases$",
@@ -905,15 +772,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "demodb 제거",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-015 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "cubrid deletedb demodb",
                       "언어": "sh"
@@ -933,9 +794,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -974,9 +832,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1001,21 +856,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "사용자 계정 패스워드 조회",
                   "내용": [
                     {
-                      "원본주석": "@block name=figure id=FG8 page=390 lang=text"
-                    },
-                    {
                       "코드블록": "csql> SELECT * FROM db_password;\n\n=== <Result of SELECT Command in Line 2> ===\n\n  password\n======================\n  '3627909A29C31381A071EC27F7C9CA97726182AED29A7DDD2E54353322CFB30ABB9E3A6DF2AC2C20FE23436311D678564D0\n\n1 row selected. (0.009484 sec) Committed. (0.000025 sec)\n\n1 command(s) successfully processed.",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@code id=CMD-016 block=check_steps language=sql role=command"
                     },
                     {
                       "코드블록": "SELECT * FROM db_password;",
@@ -1029,9 +875,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "SHA-256 이상의 암호화 알고리즘 사용",
@@ -1054,9 +897,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK8"
-                },
                 {
                   "표": {
                     "열": [
@@ -1095,9 +935,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR8"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1122,21 +959,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT8"
-                },
-                {
                   "단계": 4,
                   "제목": "로그 기능 활성화 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-004 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat cubrid_broker.conf | grep 'SQL_LOG' -B 8",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG9 page=391 lang=text"
                     },
                     {
                       "코드블록": "SERVICE                 =ON\nSSL                     =OFF\nBROKER_PORT             =30000\nMIN_NUM_APPL_SERVER     =5\nMAX_NUM_APPL_SERVER     =40\nAPPL_SERVER_SHM_ID      =30000\nLOG_DIR                 =log/broker/sql_log\nERROR_LOG_DIR           =log/broker/error_log\nSQL_LOG                 =ON",
@@ -1151,15 +979,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM8"
-                },
-                {
                   "단계": 4,
                   "제목": "로그 기능 활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-017 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [cubrid 설치 디렉터리]/conf/cubrid_broker.conf",
                       "언어": "sh"
@@ -1182,9 +1004,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK9"
-                },
                 {
                   "표": {
                     "열": [
@@ -1223,9 +1042,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR9"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1250,21 +1066,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT9"
-                },
-                {
                   "단계": 4,
                   "제목": "Cubrid 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cubrid_rel",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG10 page=392 lang=text"
                     },
                     {
                       "코드블록": "CUBRID 11.3 (11.3.0.1089-bd31bd5) (64bit release build for Linux) (Sep 26 2023 17:56:35)",
@@ -1278,9 +1085,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM9"
-                },
                 {
                   "단계": 4,
                   "제목": "보안 패치 적용",
@@ -1308,9 +1112,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [

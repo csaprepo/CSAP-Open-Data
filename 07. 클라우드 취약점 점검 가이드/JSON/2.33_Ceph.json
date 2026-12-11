@@ -1,10 +1,6 @@
 {
-  "원본파일": "2.33_Ceph.md",
   "제목": "2.33 Ceph",
   "내용": [
-    {
-      "원본주석": "@meta doc_type=cloud_vulnerability_guide"
-    },
     {
       "단계": 1,
       "제목": "2.33 Ceph",
@@ -22,9 +18,6 @@
           "단계": 2,
           "제목": "자산 정보",
           "내용": [
-            {
-              "원본주석": "@block name=asset keys=asset_no,source_name,control_count,checklist_item_count asset_id=OSS_CEPH id=AS"
-            },
             {
               "표": {
                 "열": [
@@ -59,9 +52,6 @@
           "내용": [
             {
               "본문": "[표 33] Ceph 진단 체크리스트"
-            },
-            {
-              "원본주석": "@block name=control_index cols=category,control_id,title id=CX merged=CL"
             },
             {
               "표": {
@@ -120,9 +110,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -160,9 +147,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -186,9 +170,6 @@
               "단계": 3,
               "제목": "진단 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT"
-                },
                 {
                   "단계": 4,
                   "제목": "Keyring 소유자 및 파일 권한 확인",
@@ -223,9 +204,6 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM"
-                },
-                {
                   "단계": 4,
                   "제목": "Keyring 소유자 및 파일 권한 변경",
                   "내용": [
@@ -258,9 +236,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK2"
-                },
                 {
                   "표": {
                     "열": [
@@ -299,9 +274,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR2"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -326,28 +298,16 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT2"
-                },
-                {
                   "단계": 4,
                   "제목": "SSH 디렉터리 권한 확인",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-005 block=check_steps language=sh role=command"
-                    },
                     {
                       "코드블록": "ls -ld ~/.ssh",
                       "언어": "sh"
                     },
                     {
-                      "원본주석": "@block name=figure id=FG2 page=679 lang=text"
-                    },
-                    {
                       "코드블록": "[root@mgmt ~]# ls -ld ~/.ssh\ndrwx------. 2 root root 94 Jan  5 21:06 /root/.ssh\n[root@mgmt ~]#",
                       "언어": "text"
-                    },
-                    {
-                      "원본주석": "@block name=check_steps method_no=2 form=list id=MT2-2"
                     }
                   ]
                 },
@@ -356,14 +316,8 @@
                   "제목": "SSH 키 파일 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-006 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l ~/.ssh",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG3 page=679 lang=text"
                     },
                     {
                       "코드블록": "[root@mgmt ~]# ls -l ~/.ssh\ntotal 20\n-rw-------. 1 root root 1143 Jan  5 20:44 authorized_keys\n-rw-------  1 root root   75 Jan  5 21:06 config\n-rw-------. 1 root root 2590 Jan  5 20:43 id_rsa\n-rw-r--r--. 1 root root  563 Jan  5 20:43 id_rsa.pub\n-rw-r--r--. 1 root root  518 Jan  5 20:44 known_hosts\n[root@mgmt ~]#",
@@ -378,21 +332,12 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM2"
-                },
-                {
                   "단계": 4,
                   "제목": ".ssh 디렉터리 권한 변경",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-007 block=remediation language=sh role=command"
-                    },
-                    {
                       "코드블록": "chmod 700 ~/.ssh",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=remediation method_no=2 form=list id=RM2-2"
                     }
                   ]
                 },
@@ -422,9 +367,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK3"
-                },
                 {
                   "표": {
                     "열": [
@@ -463,9 +405,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR3"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -490,21 +429,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT3"
-                },
-                {
                   "단계": 4,
                   "제목": "Ceph 설정 파일 권한 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-009 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ls -l [Ceph 설정 디렉터리]/ceph.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG4 page=680 lang=text"
                     },
                     {
                       "코드블록": "[root@mgmt ~]# ls -l /etc/ceph/ceph.conf\n-rw-r--r-- 1 ceph ceph 574 Jan  5 21:11 /etc/ceph/ceph.conf\n[root@mgmt ~]#",
@@ -519,15 +449,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM3"
-                },
-                {
                   "단계": 4,
                   "제목": "Ceph 설정 파일 권한 변경",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-010 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "chmod o-w [Ceph 설정 디렉터리]/ceph.conf",
                       "언어": "sh"
@@ -547,9 +471,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK4"
-                },
                 {
                   "표": {
                     "열": [
@@ -588,9 +509,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR4"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -615,21 +533,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT4"
-                },
-                {
                   "단계": 4,
                   "제목": "CEPHX 프로토콜 사용 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-011 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat [Ceph 설정 디렉터리]/ceph.conf",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG5 page=681 lang=text"
                     },
                     {
                       "코드블록": "[root@mgmt ~]# cat /etc/ceph/ceph.conf\n[global]\n# specify cluster network for monitoring\ncluster network = 172.16.0.0/24\n# specify public network\npublic network = 172.16.0.0/24\n# specify UUID genarated above\nfsid = 50568499-f303-4d44-977a-1cd29a706def\n# specify IP address of Monitor Daemon\nmon host = 172.16.0.180\n# specify Hostname of Monitor Daemon\nmon initial members = node01\nosd pool default crush rule = -1",
@@ -644,15 +553,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM4"
-                },
-                {
                   "단계": 4,
                   "제목": "설정 파일에서 [global] 영역에 CEPHX 프로토콜 적용",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-012 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi [Ceph 설정 디렉터리]/ceph.conf",
                       "언어": "sh"
@@ -672,9 +575,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK5"
-                },
                 {
                   "표": {
                     "열": [
@@ -713,9 +613,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR5"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -740,21 +637,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT5"
-                },
-                {
                   "단계": 4,
                   "제목": "관리자 계정 생성 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-013 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "cat /etc/sudoers",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG6 page=682 lang=text"
                     },
                     {
                       "코드블록": "## The COMMANDS section may have other options added to it.\n##\n## Allow root to run any commands anywhere\nroot    ALL=(ALL)       ALL\n\n## Allows members of the 'sys' group to run networking, software,\n## service management apps and more.\n# %sys ALL = NETWORKING, SOFTWARE, SERVICES, STORAGE, DELEGATING,\nATE, DRIVERS",
@@ -768,9 +656,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM5"
-                },
                 {
                   "단계": 4,
                   "제목": "별도의 관리자 계정 생성",
@@ -828,9 +713,6 @@
               "제목": "점검 정보",
               "내용": [
                 {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK6"
-                },
-                {
                   "표": {
                     "열": [
                       "항목",
@@ -868,9 +750,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR6"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -895,21 +774,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT6"
-                },
-                {
                   "단계": 4,
                   "제목": "SELinux 활성화 여부 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-018 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "getenforce",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG7 page=683 lang=text"
                     },
                     {
                       "코드블록": "[root@mon ~]# getenforce\nDisabled\n[root@mon ~]#",
@@ -924,15 +794,9 @@
               "제목": "조치 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM6"
-                },
-                {
                   "단계": 4,
                   "제목": "SELinux 활성화",
                   "내용": [
-                    {
-                      "원본주석": "@code id=CMD-019 block=remediation language=sh role=command"
-                    },
                     {
                       "코드블록": "vi /etc/selinux/config",
                       "언어": "sh"
@@ -952,9 +816,6 @@
               "단계": 3,
               "제목": "점검 정보",
               "내용": [
-                {
-                  "원본주석": "@block name=control keys=control_id,asset,category id=CK7"
-                },
                 {
                   "표": {
                     "열": [
@@ -993,9 +854,6 @@
               "제목": "진단 기준",
               "내용": [
                 {
-                  "원본주석": "@block name=assessment_criteria keys=acceptable,vulnerable id=CR7"
-                },
-                {
                   "표": {
                     "열": [
                       "판정",
@@ -1020,21 +878,12 @@
               "제목": "진단 방법",
               "내용": [
                 {
-                  "원본주석": "@block name=check_steps method_no=1 form=list id=MT7"
-                },
-                {
                   "단계": 4,
                   "제목": "Ceph 버전 확인",
                   "내용": [
                     {
-                      "원본주석": "@code id=CMD-020 block=check_steps language=sh role=command"
-                    },
-                    {
                       "코드블록": "ceph -v",
                       "언어": "sh"
-                    },
-                    {
-                      "원본주석": "@block name=figure id=FG8 page=684 lang=text"
                     },
                     {
                       "코드블록": "[root@mgmt ~]# ceph -v\nceph version 15.2.8 (bdf3eebcd22d7d0b3dd4d5501bee5bac354d5b55) octopus (stable)\n[root@mgmt ~]#",
@@ -1048,9 +897,6 @@
               "단계": 3,
               "제목": "조치 방법",
               "내용": [
-                {
-                  "원본주석": "@block name=remediation method_no=1 form=list id=RM7"
-                },
                 {
                   "단계": 4,
                   "제목": "최신 보안 패치 적용",
@@ -1069,9 +915,6 @@
           "단계": 2,
           "제목": "출처",
           "내용": [
-            {
-              "원본주석": "@block name=provenance keys=source id=PV"
-            },
             {
               "표": {
                 "열": [
